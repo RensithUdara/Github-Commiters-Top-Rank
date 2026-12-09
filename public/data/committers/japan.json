@@ -3,1350 +3,1390 @@
     "slug": "japan",
     "name": "Japan"
   },
-  "generatedAt": "2026-12-08T12:44:11.668Z",
+  "generatedAt": "2026-12-09T14:07:31.493Z",
   "users": [
     {
       "rank": 1,
       "username": "wkentaro",
       "realname": "Kentaro Wada",
       "profile": "https://github.com/wkentaro",
-      "commits": 7489,
+      "commits": 7488,
       "avatar": "https://avatars.githubusercontent.com/u/4310419?u=672b9081970c6e15628587237c9ecc5c31dbb9b9&v=4&s=40"
     },
     {
       "rank": 2,
-      "username": "sksat",
-      "realname": "sksat",
-      "profile": "https://github.com/sksat",
-      "commits": 7476,
-      "avatar": "https://avatars.githubusercontent.com/u/23310673?u=c929101feac27e9f97bada8774d3002b2bea34d1&v=4&s=40"
-    },
-    {
-      "rank": 3,
       "username": "kmizu",
       "realname": "Kota Mizushima",
       "profile": "https://github.com/kmizu",
-      "commits": 6946,
+      "commits": 7339,
       "avatar": "https://avatars.githubusercontent.com/u/97326?v=4&s=40"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "username": "mrtolkien",
       "realname": "Tolki",
       "profile": "https://github.com/mrtolkien",
-      "commits": 6724,
+      "commits": 6731,
       "avatar": "https://avatars.githubusercontent.com/u/8489650?u=1334c26d96c4148fa0e5898c20daf890d04ff17b&v=4&s=40"
+    },
+    {
+      "rank": 4,
+      "username": "john-rocky",
+      "realname": "Daisuke Majima (MLBoy",
+      "profile": "https://github.com/john-rocky",
+      "commits": 6642,
+      "avatar": "https://avatars.githubusercontent.com/u/23278992?u=c6fa7bb26f28ede4846152ffd5923ae0c31bf6a7&v=4&s=40"
     },
     {
       "rank": 5,
       "username": "manman4",
       "realname": "manman4",
       "profile": "https://github.com/manman4",
-      "commits": 6644,
+      "commits": 6497,
       "avatar": "https://avatars.githubusercontent.com/u/7023566?u=23a789fef96ddbb09ae8b07da9c69216672177c7&v=4&s=40"
     },
     {
       "rank": 6,
-      "username": "john-rocky",
-      "realname": "Daisuke Majima (MLBoy",
-      "profile": "https://github.com/john-rocky",
-      "commits": 6491,
-      "avatar": "https://avatars.githubusercontent.com/u/23278992?u=c6fa7bb26f28ede4846152ffd5923ae0c31bf6a7&v=4&s=40"
-    },
-    {
-      "rank": 7,
-      "username": "sue445",
-      "realname": "Go Sueyoshi",
-      "profile": "https://github.com/sue445",
-      "commits": 6436,
-      "avatar": "https://avatars.githubusercontent.com/u/608755?v=4&s=40"
-    },
-    {
-      "rank": 8,
       "username": "kitao",
       "realname": "Takashi Kitao",
       "profile": "https://github.com/kitao",
-      "commits": 6430,
+      "commits": 6434,
       "avatar": "https://avatars.githubusercontent.com/u/678802?u=f497bbd22875a4c71c661d89aa2bffc8fc20463a&v=4&s=40"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "username": "hakuturu583",
       "realname": "Masaya Kataoka",
       "profile": "https://github.com/hakuturu583",
-      "commits": 6374,
+      "commits": 6352,
       "avatar": "https://avatars.githubusercontent.com/u/10348912?u=584813eeed663a03131bbfe195e747c4a259dd16&v=4&s=40"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "username": "YumNumm",
       "realname": "Ryotaro Onoue",
       "profile": "https://github.com/YumNumm",
-      "commits": 6324,
+      "commits": 6284,
       "avatar": "https://avatars.githubusercontent.com/u/73390859?u=0973e1d114ec2094bd6b881440dce25526ef89a3&v=4&s=40"
+    },
+    {
+      "rank": 9,
+      "username": "lambdalisue",
+      "realname": "Λlisue",
+      "profile": "https://github.com/lambdalisue",
+      "commits": 6244,
+      "avatar": "https://avatars.githubusercontent.com/u/546312?u=60e8150102b054c039bfb41b768c8f096757b99e&v=4&s=40"
+    },
+    {
+      "rank": 10,
+      "username": "bee-san",
+      "realname": "Autumn (Bee",
+      "profile": "https://github.com/bee-san",
+      "commits": 6143,
+      "avatar": "https://avatars.githubusercontent.com/u/10378052?u=ef40bde2b96fe1f2cda5372bbe86682a9c98c619&v=4&s=40"
     },
     {
       "rank": 11,
       "username": "mattn",
       "realname": "mattn",
       "profile": "https://github.com/mattn",
-      "commits": 6148,
+      "commits": 6134,
       "avatar": "https://avatars.githubusercontent.com/u/10111?u=4fb5caa72429300200740387758d9905611ab377&v=4&s=40"
     },
     {
       "rank": 12,
-      "username": "bee-san",
-      "realname": "Autumn (Bee",
-      "profile": "https://github.com/bee-san",
-      "commits": 6098,
-      "avatar": "https://avatars.githubusercontent.com/u/10378052?u=ef40bde2b96fe1f2cda5372bbe86682a9c98c619&v=4&s=40"
-    },
-    {
-      "rank": 13,
-      "username": "tmori",
-      "realname": "Takashi Mori",
-      "profile": "https://github.com/tmori",
-      "commits": 6080,
-      "avatar": "https://avatars.githubusercontent.com/u/164193?u=2fca920bb782e64f71a5629ddae36b9665d86ff9&v=4&s=40"
-    },
-    {
-      "rank": 14,
-      "username": "dahatake",
-      "realname": "Daiyu Hatakeyama",
-      "profile": "https://github.com/dahatake",
-      "commits": 6069,
-      "avatar": "https://avatars.githubusercontent.com/u/3489128?u=eb2591c30dac98707c7a8a642b73e7d567e01360&v=4&s=40"
-    },
-    {
-      "rank": 15,
       "username": "onevcat",
       "realname": "Wei Wang",
       "profile": "https://github.com/onevcat",
-      "commits": 6061,
+      "commits": 6130,
       "avatar": "https://avatars.githubusercontent.com/u/1019875?u=34477b070af505986e26066dfa6a5d2d64f319b6&v=4&s=40"
+    },
+    {
+      "rank": 13,
+      "username": "dahatake",
+      "realname": "Daiyu Hatakeyama",
+      "profile": "https://github.com/dahatake",
+      "commits": 6081,
+      "avatar": "https://avatars.githubusercontent.com/u/3489128?u=eb2591c30dac98707c7a8a642b73e7d567e01360&v=4&s=40"
+    },
+    {
+      "rank": 14,
+      "username": "yuki-kimoto",
+      "realname": "Yuki Kimoto",
+      "profile": "https://github.com/yuki-kimoto",
+      "commits": 6081,
+      "avatar": "https://avatars.githubusercontent.com/u/81858?v=4&s=40"
+    },
+    {
+      "rank": 15,
+      "username": "tmori",
+      "realname": "Takashi Mori",
+      "profile": "https://github.com/tmori",
+      "commits": 6052,
+      "avatar": "https://avatars.githubusercontent.com/u/164193?u=2fca920bb782e64f71a5629ddae36b9665d86ff9&v=4&s=40"
     },
     {
       "rank": 16,
       "username": "EdamAme-x",
       "realname": "えだまめ",
       "profile": "https://github.com/EdamAme-x",
-      "commits": 6007,
+      "commits": 6011,
       "avatar": "https://avatars.githubusercontent.com/u/121654029?u=48cb2be34a3ca63341a6277f3e749deae3d3fc53&v=4&s=40"
     },
     {
       "rank": 17,
-      "username": "lambdalisue",
-      "realname": "Λlisue",
-      "profile": "https://github.com/lambdalisue",
-      "commits": 5976,
-      "avatar": "https://avatars.githubusercontent.com/u/546312?u=60e8150102b054c039bfb41b768c8f096757b99e&v=4&s=40"
-    },
-    {
-      "rank": 18,
-      "username": "yuki-kimoto",
-      "realname": "Yuki Kimoto",
-      "profile": "https://github.com/yuki-kimoto",
-      "commits": 5975,
-      "avatar": "https://avatars.githubusercontent.com/u/81858?v=4&s=40"
-    },
-    {
-      "rank": 19,
-      "username": "himkt",
-      "realname": "himkt",
-      "profile": "https://github.com/himkt",
-      "commits": 5927,
-      "avatar": "https://avatars.githubusercontent.com/u/5164000?u=60e253a734bc0c07472d15068fcbe77d19657942&v=4&s=40"
-    },
-    {
-      "rank": 20,
       "username": "SethRobinson",
       "realname": "Seth Robinson",
       "profile": "https://github.com/SethRobinson",
-      "commits": 5886,
+      "commits": 5984,
       "avatar": "https://avatars.githubusercontent.com/u/394547?v=4&s=40"
     },
     {
-      "rank": 21,
+      "rank": 18,
+      "username": "himkt",
+      "realname": "himkt",
+      "profile": "https://github.com/himkt",
+      "commits": 5971,
+      "avatar": "https://avatars.githubusercontent.com/u/5164000?u=60e253a734bc0c07472d15068fcbe77d19657942&v=4&s=40"
+    },
+    {
+      "rank": 19,
       "username": "guitarrapc",
       "realname": "Ikiru Yoshizaki",
       "profile": "https://github.com/guitarrapc",
-      "commits": 5762,
+      "commits": 5838,
       "avatar": "https://avatars.githubusercontent.com/u/3856350?u=7cc6d1b96e3acad8f5ddedaa9f18d46f2d11823c&v=4&s=40"
     },
     {
-      "rank": 22,
-      "username": "dalance",
-      "realname": "Naoya Hatta",
-      "profile": "https://github.com/dalance",
-      "commits": 5748,
-      "avatar": "https://avatars.githubusercontent.com/u/4331004?u=63b5cf60e0bba8087ed9b13f73551c00268b9932&v=4&s=40"
-    },
-    {
-      "rank": 23,
-      "username": "mumoshu",
-      "realname": "Yusuke Kuoka",
-      "profile": "https://github.com/mumoshu",
-      "commits": 5609,
-      "avatar": "https://avatars.githubusercontent.com/u/22009?u=30f70bd7721631824bb62c807acd62f66412c94b&v=4&s=40"
-    },
-    {
-      "rank": 24,
+      "rank": 20,
       "username": "enliven17",
       "realname": "cankat",
       "profile": "https://github.com/enliven17",
-      "commits": 5587,
+      "commits": 5826,
       "avatar": "https://avatars.githubusercontent.com/u/106429650?u=0fe9d487b483cc65e1ba4551700bcb0f90db7d6c&v=4&s=40"
+    },
+    {
+      "rank": 21,
+      "username": "dalance",
+      "realname": "Naoya Hatta",
+      "profile": "https://github.com/dalance",
+      "commits": 5812,
+      "avatar": "https://avatars.githubusercontent.com/u/4331004?u=63b5cf60e0bba8087ed9b13f73551c00268b9932&v=4&s=40"
+    },
+    {
+      "rank": 22,
+      "username": "sue445",
+      "realname": "Go Sueyoshi",
+      "profile": "https://github.com/sue445",
+      "commits": 5706,
+      "avatar": "https://avatars.githubusercontent.com/u/608755?v=4&s=40"
+    },
+    {
+      "rank": 23,
+      "username": "rui314",
+      "realname": "Rui Ueyama",
+      "profile": "https://github.com/rui314",
+      "commits": 5622,
+      "avatar": "https://avatars.githubusercontent.com/u/47400?v=4&s=40"
+    },
+    {
+      "rank": 24,
+      "username": "mumoshu",
+      "realname": "Yusuke Kuoka",
+      "profile": "https://github.com/mumoshu",
+      "commits": 5574,
+      "avatar": "https://avatars.githubusercontent.com/u/22009?u=30f70bd7721631824bb62c807acd62f66412c94b&v=4&s=40"
     },
     {
       "rank": 25,
       "username": "amatsuda",
       "realname": "Akira Matsuda",
       "profile": "https://github.com/amatsuda",
-      "commits": 5547,
+      "commits": 5572,
       "avatar": "https://avatars.githubusercontent.com/u/11493?v=4&s=40"
     },
     {
       "rank": 26,
-      "username": "azu",
-      "realname": "azu",
-      "profile": "https://github.com/azu",
-      "commits": 5332,
-      "avatar": "https://avatars.githubusercontent.com/u/19714?u=c04e98ee399fac20feb795994a4e779bf64ad531&v=4&s=40"
+      "username": "terasakisatoshi",
+      "realname": "Satoshi Terasaki",
+      "profile": "https://github.com/terasakisatoshi",
+      "commits": 5331,
+      "avatar": "https://avatars.githubusercontent.com/u/16760547?u=24c7c259e3d42a3b2ead4f026a019305232157bd&v=4&s=40"
     },
     {
       "rank": 27,
       "username": "xuwei-k",
       "realname": "kenji yoshida",
       "profile": "https://github.com/xuwei-k",
-      "commits": 5282,
+      "commits": 5318,
       "avatar": "https://avatars.githubusercontent.com/u/389787?u=22e5eca939aaa26cb191c9ec03b328945f97c8ac&v=4&s=40"
     },
     {
       "rank": 28,
-      "username": "making",
-      "realname": "Toshiaki Maki",
-      "profile": "https://github.com/making",
-      "commits": 4983,
-      "avatar": "https://avatars.githubusercontent.com/u/106908?u=8d3f89b7b618dc628e90fc04b96e55cf47b965f0&v=4&s=40"
+      "username": "babarot",
+      "realname": "Masaki ISHIYAMA",
+      "profile": "https://github.com/babarot",
+      "commits": 5304,
+      "avatar": "https://avatars.githubusercontent.com/u/4442708?u=1ac84efd90163b21647745581da5965bdc492217&v=4&s=40"
     },
     {
       "rank": 29,
-      "username": "rui314",
-      "realname": "Rui Ueyama",
-      "profile": "https://github.com/rui314",
-      "commits": 4959,
-      "avatar": "https://avatars.githubusercontent.com/u/47400?v=4&s=40"
+      "username": "azu",
+      "realname": "azu",
+      "profile": "https://github.com/azu",
+      "commits": 5278,
+      "avatar": "https://avatars.githubusercontent.com/u/19714?u=c04e98ee399fac20feb795994a4e779bf64ad531&v=4&s=40"
     },
     {
       "rank": 30,
       "username": "koxudaxi",
       "realname": "Koudai Aono",
       "profile": "https://github.com/koxudaxi",
-      "commits": 4934,
+      "commits": 5193,
       "avatar": "https://avatars.githubusercontent.com/u/630670?u=507d8577b4b3670546b449c4c2ccbc5af40d72f7&v=4&s=40"
     },
     {
       "rank": 31,
-      "username": "suzuki-shunsuke",
-      "realname": "Shunsuke Suzuki",
-      "profile": "https://github.com/suzuki-shunsuke",
-      "commits": 4909,
-      "avatar": "https://avatars.githubusercontent.com/u/13323303?u=afedf0091bfd70a6a79c55f6aca781c94cb862f7&v=4&s=40"
+      "username": "making",
+      "realname": "Toshiaki Maki",
+      "profile": "https://github.com/making",
+      "commits": 5043,
+      "avatar": "https://avatars.githubusercontent.com/u/106908?u=8d3f89b7b618dc628e90fc04b96e55cf47b965f0&v=4&s=40"
     },
     {
       "rank": 32,
-      "username": "takahirox",
-      "realname": "Takahiro",
-      "profile": "https://github.com/takahirox",
-      "commits": 4900,
-      "avatar": "https://avatars.githubusercontent.com/u/7637832?u=9c360fd403cec327be79578630935fc373e6cc88&v=4&s=40"
-    },
-    {
-      "rank": 33,
       "username": "skanehira",
       "realname": "skanehira",
       "profile": "https://github.com/skanehira",
-      "commits": 4894,
+      "commits": 5011,
       "avatar": "https://avatars.githubusercontent.com/u/7888591?u=3a95d4f5af39678b4f029f8b3bc1ea60478382ca&v=4&s=40"
     },
     {
+      "rank": 33,
+      "username": "takahirox",
+      "realname": "Takahiro",
+      "profile": "https://github.com/takahirox",
+      "commits": 4954,
+      "avatar": "https://avatars.githubusercontent.com/u/7637832?u=9c360fd403cec327be79578630935fc373e6cc88&v=4&s=40"
+    },
+    {
       "rank": 34,
-      "username": "Jannchie",
-      "realname": "Jianqi Pan",
-      "profile": "https://github.com/Jannchie",
-      "commits": 4699,
-      "avatar": "https://avatars.githubusercontent.com/u/29743310?u=8e0d49b98c35738afadc04e70c7f3918d6ad8cdb&v=4&s=40"
+      "username": "suzuki-shunsuke",
+      "realname": "Shunsuke Suzuki",
+      "profile": "https://github.com/suzuki-shunsuke",
+      "commits": 4882,
+      "avatar": "https://avatars.githubusercontent.com/u/13323303?u=afedf0091bfd70a6a79c55f6aca781c94cb862f7&v=4&s=40"
     },
     {
       "rank": 35,
-      "username": "babarot",
-      "realname": "Masaki ISHIYAMA",
-      "profile": "https://github.com/babarot",
-      "commits": 4679,
-      "avatar": "https://avatars.githubusercontent.com/u/4442708?u=1ac84efd90163b21647745581da5965bdc492217&v=4&s=40"
+      "username": "Jannchie",
+      "realname": "Jianqi Pan",
+      "profile": "https://github.com/Jannchie",
+      "commits": 4665,
+      "avatar": "https://avatars.githubusercontent.com/u/29743310?u=8e0d49b98c35738afadc04e70c7f3918d6ad8cdb&v=4&s=40"
     },
     {
       "rank": 36,
-      "username": "kazupon",
-      "realname": "kazuya kawaguchi",
-      "profile": "https://github.com/kazupon",
-      "commits": 4542,
-      "avatar": "https://avatars.githubusercontent.com/u/72989?u=e94812d5ec2c5e9a588a1133cd4e545636935563&v=4&s=40"
-    },
-    {
-      "rank": 37,
       "username": "ykzts",
       "realname": "Yamagishi Kazutoshi",
       "profile": "https://github.com/ykzts",
-      "commits": 4421,
+      "commits": 4574,
       "avatar": "https://avatars.githubusercontent.com/u/12539?u=b6e122787ee3f7d261dd6d4f0557990699953ea9&v=4&s=40"
     },
     {
+      "rank": 37,
+      "username": "kazupon",
+      "realname": "kazuya kawaguchi",
+      "profile": "https://github.com/kazupon",
+      "commits": 4569,
+      "avatar": "https://avatars.githubusercontent.com/u/72989?u=e94812d5ec2c5e9a588a1133cd4e545636935563&v=4&s=40"
+    },
+    {
       "rank": 38,
-      "username": "fujiwara",
-      "realname": "FUJIWARA Shunichiro",
-      "profile": "https://github.com/fujiwara",
-      "commits": 4384,
-      "avatar": "https://avatars.githubusercontent.com/u/67804?u=9d2b54481d1e7061fe68bb3ddcfb67ecdcbf5f08&v=4&s=40"
-    },
-    {
-      "rank": 39,
-      "username": "cpojer",
-      "realname": "Christoph Nakazawa",
-      "profile": "https://github.com/cpojer",
-      "commits": 4369,
-      "avatar": "https://avatars.githubusercontent.com/u/13352?u=eafcb8a7f49f72e829796cef5787587e57a60b8b&v=4&s=40"
-    },
-    {
-      "rank": 40,
-      "username": "mpyw",
-      "realname": "mpyw",
-      "profile": "https://github.com/mpyw",
-      "commits": 4171,
-      "avatar": "https://avatars.githubusercontent.com/u/1351893?u=0be634988207274bf5411df2f745daa3e8cba6f2&v=4&s=40"
-    },
-    {
-      "rank": 41,
-      "username": "mashharuki",
-      "realname": "Haruki Kondo",
-      "profile": "https://github.com/mashharuki",
-      "commits": 4135,
-      "avatar": "https://avatars.githubusercontent.com/u/44923695?u=9828792491ab4d725d112c20b7f73c8990dc7616&v=4&s=40"
-    },
-    {
-      "rank": 42,
       "username": "hajimehoshi",
       "realname": "Hajime Hoshi",
       "profile": "https://github.com/hajimehoshi",
-      "commits": 4122,
+      "commits": 4374,
       "avatar": "https://avatars.githubusercontent.com/u/16950?u=d6b1e4d5ff3cc9496452c4a9003f2ff0b8ee46eb&v=4&s=40"
     },
     {
-      "rank": 43,
-      "username": "rukamori",
-      "realname": "morieeattonkatsu",
-      "profile": "https://github.com/rukamori",
-      "commits": 4069,
-      "avatar": "https://avatars.githubusercontent.com/u/107134739?u=ab0f362bcfa36c2a196a70a18b4fda2859cd204a&v=4&s=40"
+      "rank": 39,
+      "username": "fujiwara",
+      "realname": "FUJIWARA Shunichiro",
+      "profile": "https://github.com/fujiwara",
+      "commits": 4368,
+      "avatar": "https://avatars.githubusercontent.com/u/67804?u=9d2b54481d1e7061fe68bb3ddcfb67ecdcbf5f08&v=4&s=40"
     },
     {
-      "rank": 44,
-      "username": "iebb",
-      "realname": "ieb",
-      "profile": "https://github.com/iebb",
-      "commits": 4021,
-      "avatar": "https://avatars.githubusercontent.com/u/2127498?u=b5966354ad3b2d65be395bc572baf8761a5cae4c&v=4&s=40"
+      "rank": 40,
+      "username": "mashharuki",
+      "realname": "Haruki Kondo",
+      "profile": "https://github.com/mashharuki",
+      "commits": 4366,
+      "avatar": "https://avatars.githubusercontent.com/u/44923695?u=9828792491ab4d725d112c20b7f73c8990dc7616&v=4&s=40"
     },
     {
-      "rank": 45,
+      "rank": 41,
       "username": "shibukawa",
       "realname": "Yoshiki Shibukawa",
       "profile": "https://github.com/shibukawa",
-      "commits": 4011,
+      "commits": 4344,
       "avatar": "https://avatars.githubusercontent.com/u/564612?u=a158eeb0b91aea7bd7815fccc33ba71be10a509c&v=4&s=40"
     },
     {
+      "rank": 42,
+      "username": "cpojer",
+      "realname": "Christoph Nakazawa",
+      "profile": "https://github.com/cpojer",
+      "commits": 4304,
+      "avatar": "https://avatars.githubusercontent.com/u/13352?u=eafcb8a7f49f72e829796cef5787587e57a60b8b&v=4&s=40"
+    },
+    {
+      "rank": 43,
+      "username": "sotarok",
+      "realname": "Sotaro Karasawa",
+      "profile": "https://github.com/sotarok",
+      "commits": 4182,
+      "avatar": "https://avatars.githubusercontent.com/u/29064?u=71b18e8a01dc3ebfb65803d2daa9258ecd264b85&v=4&s=40"
+    },
+    {
+      "rank": 44,
+      "username": "mpyw",
+      "realname": "mpyw",
+      "profile": "https://github.com/mpyw",
+      "commits": 4174,
+      "avatar": "https://avatars.githubusercontent.com/u/1351893?u=0be634988207274bf5411df2f745daa3e8cba6f2&v=4&s=40"
+    },
+    {
+      "rank": 45,
+      "username": "iebb",
+      "realname": "ieb",
+      "profile": "https://github.com/iebb",
+      "commits": 4131,
+      "avatar": "https://avatars.githubusercontent.com/u/2127498?u=b5966354ad3b2d65be395bc572baf8761a5cae4c&v=4&s=40"
+    },
+    {
       "rank": 46,
-      "username": "gkjohnson",
-      "realname": "Garrett Johnson",
-      "profile": "https://github.com/gkjohnson",
-      "commits": 3972,
-      "avatar": "https://avatars.githubusercontent.com/u/734200?u=f169e56702743d90524c3bb0cc2c17f57f9b7aca&v=4&s=40"
+      "username": "rukamori",
+      "realname": "morieeattonkatsu",
+      "profile": "https://github.com/rukamori",
+      "commits": 4018,
+      "avatar": "https://avatars.githubusercontent.com/u/107134739?u=ab0f362bcfa36c2a196a70a18b4fda2859cd204a&v=4&s=40"
     },
     {
       "rank": 47,
-      "username": "shimbaco",
-      "realname": "Shimba, Koji",
-      "profile": "https://github.com/shimbaco",
-      "commits": 3925,
-      "avatar": "https://avatars.githubusercontent.com/u/56767?u=91cfc5e5d1583c9b2b07d56ca7898bbff926d123&v=4&s=40"
+      "username": "mika-f",
+      "realname": "MOCHIZUKI Kanon",
+      "profile": "https://github.com/mika-f",
+      "commits": 3986,
+      "avatar": "https://avatars.githubusercontent.com/u/10832834?u=847f31115f5b36d1943285d62f0dcf4fd212dd2b&v=4&s=40"
     },
     {
       "rank": 48,
       "username": "DayuanJiang",
       "realname": "Dayuan Jiang",
       "profile": "https://github.com/DayuanJiang",
-      "commits": 3873,
+      "commits": 3911,
       "avatar": "https://avatars.githubusercontent.com/u/34411969?u=2e39723139bb0dae3d267fc55e8cbc9e705455be&v=4&s=40"
     },
     {
       "rank": 49,
-      "username": "mika-f",
-      "realname": "MOCHIZUKI Kanon",
-      "profile": "https://github.com/mika-f",
-      "commits": 3810,
-      "avatar": "https://avatars.githubusercontent.com/u/10832834?u=847f31115f5b36d1943285d62f0dcf4fd212dd2b&v=4&s=40"
+      "username": "gkjohnson",
+      "realname": "Garrett Johnson",
+      "profile": "https://github.com/gkjohnson",
+      "commits": 3907,
+      "avatar": "https://avatars.githubusercontent.com/u/734200?u=f169e56702743d90524c3bb0cc2c17f57f9b7aca&v=4&s=40"
     },
     {
       "rank": 50,
-      "username": "yamadashy",
-      "realname": "Kazuki Yamada",
-      "profile": "https://github.com/yamadashy",
-      "commits": 3790,
-      "avatar": "https://avatars.githubusercontent.com/u/5019072?u=260263b46edf71d9b94c9ab1a1d449f849854c3b&v=4&s=40"
+      "username": "shimbaco",
+      "realname": "Shimba, Koji",
+      "profile": "https://github.com/shimbaco",
+      "commits": 3884,
+      "avatar": "https://avatars.githubusercontent.com/u/56767?u=91cfc5e5d1583c9b2b07d56ca7898bbff926d123&v=4&s=40"
     },
     {
       "rank": 51,
-      "username": "sotarok",
-      "realname": "Sotaro Karasawa",
-      "profile": "https://github.com/sotarok",
-      "commits": 3742,
-      "avatar": "https://avatars.githubusercontent.com/u/29064?u=71b18e8a01dc3ebfb65803d2daa9258ecd264b85&v=4&s=40"
+      "username": "yamadashy",
+      "realname": "Kazuki Yamada",
+      "profile": "https://github.com/yamadashy",
+      "commits": 3782,
+      "avatar": "https://avatars.githubusercontent.com/u/5019072?u=260263b46edf71d9b94c9ab1a1d449f849854c3b&v=4&s=40"
     },
     {
       "rank": 52,
-      "username": "toastkidjp",
-      "realname": "Toast kid",
-      "profile": "https://github.com/toastkidjp",
-      "commits": 3717,
-      "avatar": "https://avatars.githubusercontent.com/u/15980475?u=4de19096b98ca76ea4ddc2cd80664bdabb05f2ee&v=4&s=40"
-    },
-    {
-      "rank": 53,
-      "username": "PINTO0309",
-      "realname": "Katsuya Hyodo",
-      "profile": "https://github.com/PINTO0309",
-      "commits": 3710,
-      "avatar": "https://avatars.githubusercontent.com/u/33194443?u=0019c57c227bbce13800d18c3b29c3465adbcefa&v=4&s=40"
-    },
-    {
-      "rank": 54,
       "username": "komagata",
       "realname": "Masaki Komagata",
       "profile": "https://github.com/komagata",
-      "commits": 3682,
+      "commits": 3703,
       "avatar": "https://avatars.githubusercontent.com/u/16577?u=2eca4174a6846dd4898d7413e5f36b3b70aaf9c2&v=4&s=40"
     },
     {
-      "rank": 55,
-      "username": "sxzz",
-      "realname": "Kevin Deng",
-      "profile": "https://github.com/sxzz",
-      "commits": 3665,
-      "avatar": "https://avatars.githubusercontent.com/u/6481596?v=4&s=40"
+      "rank": 53,
+      "username": "toastkidjp",
+      "realname": "Toast kid",
+      "profile": "https://github.com/toastkidjp",
+      "commits": 3696,
+      "avatar": "https://avatars.githubusercontent.com/u/15980475?u=4de19096b98ca76ea4ddc2cd80664bdabb05f2ee&v=4&s=40"
     },
     {
-      "rank": 56,
+      "rank": 54,
       "username": "kazu-yamamoto",
       "realname": "Kazu Yamamoto",
       "profile": "https://github.com/kazu-yamamoto",
-      "commits": 3598,
+      "commits": 3678,
       "avatar": "https://avatars.githubusercontent.com/u/165387?v=4&s=40"
     },
     {
-      "rank": 57,
+      "rank": 55,
+      "username": "PINTO0309",
+      "realname": "Katsuya Hyodo",
+      "profile": "https://github.com/PINTO0309",
+      "commits": 3607,
+      "avatar": "https://avatars.githubusercontent.com/u/33194443?u=0019c57c227bbce13800d18c3b29c3465adbcefa&v=4&s=40"
+    },
+    {
+      "rank": 56,
       "username": "yasulab",
       "realname": "Yohei Yasukawa",
       "profile": "https://github.com/yasulab",
-      "commits": 3532,
+      "commits": 3490,
       "avatar": "https://avatars.githubusercontent.com/u/155807?u=0a39836834c1975e765900bff39dcdaa96ad658b&v=4&s=40"
+    },
+    {
+      "rank": 57,
+      "username": "sevenc-nanashi",
+      "realname": "Nanashi.",
+      "profile": "https://github.com/sevenc-nanashi",
+      "commits": 3488,
+      "avatar": "https://avatars.githubusercontent.com/u/59691627?u=4e8fd190379072a48af58df0a9d34500eb704623&v=4&s=40"
     },
     {
       "rank": 58,
       "username": "tkoyama010",
       "realname": "Tetsuo Koyama",
       "profile": "https://github.com/tkoyama010",
-      "commits": 3492,
+      "commits": 3472,
       "avatar": "https://avatars.githubusercontent.com/u/7513610?u=f28b789d72e554ee8aa1e53a346191ef05efdf79&v=4&s=40"
     },
     {
       "rank": 59,
-      "username": "sevenc-nanashi",
-      "realname": "Nanashi.",
-      "profile": "https://github.com/sevenc-nanashi",
-      "commits": 3489,
-      "avatar": "https://avatars.githubusercontent.com/u/59691627?u=4e8fd190379072a48af58df0a9d34500eb704623&v=4&s=40"
+      "username": "t3tra-dev",
+      "realname": "t3tra",
+      "profile": "https://github.com/t3tra-dev",
+      "commits": 3467,
+      "avatar": "https://avatars.githubusercontent.com/u/115448016?u=1a944b79f22d889ce9d10a4d7d4a8d7fcfe85e4f&v=4&s=40"
     },
     {
       "rank": 60,
-      "username": "yug1224",
-      "realname": "Yuji Yamaguchi",
-      "profile": "https://github.com/yug1224",
-      "commits": 3455,
-      "avatar": "https://avatars.githubusercontent.com/u/3946829?u=7d4256426fe4d7d1970456238bc8596a416fca65&v=4&s=40"
+      "username": "sxzz",
+      "realname": "Kevin Deng",
+      "profile": "https://github.com/sxzz",
+      "commits": 3453,
+      "avatar": "https://avatars.githubusercontent.com/u/6481596?v=4&s=40"
     },
     {
       "rank": 61,
-      "username": "tatsuhiro-t",
-      "realname": "Tatsuhiro Tsujikawa",
-      "profile": "https://github.com/tatsuhiro-t",
-      "commits": 3418,
-      "avatar": "https://avatars.githubusercontent.com/u/404610?u=fb111a1a5590572efb6b792194469eacd9dea662&v=4&s=40"
+      "username": "yug1224",
+      "realname": "Yuji Yamaguchi",
+      "profile": "https://github.com/yug1224",
+      "commits": 3452,
+      "avatar": "https://avatars.githubusercontent.com/u/3946829?u=7d4256426fe4d7d1970456238bc8596a416fca65&v=4&s=40"
     },
     {
       "rank": 62,
-      "username": "harupy",
-      "realname": "Harutaka Kawamura",
-      "profile": "https://github.com/harupy",
-      "commits": 3404,
-      "avatar": "https://avatars.githubusercontent.com/u/17039389?u=796226152becf82c4d7fd5cc49a24e58a73ce66f&v=4&s=40"
+      "username": "tatsuhiro-t",
+      "realname": "Tatsuhiro Tsujikawa",
+      "profile": "https://github.com/tatsuhiro-t",
+      "commits": 3438,
+      "avatar": "https://avatars.githubusercontent.com/u/404610?u=fb111a1a5590572efb6b792194469eacd9dea662&v=4&s=40"
     },
     {
       "rank": 63,
       "username": "rigaya",
       "realname": "rigaya",
       "profile": "https://github.com/rigaya",
-      "commits": 3396,
+      "commits": 3390,
       "avatar": "https://avatars.githubusercontent.com/u/815947?u=61f89e18d208289393dc735ca663af93d99ba343&v=4&s=40"
     },
     {
       "rank": 64,
-      "username": "ksoichiro",
-      "realname": "Soichiro Kashima",
-      "profile": "https://github.com/ksoichiro",
-      "commits": 3249,
-      "avatar": "https://avatars.githubusercontent.com/u/801987?v=4&s=40"
+      "username": "harupy",
+      "realname": "Harutaka Kawamura",
+      "profile": "https://github.com/harupy",
+      "commits": 3346,
+      "avatar": "https://avatars.githubusercontent.com/u/17039389?u=796226152becf82c4d7fd5cc49a24e58a73ce66f&v=4&s=40"
     },
     {
       "rank": 65,
-      "username": "Songmu",
-      "realname": "Masayuki Matsuki",
-      "profile": "https://github.com/Songmu",
-      "commits": 3224,
-      "avatar": "https://avatars.githubusercontent.com/u/177122?v=4&s=40"
+      "username": "ksoichiro",
+      "realname": "Soichiro Kashima",
+      "profile": "https://github.com/ksoichiro",
+      "commits": 3235,
+      "avatar": "https://avatars.githubusercontent.com/u/801987?v=4&s=40"
     },
     {
       "rank": 66,
-      "username": "antfu",
-      "realname": "Anthony Fu",
-      "profile": "https://github.com/antfu",
-      "commits": 3128,
-      "avatar": "https://avatars.githubusercontent.com/u/11247099?u=5c092d3773a443e480a294f2b67aa39395982f46&v=4&s=40"
+      "username": "Songmu",
+      "realname": "Masayuki Matsuki",
+      "profile": "https://github.com/Songmu",
+      "commits": 3215,
+      "avatar": "https://avatars.githubusercontent.com/u/177122?v=4&s=40"
     },
     {
       "rank": 67,
-      "username": "europanite",
-      "realname": "europanite",
-      "profile": "https://github.com/europanite",
-      "commits": 3071,
-      "avatar": "https://avatars.githubusercontent.com/u/229413101?u=a5a736f33310a1c7f43580395965bb8d759c3d56&v=4&s=40"
-    },
-    {
-      "rank": 68,
-      "username": "t3tra-dev",
-      "realname": "t3tra",
-      "profile": "https://github.com/t3tra-dev",
-      "commits": 3041,
-      "avatar": "https://avatars.githubusercontent.com/u/115448016?u=1a944b79f22d889ce9d10a4d7d4a8d7fcfe85e4f&v=4&s=40"
-    },
-    {
-      "rank": 69,
-      "username": "1024jp",
-      "realname": "1024jp",
-      "profile": "https://github.com/1024jp",
-      "commits": 3007,
-      "avatar": "https://avatars.githubusercontent.com/u/1165044?v=4&s=40"
-    },
-    {
-      "rank": 70,
       "username": "nwtgck",
       "realname": "Ryo Ota",
       "profile": "https://github.com/nwtgck",
-      "commits": 2966,
+      "commits": 3152,
       "avatar": "https://avatars.githubusercontent.com/u/10933561?u=a862b6d1745a21d150bd288815327df84a15f819&v=4&s=40"
     },
     {
+      "rank": 68,
+      "username": "yuwata",
+      "realname": "Yu Watanabe",
+      "profile": "https://github.com/yuwata",
+      "commits": 3146,
+      "avatar": "https://avatars.githubusercontent.com/u/14157143?u=5898801f54e5dfba212029897cfe7a17f401b4b2&v=4&s=40"
+    },
+    {
+      "rank": 69,
+      "username": "antfu",
+      "realname": "Anthony Fu",
+      "profile": "https://github.com/antfu",
+      "commits": 3104,
+      "avatar": "https://avatars.githubusercontent.com/u/11247099?u=5c092d3773a443e480a294f2b67aa39395982f46&v=4&s=40"
+    },
+    {
+      "rank": 70,
+      "username": "masuidrive",
+      "realname": "Yuichiro MASUI",
+      "profile": "https://github.com/masuidrive",
+      "commits": 3089,
+      "avatar": "https://avatars.githubusercontent.com/u/12104?v=4&s=40"
+    },
+    {
       "rank": 71,
-      "username": "vrtmrz",
-      "realname": "vorotamoroz",
-      "profile": "https://github.com/vrtmrz",
-      "commits": 2960,
-      "avatar": "https://avatars.githubusercontent.com/u/45774780?v=4&s=40"
+      "username": "uhyo",
+      "realname": "uhyo",
+      "profile": "https://github.com/uhyo",
+      "commits": 3075,
+      "avatar": "https://avatars.githubusercontent.com/u/748348?u=f149447bf63a3a5907f8e6120cc25854bf8065f1&v=4&s=40"
     },
     {
       "rank": 72,
-      "username": "TaroYamada08",
-      "realname": "Taro Yamada",
-      "profile": "https://github.com/TaroYamada08",
-      "commits": 2951,
-      "avatar": "https://avatars.githubusercontent.com/u/26717838?u=8cfedd327e2e9271d03d369fd7772ec5e689ae45&v=4&s=40"
+      "username": "1024jp",
+      "realname": "1024jp",
+      "profile": "https://github.com/1024jp",
+      "commits": 3052,
+      "avatar": "https://avatars.githubusercontent.com/u/1165044?v=4&s=40"
     },
     {
       "rank": 73,
-      "username": "walf443",
-      "realname": "Keiji, Yoshimi",
-      "profile": "https://github.com/walf443",
-      "commits": 2933,
-      "avatar": "https://avatars.githubusercontent.com/u/2655?v=4&s=40"
+      "username": "cxxxr",
+      "realname": "cxxxr",
+      "profile": "https://github.com/cxxxr",
+      "commits": 3024,
+      "avatar": "https://avatars.githubusercontent.com/u/13656378?u=184c029089a7535cc390909d6fe72a6660e3d423&v=4&s=40"
     },
     {
       "rank": 74,
-      "username": "Saqoosha",
-      "realname": "Saqoosha",
-      "profile": "https://github.com/Saqoosha",
-      "commits": 2871,
-      "avatar": "https://avatars.githubusercontent.com/u/27694?u=71a3db9b5df3a5c47de26dc19255c71733f97910&v=4&s=40"
+      "username": "europanite",
+      "realname": "europanite",
+      "profile": "https://github.com/europanite",
+      "commits": 3012,
+      "avatar": "https://avatars.githubusercontent.com/u/229413101?u=a5a736f33310a1c7f43580395965bb8d759c3d56&v=4&s=40"
     },
     {
       "rank": 75,
-      "username": "hi-ogawa",
-      "realname": "Hiroshi Ogawa",
-      "profile": "https://github.com/hi-ogawa",
-      "commits": 2845,
-      "avatar": "https://avatars.githubusercontent.com/u/4232207?u=2a0209fe447c92640dba5d94419074dcfe5fce1e&v=4&s=40"
-    },
-    {
-      "rank": 76,
       "username": "kexi",
       "realname": "Kei Nakayama",
       "profile": "https://github.com/kexi",
-      "commits": 2845,
+      "commits": 2952,
       "avatar": "https://avatars.githubusercontent.com/u/350671?u=5f1550c21d0609f2c89ef22e46203782e7564d01&v=4&s=40"
     },
     {
+      "rank": 76,
+      "username": "vrtmrz",
+      "realname": "vorotamoroz",
+      "profile": "https://github.com/vrtmrz",
+      "commits": 2951,
+      "avatar": "https://avatars.githubusercontent.com/u/45774780?v=4&s=40"
+    },
+    {
       "rank": 77,
-      "username": "atsushieno",
-      "realname": "Atsushi Eno",
-      "profile": "https://github.com/atsushieno",
-      "commits": 2840,
-      "avatar": "https://avatars.githubusercontent.com/u/53929?u=5b814aebc706c6b7fb367d34e6280c17191a831a&v=4&s=40"
+      "username": "walf443",
+      "realname": "Keiji, Yoshimi",
+      "profile": "https://github.com/walf443",
+      "commits": 2941,
+      "avatar": "https://avatars.githubusercontent.com/u/2655?v=4&s=40"
     },
     {
       "rank": 78,
-      "username": "syuilo",
-      "realname": "syuilo",
-      "profile": "https://github.com/syuilo",
-      "commits": 2833,
-      "avatar": "https://avatars.githubusercontent.com/u/4439005?u=771be0bea0a25c63648e8932eaa21d89d1eab271&v=4&s=40"
+      "username": "hi-ogawa",
+      "realname": "Hiroshi Ogawa",
+      "profile": "https://github.com/hi-ogawa",
+      "commits": 2910,
+      "avatar": "https://avatars.githubusercontent.com/u/4232207?u=2a0209fe447c92640dba5d94419074dcfe5fce1e&v=4&s=40"
     },
     {
       "rank": 79,
-      "username": "aviatesk",
-      "realname": "Shuhei Kadowaki",
-      "profile": "https://github.com/aviatesk",
-      "commits": 2799,
-      "avatar": "https://avatars.githubusercontent.com/u/40514306?u=d7251bc44e78bb28fb78c83f4b22efc87f206859&v=4&s=40"
+      "username": "Saqoosha",
+      "realname": "Saqoosha",
+      "profile": "https://github.com/Saqoosha",
+      "commits": 2897,
+      "avatar": "https://avatars.githubusercontent.com/u/27694?u=71a3db9b5df3a5c47de26dc19255c71733f97910&v=4&s=40"
     },
     {
       "rank": 80,
-      "username": "ianlewis",
-      "realname": "Ian Lewis",
-      "profile": "https://github.com/ianlewis",
-      "commits": 2790,
-      "avatar": "https://avatars.githubusercontent.com/u/49289?u=da9a5d96971b2b1eed24672c0b9c81306f2887a5&v=4&s=40"
+      "username": "TaroYamada08",
+      "realname": "Taro Yamada",
+      "profile": "https://github.com/TaroYamada08",
+      "commits": 2852,
+      "avatar": "https://avatars.githubusercontent.com/u/26717838?u=8cfedd327e2e9271d03d369fd7772ec5e689ae45&v=4&s=40"
     },
     {
       "rank": 81,
       "username": "sideshowbarker",
       "profile": "https://github.com/sideshowbarker",
-      "commits": 2778,
+      "commits": 2822,
       "avatar": "https://avatars.githubusercontent.com/u/194984?v=4&s=40"
     },
     {
       "rank": 82,
-      "username": "yuwata",
-      "realname": "Yu Watanabe",
-      "profile": "https://github.com/yuwata",
-      "commits": 2777,
-      "avatar": "https://avatars.githubusercontent.com/u/14157143?u=5898801f54e5dfba212029897cfe7a17f401b4b2&v=4&s=40"
+      "username": "atsushieno",
+      "realname": "Atsushi Eno",
+      "profile": "https://github.com/atsushieno",
+      "commits": 2821,
+      "avatar": "https://avatars.githubusercontent.com/u/53929?u=5b814aebc706c6b7fb367d34e6280c17191a831a&v=4&s=40"
     },
     {
       "rank": 83,
-      "username": "tokoik",
-      "realname": "Kohe Tokoi",
-      "profile": "https://github.com/tokoik",
-      "commits": 2770,
-      "avatar": "https://avatars.githubusercontent.com/u/1043616?u=de6b760b13e6fb506c7aae53cc63f81ab2e40c4b&v=4&s=40"
+      "username": "syuilo",
+      "realname": "syuilo",
+      "profile": "https://github.com/syuilo",
+      "commits": 2817,
+      "avatar": "https://avatars.githubusercontent.com/u/4439005?u=771be0bea0a25c63648e8932eaa21d89d1eab271&v=4&s=40"
     },
     {
       "rank": 84,
-      "username": "atztogo",
-      "realname": "Atsushi Togo",
-      "profile": "https://github.com/atztogo",
-      "commits": 2766,
-      "avatar": "https://avatars.githubusercontent.com/u/953404?u=8650c9f082ce137aa47c43f727b30a741eb4aeb8&v=4&s=40"
-    },
-    {
-      "rank": 85,
-      "username": "uhyo",
-      "realname": "uhyo",
-      "profile": "https://github.com/uhyo",
-      "commits": 2737,
-      "avatar": "https://avatars.githubusercontent.com/u/748348?u=f149447bf63a3a5907f8e6120cc25854bf8065f1&v=4&s=40"
-    },
-    {
-      "rank": 86,
       "username": "nateberkopec",
       "realname": "Nate Berkopec",
       "profile": "https://github.com/nateberkopec",
-      "commits": 2707,
+      "commits": 2803,
       "avatar": "https://avatars.githubusercontent.com/u/845662?v=4&s=40"
     },
     {
+      "rank": 85,
+      "username": "aviatesk",
+      "realname": "Shuhei Kadowaki",
+      "profile": "https://github.com/aviatesk",
+      "commits": 2784,
+      "avatar": "https://avatars.githubusercontent.com/u/40514306?u=d7251bc44e78bb28fb78c83f4b22efc87f206859&v=4&s=40"
+    },
+    {
+      "rank": 86,
+      "username": "tokoik",
+      "realname": "Kohe Tokoi",
+      "profile": "https://github.com/tokoik",
+      "commits": 2781,
+      "avatar": "https://avatars.githubusercontent.com/u/1043616?u=de6b760b13e6fb506c7aae53cc63f81ab2e40c4b&v=4&s=40"
+    },
+    {
       "rank": 87,
-      "username": "keijiro",
-      "realname": "Keijiro Takahashi",
-      "profile": "https://github.com/keijiro",
-      "commits": 2653,
-      "avatar": "https://avatars.githubusercontent.com/u/343936?u=b6fa096837340c2b4783bbf3b3ec88f8387d1849&v=4&s=40"
+      "username": "atztogo",
+      "realname": "Atsushi Togo",
+      "profile": "https://github.com/atztogo",
+      "commits": 2764,
+      "avatar": "https://avatars.githubusercontent.com/u/953404?u=8650c9f082ce137aa47c43f727b30a741eb4aeb8&v=4&s=40"
     },
     {
       "rank": 88,
       "username": "Shougo",
       "realname": "Shougo",
       "profile": "https://github.com/Shougo",
-      "commits": 2652,
+      "commits": 2746,
       "avatar": "https://avatars.githubusercontent.com/u/41495?v=4&s=40"
     },
     {
       "rank": 89,
-      "username": "knu",
-      "realname": "Akinori Musha",
-      "profile": "https://github.com/knu",
-      "commits": 2645,
-      "avatar": "https://avatars.githubusercontent.com/u/10236?v=4&s=40"
+      "username": "ianlewis",
+      "realname": "Ian Lewis",
+      "profile": "https://github.com/ianlewis",
+      "commits": 2715,
+      "avatar": "https://avatars.githubusercontent.com/u/49289?u=da9a5d96971b2b1eed24672c0b9c81306f2887a5&v=4&s=40"
     },
     {
       "rank": 90,
-      "username": "koic",
-      "realname": "Koichi ITO",
-      "profile": "https://github.com/koic",
-      "commits": 2633,
-      "avatar": "https://avatars.githubusercontent.com/u/13203?u=60f42a553b09bc71f5e399845142fba0ca9e9bb5&v=4&s=40"
+      "username": "knu",
+      "realname": "Akinori Musha",
+      "profile": "https://github.com/knu",
+      "commits": 2701,
+      "avatar": "https://avatars.githubusercontent.com/u/10236?v=4&s=40"
     },
     {
       "rank": 91,
-      "username": "TimOliver",
-      "realname": "Tim Oliver",
-      "profile": "https://github.com/TimOliver",
-      "commits": 2621,
-      "avatar": "https://avatars.githubusercontent.com/u/429119?u=98d2e07b76dcb3afdd5786b1e8fa102f2c125f01&v=4&s=40"
+      "username": "keijiro",
+      "realname": "Keijiro Takahashi",
+      "profile": "https://github.com/keijiro",
+      "commits": 2673,
+      "avatar": "https://avatars.githubusercontent.com/u/343936?u=b6fa096837340c2b4783bbf3b3ec88f8387d1849&v=4&s=40"
     },
     {
       "rank": 92,
-      "username": "sapphi-red",
-      "realname": "翠",
-      "profile": "https://github.com/sapphi-red",
-      "commits": 2614,
-      "avatar": "https://avatars.githubusercontent.com/u/49056869?u=ec70859392ec0140d60446f7815ad2bf857904fd&v=4&s=40"
+      "username": "koic",
+      "realname": "Koichi ITO",
+      "profile": "https://github.com/koic",
+      "commits": 2644,
+      "avatar": "https://avatars.githubusercontent.com/u/13203?u=60f42a553b09bc71f5e399845142fba0ca9e9bb5&v=4&s=40"
     },
     {
       "rank": 93,
-      "username": "kenjinote",
-      "realname": "kenji",
-      "profile": "https://github.com/kenjinote",
-      "commits": 2556,
-      "avatar": "https://avatars.githubusercontent.com/u/2605401?u=eedb455e76cb25f023a3626808cd572b7df70ef7&v=4&s=40"
+      "username": "Kuniwak",
+      "realname": "Yuki Kokubun",
+      "profile": "https://github.com/Kuniwak",
+      "commits": 2624,
+      "avatar": "https://avatars.githubusercontent.com/u/1124024?u=ef9d17365addc6f7b8df7de8cdc12162c7de636b&v=4&s=40"
     },
     {
       "rank": 94,
-      "username": "cxxxr",
-      "realname": "cxxxr",
-      "profile": "https://github.com/cxxxr",
-      "commits": 2542,
-      "avatar": "https://avatars.githubusercontent.com/u/13656378?u=184c029089a7535cc390909d6fe72a6660e3d423&v=4&s=40"
+      "username": "TimOliver",
+      "realname": "Tim Oliver",
+      "profile": "https://github.com/TimOliver",
+      "commits": 2622,
+      "avatar": "https://avatars.githubusercontent.com/u/429119?u=98d2e07b76dcb3afdd5786b1e8fa102f2c125f01&v=4&s=40"
     },
     {
       "rank": 95,
-      "username": "anatawa12",
-      "realname": "anatawa12",
-      "profile": "https://github.com/anatawa12",
-      "commits": 2532,
-      "avatar": "https://avatars.githubusercontent.com/u/22656849?v=4&s=40"
-    },
-    {
-      "rank": 96,
-      "username": "Watson1978",
-      "realname": "Shizuo Fujita",
-      "profile": "https://github.com/Watson1978",
-      "commits": 2529,
-      "avatar": "https://avatars.githubusercontent.com/u/199156?u=34ecec4ae9a7aa538e37c2c499303f4c219c8a5b&v=4&s=40"
-    },
-    {
-      "rank": 97,
-      "username": "masuidrive",
-      "realname": "Yuichiro MASUI",
-      "profile": "https://github.com/masuidrive",
-      "commits": 2435,
-      "avatar": "https://avatars.githubusercontent.com/u/12104?v=4&s=40"
-    },
-    {
-      "rank": 98,
-      "username": "ymotongpoo",
-      "realname": "Yoshi Yamaguchi",
-      "profile": "https://github.com/ymotongpoo",
-      "commits": 2432,
-      "avatar": "https://avatars.githubusercontent.com/u/145104?u=aceabad51967151eb61ea752273962360b910e10&v=4&s=40"
-    },
-    {
-      "rank": 99,
-      "username": "craftzdog",
-      "realname": "Takuya Matsuyama",
-      "profile": "https://github.com/craftzdog",
-      "commits": 2410,
-      "avatar": "https://avatars.githubusercontent.com/u/1332805?u=5b6e5cff00fb7e5ff533f3d3a0f5aa71b54337d4&v=4&s=40"
-    },
-    {
-      "rank": 100,
-      "username": "konn",
-      "realname": "Hiromi Ishii",
-      "profile": "https://github.com/konn",
-      "commits": 2401,
-      "avatar": "https://avatars.githubusercontent.com/u/21860?u=90a1b2ace34adc2da9619af7f7839fd2e38a67eb&v=4&s=40"
-    },
-    {
-      "rank": 101,
-      "username": "bobbens",
-      "realname": "Edgar Simo-Serra",
-      "profile": "https://github.com/bobbens",
-      "commits": 2400,
-      "avatar": "https://avatars.githubusercontent.com/u/54677?v=4&s=40"
-    },
-    {
-      "rank": 102,
-      "username": "kou",
-      "realname": "Sutou Kouhei",
-      "profile": "https://github.com/kou",
-      "commits": 2386,
-      "avatar": "https://avatars.githubusercontent.com/u/27350?v=4&s=40"
-    },
-    {
-      "rank": 103,
-      "username": "SoraSuegami",
-      "realname": "Sora Suegami",
-      "profile": "https://github.com/SoraSuegami",
-      "commits": 2349,
-      "avatar": "https://avatars.githubusercontent.com/u/31360991?u=bbd1d433265e34576c43ca25f5350412473ad6bb&v=4&s=40"
-    },
-    {
-      "rank": 104,
       "username": "AungKaung1928",
       "realname": "Aung Kaung Myat",
       "profile": "https://github.com/AungKaung1928",
-      "commits": 2322,
+      "commits": 2604,
       "avatar": "https://avatars.githubusercontent.com/u/103877301?u=c89d02f90bf232af2aa739d748ecea9727f1f746&v=4&s=40"
     },
     {
-      "rank": 105,
-      "username": "zapabob",
-      "realname": "峯岸 亮",
-      "profile": "https://github.com/zapabob",
-      "commits": 2302,
-      "avatar": "https://avatars.githubusercontent.com/u/130830376?u=305e7e1d44445030467027c1de223586e0b9d3a6&v=4&s=40"
-    },
-    {
-      "rank": 106,
-      "username": "udzura",
-      "realname": "Kondo Uchio",
-      "profile": "https://github.com/udzura",
-      "commits": 2284,
-      "avatar": "https://avatars.githubusercontent.com/u/91011?u=c06ef3d14ad9739abb590476ce370fb4b9f82f30&v=4&s=40"
-    },
-    {
-      "rank": 107,
-      "username": "moriyoshi",
-      "realname": "Moriyoshi Koizumi",
-      "profile": "https://github.com/moriyoshi",
-      "commits": 2226,
-      "avatar": "https://avatars.githubusercontent.com/u/18755?u=f97f0d92297bd510d1146f5ec2fcba55cc063777&v=4&s=40"
-    },
-    {
-      "rank": 108,
-      "username": "sigma7863",
-      "realname": "Sigma",
-      "profile": "https://github.com/sigma7863",
-      "commits": 2225,
-      "avatar": "https://avatars.githubusercontent.com/u/168486811?u=472b84229dd917071aec7f11ad5f204d456a1c6b&v=4&s=40"
-    },
-    {
-      "rank": 109,
-      "username": "hewigovens",
-      "realname": "Tao Xu",
-      "profile": "https://github.com/hewigovens",
-      "commits": 2215,
-      "avatar": "https://avatars.githubusercontent.com/u/360470?u=48531c6f1136ff4cdd3302f2e6bf6c73fcdf1742&v=4&s=40"
-    },
-    {
-      "rank": 110,
-      "username": "kazuho",
-      "realname": "Kazuho Oku",
-      "profile": "https://github.com/kazuho",
-      "commits": 2213,
-      "avatar": "https://avatars.githubusercontent.com/u/41567?v=4&s=40"
-    },
-    {
-      "rank": 111,
-      "username": "koron",
-      "realname": "MURAOKA Taro",
-      "profile": "https://github.com/koron",
-      "commits": 2200,
-      "avatar": "https://avatars.githubusercontent.com/u/468368?v=4&s=40"
-    },
-    {
-      "rank": 112,
-      "username": "AkihiroSuda",
-      "realname": "Akihiro Suda",
-      "profile": "https://github.com/AkihiroSuda",
-      "commits": 2189,
-      "avatar": "https://avatars.githubusercontent.com/u/9248427?v=4&s=40"
-    },
-    {
-      "rank": 113,
-      "username": "Hiroshiba",
-      "realname": "Hiroshiba",
-      "profile": "https://github.com/Hiroshiba",
-      "commits": 2114,
-      "avatar": "https://avatars.githubusercontent.com/u/4987327?u=ae64d95ad89d0b5247a0090077b0ac8a3ebb5874&v=4&s=40"
-    },
-    {
-      "rank": 114,
-      "username": "yuuki",
-      "realname": "Yuuki TSUBOUCHI",
-      "profile": "https://github.com/yuuki",
-      "commits": 2114,
-      "avatar": "https://avatars.githubusercontent.com/u/473708?v=4&s=40"
-    },
-    {
-      "rank": 115,
-      "username": "mosuka",
-      "realname": "Minoru OSUKA",
-      "profile": "https://github.com/mosuka",
-      "commits": 2110,
-      "avatar": "https://avatars.githubusercontent.com/u/970948?u=ecccb3d231052f35d32b01ed7eedc4e16253c7fc&v=4&s=40"
-    },
-    {
-      "rank": 116,
-      "username": "sorah",
-      "realname": "Sorah Fukumori",
-      "profile": "https://github.com/sorah",
-      "commits": 2101,
-      "avatar": "https://avatars.githubusercontent.com/u/29440?u=edb1649250c65e786f7da69605973142d6509dc7&v=4&s=40"
-    },
-    {
-      "rank": 117,
-      "username": "RobertTLange",
-      "realname": "Robert Tjarko Lange",
-      "profile": "https://github.com/RobertTLange",
-      "commits": 2094,
-      "avatar": "https://avatars.githubusercontent.com/u/20374662?u=e0698b272bf419d88e4a32bae7d29cf22165e189&v=4&s=40"
-    },
-    {
-      "rank": 118,
-      "username": "JohnTitor",
-      "realname": "Yuki Okushi",
-      "profile": "https://github.com/JohnTitor",
-      "commits": 2081,
-      "avatar": "https://avatars.githubusercontent.com/u/25030997?u=db71533f10e17ce4e132dd0f80043e8e8160802f&v=4&s=40"
-    },
-    {
-      "rank": 119,
-      "username": "wadackel",
-      "realname": "tsuyoshi wada",
-      "profile": "https://github.com/wadackel",
-      "commits": 2081,
-      "avatar": "https://avatars.githubusercontent.com/u/5393238?u=2a14976c5766ee2ce55598a26152c69367356b22&v=4&s=40"
-    },
-    {
-      "rank": 120,
+      "rank": 96,
       "username": "hashrock",
       "realname": "hashrock",
       "profile": "https://github.com/hashrock",
-      "commits": 2076,
+      "commits": 2603,
       "avatar": "https://avatars.githubusercontent.com/u/3132889?u=36c3e44701737ca935b228b80cde5cbd4b76a9bf&v=4&s=40"
     },
     {
-      "rank": 121,
-      "username": "mopemope",
-      "realname": "Yutaka Matsubara",
-      "profile": "https://github.com/mopemope",
-      "commits": 2063,
-      "avatar": "https://avatars.githubusercontent.com/u/22645?v=4&s=40"
+      "rank": 97,
+      "username": "Watson1978",
+      "realname": "Shizuo Fujita",
+      "profile": "https://github.com/Watson1978",
+      "commits": 2592,
+      "avatar": "https://avatars.githubusercontent.com/u/199156?u=34ecec4ae9a7aa538e37c2c499303f4c219c8a5b&v=4&s=40"
     },
     {
-      "rank": 122,
-      "username": "sorairolake",
-      "realname": "Shun Sakai",
-      "profile": "https://github.com/sorairolake",
-      "commits": 2020,
-      "avatar": "https://avatars.githubusercontent.com/u/48999343?u=09c033fd197c0071c112b3d0a1ca0431b1a411f5&v=4&s=40"
+      "rank": 98,
+      "username": "anatawa12",
+      "realname": "anatawa12",
+      "profile": "https://github.com/anatawa12",
+      "commits": 2573,
+      "avatar": "https://avatars.githubusercontent.com/u/22656849?v=4&s=40"
     },
     {
-      "rank": 123,
-      "username": "jsakamoto",
-      "profile": "https://github.com/jsakamoto",
-      "commits": 1947,
-      "avatar": "https://avatars.githubusercontent.com/u/95908?v=4&s=40"
+      "rank": 99,
+      "username": "moriyoshi",
+      "realname": "Moriyoshi Koizumi",
+      "profile": "https://github.com/moriyoshi",
+      "commits": 2566,
+      "avatar": "https://avatars.githubusercontent.com/u/18755?u=f97f0d92297bd510d1146f5ec2fcba55cc063777&v=4&s=40"
     },
     {
-      "rank": 124,
-      "username": "kazeburo",
-      "realname": "Masahiro Nagano",
-      "profile": "https://github.com/kazeburo",
-      "commits": 1947,
-      "avatar": "https://avatars.githubusercontent.com/u/46764?u=167181969969deb6dbecb5bca519db379e413e6d&v=4&s=40"
+      "rank": 100,
+      "username": "kenjinote",
+      "realname": "kenji",
+      "profile": "https://github.com/kenjinote",
+      "commits": 2530,
+      "avatar": "https://avatars.githubusercontent.com/u/2605401?u=eedb455e76cb25f023a3626808cd572b7df70ef7&v=4&s=40"
     },
     {
-      "rank": 125,
-      "username": "neka-nat",
-      "realname": "k-tanaka",
-      "profile": "https://github.com/neka-nat",
-      "commits": 1907,
-      "avatar": "https://avatars.githubusercontent.com/u/991515?u=ddc531a7af648a4590b51735b5c6d68ec6c0367f&v=4&s=40"
+      "rank": 101,
+      "username": "ymotongpoo",
+      "realname": "Yoshi Yamaguchi",
+      "profile": "https://github.com/ymotongpoo",
+      "commits": 2522,
+      "avatar": "https://avatars.githubusercontent.com/u/145104?u=aceabad51967151eb61ea752273962360b910e10&v=4&s=40"
     },
     {
-      "rank": 126,
-      "username": "dsh0416",
-      "realname": "Delton Ding",
-      "profile": "https://github.com/dsh0416",
-      "commits": 1856,
-      "avatar": "https://avatars.githubusercontent.com/u/2303500?u=f718d3f7a5915d54cfa5607ad27c930778de7bab&v=4&s=40"
+      "rank": 102,
+      "username": "sapphi-red",
+      "realname": "翠",
+      "profile": "https://github.com/sapphi-red",
+      "commits": 2509,
+      "avatar": "https://avatars.githubusercontent.com/u/49056869?u=ec70859392ec0140d60446f7815ad2bf857904fd&v=4&s=40"
     },
     {
-      "rank": 127,
-      "username": "yutkat",
-      "realname": "Yuta Katayama",
-      "profile": "https://github.com/yutkat",
-      "commits": 1855,
-      "avatar": "https://avatars.githubusercontent.com/u/8683947?u=c9e8629a2414157cdf3c7a9f354a4c457daf3b5f&v=4&s=40"
+      "rank": 103,
+      "username": "konn",
+      "realname": "Hiromi Ishii",
+      "profile": "https://github.com/konn",
+      "commits": 2488,
+      "avatar": "https://avatars.githubusercontent.com/u/21860?u=90a1b2ace34adc2da9619af7f7839fd2e38a67eb&v=4&s=40"
     },
     {
-      "rank": 128,
-      "username": "kyamagu",
-      "realname": "Kota Yamaguchi",
-      "profile": "https://github.com/kyamagu",
-      "commits": 1841,
-      "avatar": "https://avatars.githubusercontent.com/u/1190780?u=36adbe8e27260e478177544e1283695f87515d81&v=4&s=40"
+      "rank": 104,
+      "username": "kou",
+      "realname": "Sutou Kouhei",
+      "profile": "https://github.com/kou",
+      "commits": 2479,
+      "avatar": "https://avatars.githubusercontent.com/u/27350?v=4&s=40"
     },
     {
-      "rank": 129,
-      "username": "mayocream",
-      "realname": "Mayo Takanashi",
-      "profile": "https://github.com/mayocream",
-      "commits": 1800,
-      "avatar": "https://avatars.githubusercontent.com/u/35420264?u=c68292fbb19178c6f5979f4b4614e8a651e7f1aa&v=4&s=40"
+      "rank": 105,
+      "username": "craftzdog",
+      "realname": "Takuya Matsuyama",
+      "profile": "https://github.com/craftzdog",
+      "commits": 2471,
+      "avatar": "https://avatars.githubusercontent.com/u/1332805?u=5b6e5cff00fb7e5ff533f3d3a0f5aa71b54337d4&v=4&s=40"
     },
     {
-      "rank": 130,
+      "rank": 106,
+      "username": "SoraSuegami",
+      "realname": "Sora Suegami",
+      "profile": "https://github.com/SoraSuegami",
+      "commits": 2429,
+      "avatar": "https://avatars.githubusercontent.com/u/31360991?u=bbd1d433265e34576c43ca25f5350412473ad6bb&v=4&s=40"
+    },
+    {
+      "rank": 107,
+      "username": "kazuho",
+      "realname": "Kazuho Oku",
+      "profile": "https://github.com/kazuho",
+      "commits": 2383,
+      "avatar": "https://avatars.githubusercontent.com/u/41567?v=4&s=40"
+    },
+    {
+      "rank": 108,
+      "username": "bobbens",
+      "realname": "Edgar Simo-Serra",
+      "profile": "https://github.com/bobbens",
+      "commits": 2347,
+      "avatar": "https://avatars.githubusercontent.com/u/54677?v=4&s=40"
+    },
+    {
+      "rank": 109,
+      "username": "udzura",
+      "realname": "Kondo Uchio",
+      "profile": "https://github.com/udzura",
+      "commits": 2329,
+      "avatar": "https://avatars.githubusercontent.com/u/91011?u=c06ef3d14ad9739abb590476ce370fb4b9f82f30&v=4&s=40"
+    },
+    {
+      "rank": 110,
       "username": "GalvinGao",
       "realname": "GalvinGao",
       "profile": "https://github.com/GalvinGao",
-      "commits": 1773,
+      "commits": 2304,
       "avatar": "https://avatars.githubusercontent.com/u/12567059?u=9109564a578504815778fc2a8913f7af6a36b35e&v=4&s=40"
     },
     {
+      "rank": 111,
+      "username": "hewigovens",
+      "realname": "Tao Xu",
+      "profile": "https://github.com/hewigovens",
+      "commits": 2284,
+      "avatar": "https://avatars.githubusercontent.com/u/360470?u=48531c6f1136ff4cdd3302f2e6bf6c73fcdf1742&v=4&s=40"
+    },
+    {
+      "rank": 112,
+      "username": "wadackel",
+      "realname": "tsuyoshi wada",
+      "profile": "https://github.com/wadackel",
+      "commits": 2281,
+      "avatar": "https://avatars.githubusercontent.com/u/5393238?u=2a14976c5766ee2ce55598a26152c69367356b22&v=4&s=40"
+    },
+    {
+      "rank": 113,
+      "username": "mosuka",
+      "realname": "Minoru OSUKA",
+      "profile": "https://github.com/mosuka",
+      "commits": 2242,
+      "avatar": "https://avatars.githubusercontent.com/u/970948?u=ecccb3d231052f35d32b01ed7eedc4e16253c7fc&v=4&s=40"
+    },
+    {
+      "rank": 114,
+      "username": "koron",
+      "realname": "MURAOKA Taro",
+      "profile": "https://github.com/koron",
+      "commits": 2214,
+      "avatar": "https://avatars.githubusercontent.com/u/468368?v=4&s=40"
+    },
+    {
+      "rank": 115,
+      "username": "sigma7863",
+      "realname": "Sigma",
+      "profile": "https://github.com/sigma7863",
+      "commits": 2185,
+      "avatar": "https://avatars.githubusercontent.com/u/168486811?u=472b84229dd917071aec7f11ad5f204d456a1c6b&v=4&s=40"
+    },
+    {
+      "rank": 116,
+      "username": "AkihiroSuda",
+      "realname": "Akihiro Suda",
+      "profile": "https://github.com/AkihiroSuda",
+      "commits": 2173,
+      "avatar": "https://avatars.githubusercontent.com/u/9248427?v=4&s=40"
+    },
+    {
+      "rank": 117,
+      "username": "yuuki",
+      "realname": "Yuuki TSUBOUCHI",
+      "profile": "https://github.com/yuuki",
+      "commits": 2126,
+      "avatar": "https://avatars.githubusercontent.com/u/473708?v=4&s=40"
+    },
+    {
+      "rank": 118,
+      "username": "RobertTLange",
+      "realname": "Robert Tjarko Lange",
+      "profile": "https://github.com/RobertTLange",
+      "commits": 2115,
+      "avatar": "https://avatars.githubusercontent.com/u/20374662?u=e0698b272bf419d88e4a32bae7d29cf22165e189&v=4&s=40"
+    },
+    {
+      "rank": 119,
+      "username": "Hiroshiba",
+      "realname": "Hiroshiba",
+      "profile": "https://github.com/Hiroshiba",
+      "commits": 2105,
+      "avatar": "https://avatars.githubusercontent.com/u/4987327?u=ae64d95ad89d0b5247a0090077b0ac8a3ebb5874&v=4&s=40"
+    },
+    {
+      "rank": 120,
+      "username": "sorah",
+      "realname": "Sorah Fukumori",
+      "profile": "https://github.com/sorah",
+      "commits": 2104,
+      "avatar": "https://avatars.githubusercontent.com/u/29440?u=edb1649250c65e786f7da69605973142d6509dc7&v=4&s=40"
+    },
+    {
+      "rank": 121,
+      "username": "sorairolake",
+      "realname": "Shun Sakai",
+      "profile": "https://github.com/sorairolake",
+      "commits": 2095,
+      "avatar": "https://avatars.githubusercontent.com/u/48999343?u=09c033fd197c0071c112b3d0a1ca0431b1a411f5&v=4&s=40"
+    },
+    {
+      "rank": 122,
+      "username": "zapabob",
+      "realname": "峯岸 亮",
+      "profile": "https://github.com/zapabob",
+      "commits": 2080,
+      "avatar": "https://avatars.githubusercontent.com/u/130830376?u=305e7e1d44445030467027c1de223586e0b9d3a6&v=4&s=40"
+    },
+    {
+      "rank": 123,
+      "username": "JohnTitor",
+      "realname": "Yuki Okushi",
+      "profile": "https://github.com/JohnTitor",
+      "commits": 2075,
+      "avatar": "https://avatars.githubusercontent.com/u/25030997?u=db71533f10e17ce4e132dd0f80043e8e8160802f&v=4&s=40"
+    },
+    {
+      "rank": 124,
+      "username": "mopemope",
+      "realname": "Yutaka Matsubara",
+      "profile": "https://github.com/mopemope",
+      "commits": 2028,
+      "avatar": "https://avatars.githubusercontent.com/u/22645?v=4&s=40"
+    },
+    {
+      "rank": 125,
+      "username": "jsakamoto",
+      "profile": "https://github.com/jsakamoto",
+      "commits": 1988,
+      "avatar": "https://avatars.githubusercontent.com/u/95908?v=4&s=40"
+    },
+    {
+      "rank": 126,
+      "username": "kazeburo",
+      "realname": "Masahiro Nagano",
+      "profile": "https://github.com/kazeburo",
+      "commits": 1973,
+      "avatar": "https://avatars.githubusercontent.com/u/46764?u=167181969969deb6dbecb5bca519db379e413e6d&v=4&s=40"
+    },
+    {
+      "rank": 127,
+      "username": "neka-nat",
+      "realname": "k-tanaka",
+      "profile": "https://github.com/neka-nat",
+      "commits": 1958,
+      "avatar": "https://avatars.githubusercontent.com/u/991515?u=ddc531a7af648a4590b51735b5c6d68ec6c0367f&v=4&s=40"
+    },
+    {
+      "rank": 128,
+      "username": "dsh0416",
+      "realname": "Delton Ding",
+      "profile": "https://github.com/dsh0416",
+      "commits": 1883,
+      "avatar": "https://avatars.githubusercontent.com/u/2303500?u=f718d3f7a5915d54cfa5607ad27c930778de7bab&v=4&s=40"
+    },
+    {
+      "rank": 129,
+      "username": "kyamagu",
+      "realname": "Kota Yamaguchi",
+      "profile": "https://github.com/kyamagu",
+      "commits": 1869,
+      "avatar": "https://avatars.githubusercontent.com/u/1190780?u=36adbe8e27260e478177544e1283695f87515d81&v=4&s=40"
+    },
+    {
+      "rank": 130,
+      "username": "mayocream",
+      "realname": "Mayo Takanashi",
+      "profile": "https://github.com/mayocream",
+      "commits": 1851,
+      "avatar": "https://avatars.githubusercontent.com/u/35420264?u=c68292fbb19178c6f5979f4b4614e8a651e7f1aa&v=4&s=40"
+    },
+    {
       "rank": 131,
-      "username": "melpon",
-      "realname": "melpon",
-      "profile": "https://github.com/melpon",
-      "commits": 1770,
-      "avatar": "https://avatars.githubusercontent.com/u/816539?v=4&s=40"
+      "username": "o8vm",
+      "realname": "Hayato Ohhashi",
+      "profile": "https://github.com/o8vm",
+      "commits": 1843,
+      "avatar": "https://avatars.githubusercontent.com/u/17050637?u=ffe9de742f4e82ec07dea2b849daab32b5c394e2&v=4&s=40"
     },
     {
       "rank": 132,
-      "username": "kazunori279",
-      "realname": "Kaz Sato",
-      "profile": "https://github.com/kazunori279",
-      "commits": 1754,
-      "avatar": "https://avatars.githubusercontent.com/u/1623040?u=1bb0479b87bef8fc6f303b57850cf3da12e48988&v=4&s=40"
+      "username": "yutkat",
+      "realname": "Yuta Katayama",
+      "profile": "https://github.com/yutkat",
+      "commits": 1840,
+      "avatar": "https://avatars.githubusercontent.com/u/8683947?u=c9e8629a2414157cdf3c7a9f354a4c457daf3b5f&v=4&s=40"
     },
     {
       "rank": 133,
       "username": "NalaGinrut",
       "realname": "Roy Mu",
       "profile": "https://github.com/NalaGinrut",
-      "commits": 1746,
+      "commits": 1814,
       "avatar": "https://avatars.githubusercontent.com/u/19734?v=4&s=40"
     },
     {
       "rank": 134,
-      "username": "Fuuzetsu",
-      "realname": "Mateusz Kowalczyk",
-      "profile": "https://github.com/Fuuzetsu",
-      "commits": 1744,
-      "avatar": "https://avatars.githubusercontent.com/u/893115?u=2b3ed8e56b6289d8b885f397f57ca41c35b1f1cc&v=4&s=40"
+      "username": "melpon",
+      "realname": "melpon",
+      "profile": "https://github.com/melpon",
+      "commits": 1777,
+      "avatar": "https://avatars.githubusercontent.com/u/816539?v=4&s=40"
     },
     {
       "rank": 135,
-      "username": "privatenumber",
-      "realname": "Hiroki Osame",
-      "profile": "https://github.com/privatenumber",
-      "commits": 1714,
-      "avatar": "https://avatars.githubusercontent.com/u/1075694?u=7f766073ee609bfb8876e1ae2b55ace083c1c19c&v=4&s=40"
+      "username": "Fuuzetsu",
+      "realname": "Mateusz Kowalczyk",
+      "profile": "https://github.com/Fuuzetsu",
+      "commits": 1751,
+      "avatar": "https://avatars.githubusercontent.com/u/893115?u=2b3ed8e56b6289d8b885f397f57ca41c35b1f1cc&v=4&s=40"
     },
     {
       "rank": 136,
-      "username": "norbusan",
-      "realname": "Norbert Preining",
-      "profile": "https://github.com/norbusan",
-      "commits": 1705,
-      "avatar": "https://avatars.githubusercontent.com/u/1735589?v=4&s=40"
+      "username": "kazunori279",
+      "realname": "Kaz Sato",
+      "profile": "https://github.com/kazunori279",
+      "commits": 1734,
+      "avatar": "https://avatars.githubusercontent.com/u/1623040?u=1bb0479b87bef8fc6f303b57850cf3da12e48988&v=4&s=40"
     },
     {
       "rank": 137,
-      "username": "nwiizo",
-      "realname": "nwiizo",
-      "profile": "https://github.com/nwiizo",
-      "commits": 1689,
-      "avatar": "https://avatars.githubusercontent.com/u/12461120?u=82a37d37019cf4a2fc7e52fb78f43d4accb0eaef&v=4&s=40"
-    },
-    {
-      "rank": 138,
-      "username": "inokawa",
-      "profile": "https://github.com/inokawa",
-      "commits": 1684,
-      "avatar": "https://avatars.githubusercontent.com/u/48897392?u=7b703f55be4c10ef70e23d0c2583389ce4de6a4d&v=4&s=40"
-    },
-    {
-      "rank": 139,
-      "username": "viasnake",
-      "realname": "snake",
-      "profile": "https://github.com/viasnake",
-      "commits": 1677,
-      "avatar": "https://avatars.githubusercontent.com/u/6961187?u=5866decb7f5f3aa4640132af45217b0953004bf1&v=4&s=40"
-    },
-    {
-      "rank": 140,
-      "username": "shyouhei",
-      "realname": "卜部昌平",
-      "profile": "https://github.com/shyouhei",
-      "commits": 1667,
-      "avatar": "https://avatars.githubusercontent.com/u/15377?v=4&s=40"
-    },
-    {
-      "rank": 141,
-      "username": "fygar256",
-      "realname": "Taisuke Maekawa",
-      "profile": "https://github.com/fygar256",
-      "commits": 1664,
-      "avatar": "https://avatars.githubusercontent.com/u/33965063?v=4&s=40"
-    },
-    {
-      "rank": 142,
-      "username": "bea4dev",
-      "realname": "bea4dev",
-      "profile": "https://github.com/bea4dev",
-      "commits": 1661,
-      "avatar": "https://avatars.githubusercontent.com/u/34712108?u=2961680660e442542fc2c12541e69ef328b1f7c9&v=4&s=40"
-    },
-    {
-      "rank": 143,
-      "username": "Comamoca",
-      "realname": "Comamoca",
-      "profile": "https://github.com/Comamoca",
-      "commits": 1661,
-      "avatar": "https://avatars.githubusercontent.com/u/93137338?u=95a9601ff7e08488494cca78d0cd4958a13beefb&v=4&s=40"
-    },
-    {
-      "rank": 144,
-      "username": "hotchpotch",
-      "realname": "Yuichi Tateno (secon",
-      "profile": "https://github.com/hotchpotch",
-      "commits": 1659,
-      "avatar": "https://avatars.githubusercontent.com/u/3500?u=d235aec3808ef2294578dfa29bde62e2fbf5636b&v=4&s=40"
-    },
-    {
-      "rank": 145,
       "username": "otiai10",
       "realname": "Hiromu OCHIAI",
       "profile": "https://github.com/otiai10",
-      "commits": 1657,
+      "commits": 1712,
       "avatar": "https://avatars.githubusercontent.com/u/931554?u=84ea927ebd7a80ddcb8bf7a05700c1da68c4c485&v=4&s=40"
     },
     {
-      "rank": 146,
-      "username": "leaysgur",
-      "realname": "Yuji Sugiura",
-      "profile": "https://github.com/leaysgur",
-      "commits": 1651,
-      "avatar": "https://avatars.githubusercontent.com/u/6259812?u=28e36fb88a7aca1a00b81e335f4e83203a306599&v=4&s=40"
-    },
-    {
-      "rank": 147,
-      "username": "kt3k",
-      "realname": "Yoshiya Hinosawa",
-      "profile": "https://github.com/kt3k",
-      "commits": 1635,
-      "avatar": "https://avatars.githubusercontent.com/u/613956?u=34a0122679ee26a9c099445e807b800d6f52341b&v=4&s=40"
-    },
-    {
-      "rank": 148,
-      "username": "NicolasDorier",
-      "realname": "Nicolas Dorier",
-      "profile": "https://github.com/NicolasDorier",
-      "commits": 1595,
-      "avatar": "https://avatars.githubusercontent.com/u/3020646?u=256d78207f88d303d61b62060a309657276cf6cb&v=4&s=40"
-    },
-    {
-      "rank": 149,
+      "rank": 138,
       "username": "coliff",
       "realname": "Christian Oliff",
       "profile": "https://github.com/coliff",
-      "commits": 1594,
+      "commits": 1699,
       "avatar": "https://avatars.githubusercontent.com/u/1212885?u=bd7cef77d79c6a0a734f1853eb22c201d52dd67b&v=4&s=40"
     },
     {
-      "rank": 150,
+      "rank": 139,
+      "username": "inokawa",
+      "profile": "https://github.com/inokawa",
+      "commits": 1690,
+      "avatar": "https://avatars.githubusercontent.com/u/48897392?u=7b703f55be4c10ef70e23d0c2583389ce4de6a4d&v=4&s=40"
+    },
+    {
+      "rank": 140,
+      "username": "nwiizo",
+      "realname": "nwiizo",
+      "profile": "https://github.com/nwiizo",
+      "commits": 1683,
+      "avatar": "https://avatars.githubusercontent.com/u/12461120?u=82a37d37019cf4a2fc7e52fb78f43d4accb0eaef&v=4&s=40"
+    },
+    {
+      "rank": 141,
+      "username": "norbusan",
+      "realname": "Norbert Preining",
+      "profile": "https://github.com/norbusan",
+      "commits": 1677,
+      "avatar": "https://avatars.githubusercontent.com/u/1735589?v=4&s=40"
+    },
+    {
+      "rank": 142,
+      "username": "fygar256",
+      "realname": "Taisuke Maekawa",
+      "profile": "https://github.com/fygar256",
+      "commits": 1674,
+      "avatar": "https://avatars.githubusercontent.com/u/33965063?v=4&s=40"
+    },
+    {
+      "rank": 143,
+      "username": "leaysgur",
+      "realname": "Yuji Sugiura",
+      "profile": "https://github.com/leaysgur",
+      "commits": 1671,
+      "avatar": "https://avatars.githubusercontent.com/u/6259812?u=28e36fb88a7aca1a00b81e335f4e83203a306599&v=4&s=40"
+    },
+    {
+      "rank": 144,
+      "username": "bea4dev",
+      "realname": "bea4dev",
+      "profile": "https://github.com/bea4dev",
+      "commits": 1667,
+      "avatar": "https://avatars.githubusercontent.com/u/34712108?u=2961680660e442542fc2c12541e69ef328b1f7c9&v=4&s=40"
+    },
+    {
+      "rank": 145,
+      "username": "hotchpotch",
+      "realname": "Yuichi Tateno (secon",
+      "profile": "https://github.com/hotchpotch",
+      "commits": 1665,
+      "avatar": "https://avatars.githubusercontent.com/u/3500?u=d235aec3808ef2294578dfa29bde62e2fbf5636b&v=4&s=40"
+    },
+    {
+      "rank": 146,
+      "username": "viasnake",
+      "realname": "snake",
+      "profile": "https://github.com/viasnake",
+      "commits": 1662,
+      "avatar": "https://avatars.githubusercontent.com/u/6961187?u=5866decb7f5f3aa4640132af45217b0953004bf1&v=4&s=40"
+    },
+    {
+      "rank": 147,
       "username": "kjj6198",
       "realname": "Kalan",
       "profile": "https://github.com/kjj6198",
-      "commits": 1591,
+      "commits": 1661,
       "avatar": "https://avatars.githubusercontent.com/u/6581081?u=93481efb426230319000c10f8b2c1831d984904f&v=4&s=40"
     },
     {
+      "rank": 148,
+      "username": "Comamoca",
+      "realname": "Comamoca",
+      "profile": "https://github.com/Comamoca",
+      "commits": 1658,
+      "avatar": "https://avatars.githubusercontent.com/u/93137338?u=95a9601ff7e08488494cca78d0cd4958a13beefb&v=4&s=40"
+    },
+    {
+      "rank": 149,
+      "username": "privatenumber",
+      "realname": "Hiroki Osame",
+      "profile": "https://github.com/privatenumber",
+      "commits": 1651,
+      "avatar": "https://avatars.githubusercontent.com/u/1075694?u=7f766073ee609bfb8876e1ae2b55ace083c1c19c&v=4&s=40"
+    },
+    {
+      "rank": 150,
+      "username": "NicolasDorier",
+      "realname": "Nicolas Dorier",
+      "profile": "https://github.com/NicolasDorier",
+      "commits": 1634,
+      "avatar": "https://avatars.githubusercontent.com/u/3020646?u=256d78207f88d303d61b62060a309657276cf6cb&v=4&s=40"
+    },
+    {
       "rank": 151,
-      "username": "seratch",
-      "realname": "Kazuhiro Sera",
-      "profile": "https://github.com/seratch",
-      "commits": 1589,
-      "avatar": "https://avatars.githubusercontent.com/u/19658?u=f4b4e7ec8ee32f3043d4d57aca50514113ed2328&v=4&s=40"
+      "username": "kt3k",
+      "realname": "Yoshiya Hinosawa",
+      "profile": "https://github.com/kt3k",
+      "commits": 1622,
+      "avatar": "https://avatars.githubusercontent.com/u/613956?u=34a0122679ee26a9c099445e807b800d6f52341b&v=4&s=40"
     },
     {
       "rank": 152,
-      "username": "pocke",
-      "realname": "Masataka Pocke Kuwabara",
-      "profile": "https://github.com/pocke",
-      "commits": 1560,
-      "avatar": "https://avatars.githubusercontent.com/u/4361134?v=4&s=40"
+      "username": "seratch",
+      "realname": "Kazuhiro Sera",
+      "profile": "https://github.com/seratch",
+      "commits": 1602,
+      "avatar": "https://avatars.githubusercontent.com/u/19658?u=f4b4e7ec8ee32f3043d4d57aca50514113ed2328&v=4&s=40"
     },
     {
       "rank": 153,
-      "username": "tatsuyafujisaki",
-      "realname": "Tatsuya Fujisaki",
-      "profile": "https://github.com/tatsuyafujisaki",
-      "commits": 1541,
-      "avatar": "https://avatars.githubusercontent.com/u/1838962?u=51477ec0418bd6de32928113ea3ca55d4cadc193&v=4&s=40"
+      "username": "shyouhei",
+      "realname": "卜部昌平",
+      "profile": "https://github.com/shyouhei",
+      "commits": 1595,
+      "avatar": "https://avatars.githubusercontent.com/u/15377?v=4&s=40"
     },
     {
       "rank": 154,
-      "username": "lepture",
-      "realname": "Hsiaoming Yang",
-      "profile": "https://github.com/lepture",
-      "commits": 1488,
-      "avatar": "https://avatars.githubusercontent.com/u/290496?v=4&s=40"
+      "username": "tatsuyafujisaki",
+      "realname": "Tatsuya Fujisaki",
+      "profile": "https://github.com/tatsuyafujisaki",
+      "commits": 1587,
+      "avatar": "https://avatars.githubusercontent.com/u/1838962?u=51477ec0418bd6de32928113ea3ca55d4cadc193&v=4&s=40"
     },
     {
       "rank": 155,
-      "username": "taisukef",
-      "realname": "Taisuke Fukuno",
-      "profile": "https://github.com/taisukef",
-      "commits": 1471,
-      "avatar": "https://avatars.githubusercontent.com/u/1715217?u=629ca75b389db21f45fc67e51d074a4904c92e29&v=4&s=40"
-    },
-    {
-      "rank": 156,
-      "username": "kishikawakatsumi",
-      "realname": "Kishikawa Katsumi",
-      "profile": "https://github.com/kishikawakatsumi",
-      "commits": 1465,
-      "avatar": "https://avatars.githubusercontent.com/u/40610?u=cabf5e7f214ecac0efcd3fbf04ff773ad45d5ed7&v=4&s=40"
-    },
-    {
-      "rank": 157,
       "username": "ikesyo",
       "realname": "IKEDA Sho",
       "profile": "https://github.com/ikesyo",
-      "commits": 1462,
+      "commits": 1579,
       "avatar": "https://avatars.githubusercontent.com/u/909674?u=f61c256d513193b26bce261fd950e014a13701cd&v=4&s=40"
+    },
+    {
+      "rank": 156,
+      "username": "pocke",
+      "realname": "Masataka Pocke Kuwabara",
+      "profile": "https://github.com/pocke",
+      "commits": 1507,
+      "avatar": "https://avatars.githubusercontent.com/u/4361134?v=4&s=40"
+    },
+    {
+      "rank": 157,
+      "username": "meganetaaan",
+      "realname": "Shinya Ishikawa",
+      "profile": "https://github.com/meganetaaan",
+      "commits": 1495,
+      "avatar": "https://avatars.githubusercontent.com/u/1918755?u=5c618641fe06b97c3d892d9d7691fb1ed0ee851c&v=4&s=40"
     },
     {
       "rank": 158,
       "username": "hatoo",
       "profile": "https://github.com/hatoo",
-      "commits": 1420,
+      "commits": 1478,
       "avatar": "https://avatars.githubusercontent.com/u/1667746?v=4&s=40"
     },
     {
       "rank": 159,
-      "username": "whitphx",
-      "realname": "Yuichiro Tachibana (Tsuchiya",
-      "profile": "https://github.com/whitphx",
-      "commits": 1378,
-      "avatar": "https://avatars.githubusercontent.com/u/3135397?u=bb8ef21760a59bc6bbe529439f4f8e197d07e390&v=4&s=40"
+      "username": "lepture",
+      "realname": "Hsiaoming Yang",
+      "profile": "https://github.com/lepture",
+      "commits": 1476,
+      "avatar": "https://avatars.githubusercontent.com/u/290496?v=4&s=40"
     },
     {
       "rank": 160,
-      "username": "dev-yakuza",
-      "realname": "DeKu",
-      "profile": "https://github.com/dev-yakuza",
-      "commits": 1370,
-      "avatar": "https://avatars.githubusercontent.com/u/42969906?u=d508db5b8cad1bf6e94127e8e8b2e44b23d21592&v=4&s=40"
+      "username": "yusukebe",
+      "realname": "Yusuke Wada",
+      "profile": "https://github.com/yusukebe",
+      "commits": 1456,
+      "avatar": "https://avatars.githubusercontent.com/u/10682?u=e25e17b3626c5ed31c5304a9539cff96dd36e7d1&v=4&s=40"
     },
     {
       "rank": 161,
-      "username": "shimat",
-      "realname": "shimat",
-      "profile": "https://github.com/shimat",
-      "commits": 1369,
-      "avatar": "https://avatars.githubusercontent.com/u/4434824?u=a87ecd72321652dcb0bc84667b6c6eaa7426224c&v=4&s=40"
+      "username": "taisukef",
+      "realname": "Taisuke Fukuno",
+      "profile": "https://github.com/taisukef",
+      "commits": 1454,
+      "avatar": "https://avatars.githubusercontent.com/u/1715217?u=629ca75b389db21f45fc67e51d074a4904c92e29&v=4&s=40"
     },
     {
       "rank": 162,
-      "username": "moznion",
-      "realname": "moznion",
-      "profile": "https://github.com/moznion",
-      "commits": 1368,
-      "avatar": "https://avatars.githubusercontent.com/u/1422834?u=d307cc92f232a1713b9358974ba53bdb48b8ee93&v=4&s=40"
+      "username": "kishikawakatsumi",
+      "realname": "Kishikawa Katsumi",
+      "profile": "https://github.com/kishikawakatsumi",
+      "commits": 1452,
+      "avatar": "https://avatars.githubusercontent.com/u/40610?u=cabf5e7f214ecac0efcd3fbf04ff773ad45d5ed7&v=4&s=40"
     },
     {
       "rank": 163,
-      "username": "faithandbrave",
-      "realname": "Akira Takahashi",
-      "profile": "https://github.com/faithandbrave",
-      "commits": 1368,
-      "avatar": "https://avatars.githubusercontent.com/u/240038?u=10b88c50ab06d592b415513fe79e20dd7732dd5f&v=4&s=40"
-    },
-    {
-      "rank": 164,
       "username": "baku89",
       "realname": "Baku Hashimoto",
       "profile": "https://github.com/baku89",
-      "commits": 1364,
+      "commits": 1389,
       "avatar": "https://avatars.githubusercontent.com/u/2124392?u=ec9a114f466d3bc5e85390ea4e33f3e940fc5b0e&v=4&s=40"
     },
     {
+      "rank": 164,
+      "username": "shimat",
+      "realname": "shimat",
+      "profile": "https://github.com/shimat",
+      "commits": 1383,
+      "avatar": "https://avatars.githubusercontent.com/u/4434824?u=a87ecd72321652dcb0bc84667b6c6eaa7426224c&v=4&s=40"
+    },
+    {
       "rank": 165,
-      "username": "Naturalclar",
-      "realname": "Jesse Katsumata",
-      "profile": "https://github.com/Naturalclar",
-      "commits": 1360,
-      "avatar": "https://avatars.githubusercontent.com/u/6936373?u=4edd14e6636c45d10ac6a3eecb4b3ffa6cc2bf5c&v=4&s=40"
+      "username": "dev-yakuza",
+      "realname": "DeKu",
+      "profile": "https://github.com/dev-yakuza",
+      "commits": 1369,
+      "avatar": "https://avatars.githubusercontent.com/u/42969906?u=d508db5b8cad1bf6e94127e8e8b2e44b23d21592&v=4&s=40"
     },
     {
       "rank": 166,
-      "username": "meganetaaan",
-      "realname": "Shinya Ishikawa",
-      "profile": "https://github.com/meganetaaan",
-      "commits": 1356,
-      "avatar": "https://avatars.githubusercontent.com/u/1918755?u=5c618641fe06b97c3d892d9d7691fb1ed0ee851c&v=4&s=40"
+      "username": "ShisatoYano",
+      "realname": "Shisato Yano",
+      "profile": "https://github.com/ShisatoYano",
+      "commits": 1367,
+      "avatar": "https://avatars.githubusercontent.com/u/40762735?u=59d002c710ce19249a6a0df327a815d5b4a01fa3&v=4&s=40"
     },
     {
       "rank": 167,
-      "username": "nobu",
-      "realname": "Nobuyoshi Nakada",
-      "profile": "https://github.com/nobu",
-      "commits": 1355,
-      "avatar": "https://avatars.githubusercontent.com/u/16700?u=6d2ffd91f42472c93d8238f63e36ab75301bbbd0&v=4&s=40"
+      "username": "faithandbrave",
+      "realname": "Akira Takahashi",
+      "profile": "https://github.com/faithandbrave",
+      "commits": 1363,
+      "avatar": "https://avatars.githubusercontent.com/u/240038?u=10b88c50ab06d592b415513fe79e20dd7732dd5f&v=4&s=40"
     },
     {
       "rank": 168,
-      "username": "ota-meshi",
-      "realname": "Yosuke Ota",
-      "profile": "https://github.com/ota-meshi",
-      "commits": 1349,
-      "avatar": "https://avatars.githubusercontent.com/u/16508807?u=bfb63caebfc1d3e0e2e96fd5c2dab6402b552ff0&v=4&s=40"
+      "username": "Naturalclar",
+      "realname": "Jesse Katsumata",
+      "profile": "https://github.com/Naturalclar",
+      "commits": 1362,
+      "avatar": "https://avatars.githubusercontent.com/u/6936373?u=4edd14e6636c45d10ac6a3eecb4b3ffa6cc2bf5c&v=4&s=40"
     },
     {
       "rank": 169,
+      "username": "mesqueeb",
+      "realname": "Luca Ban",
+      "profile": "https://github.com/mesqueeb",
+      "commits": 1357,
+      "avatar": "https://avatars.githubusercontent.com/u/3253920?v=4&s=40"
+    },
+    {
+      "rank": 170,
+      "username": "moznion",
+      "realname": "moznion",
+      "profile": "https://github.com/moznion",
+      "commits": 1353,
+      "avatar": "https://avatars.githubusercontent.com/u/1422834?u=d307cc92f232a1713b9358974ba53bdb48b8ee93&v=4&s=40"
+    },
+    {
+      "rank": 171,
+      "username": "piroor",
+      "realname": "YUKI \"Piro\" Hiroshi",
+      "profile": "https://github.com/piroor",
+      "commits": 1351,
+      "avatar": "https://avatars.githubusercontent.com/u/70062?u=70b1cfad1e65a349d6b9a6fae01d2d807a2db22a&v=4&s=40"
+    },
+    {
+      "rank": 172,
+      "username": "whitphx",
+      "realname": "Yuichiro Tachibana (Tsuchiya",
+      "profile": "https://github.com/whitphx",
+      "commits": 1347,
+      "avatar": "https://avatars.githubusercontent.com/u/3135397?u=bb8ef21760a59bc6bbe529439f4f8e197d07e390&v=4&s=40"
+    },
+    {
+      "rank": 173,
+      "username": "lightsound",
+      "realname": "しまぶー",
+      "profile": "https://github.com/lightsound",
+      "commits": 1344,
+      "avatar": "https://avatars.githubusercontent.com/u/8220973?u=1f20a35674da9f6c948b5edffd9134b938d17f50&v=4&s=40"
+    },
+    {
+      "rank": 174,
       "username": "cho45",
       "realname": "Satoh, Hiroh",
       "profile": "https://github.com/cho45",
@@ -1354,71 +1394,87 @@
       "avatar": "https://avatars.githubusercontent.com/u/3092?u=5814f21fad12812e6bf5d7a87e3180defc59d77e&v=4&s=40"
     },
     {
-      "rank": 170,
-      "username": "egisatoshi",
-      "realname": "Satoshi Egi",
-      "profile": "https://github.com/egisatoshi",
-      "commits": 1336,
-      "avatar": "https://avatars.githubusercontent.com/u/753926?u=550b0351eac4d38dfdf2a6c0e70dbb1a64d39918&v=4&s=40"
-    },
-    {
-      "rank": 171,
-      "username": "SachaG",
-      "realname": "Sacha Greif",
-      "profile": "https://github.com/SachaG",
-      "commits": 1333,
-      "avatar": "https://avatars.githubusercontent.com/u/358832?v=4&s=40"
-    },
-    {
-      "rank": 172,
-      "username": "lightsound",
-      "realname": "しまぶー",
-      "profile": "https://github.com/lightsound",
-      "commits": 1332,
-      "avatar": "https://avatars.githubusercontent.com/u/8220973?u=1f20a35674da9f6c948b5edffd9134b938d17f50&v=4&s=40"
-    },
-    {
-      "rank": 173,
-      "username": "xfoxfu",
-      "realname": "Yuze Fu",
-      "profile": "https://github.com/xfoxfu",
-      "commits": 1324,
-      "avatar": "https://avatars.githubusercontent.com/u/3616727?u=7f173467e83011b2121abffa11d2eeee621cd0d7&v=4&s=40"
-    },
-    {
-      "rank": 174,
-      "username": "dai",
-      "realname": "dai",
-      "profile": "https://github.com/dai",
-      "commits": 1321,
-      "avatar": "https://avatars.githubusercontent.com/u/12391?u=7a70d8770739b05ca636e0d259d657c93df18a30&v=4&s=40"
-    },
-    {
       "rank": 175,
-      "username": "dvcrn",
-      "realname": "David",
-      "profile": "https://github.com/dvcrn",
-      "commits": 1311,
-      "avatar": "https://avatars.githubusercontent.com/u/688326?u=f653e902b0e370f931eced8dc89cc09e7716b5ce&v=4&s=40"
+      "username": "ota-meshi",
+      "realname": "Yosuke Ota",
+      "profile": "https://github.com/ota-meshi",
+      "commits": 1340,
+      "avatar": "https://avatars.githubusercontent.com/u/16508807?u=bfb63caebfc1d3e0e2e96fd5c2dab6402b552ff0&v=4&s=40"
     },
     {
       "rank": 176,
-      "username": "yusukebe",
-      "realname": "Yusuke Wada",
-      "profile": "https://github.com/yusukebe",
-      "commits": 1298,
-      "avatar": "https://avatars.githubusercontent.com/u/10682?u=e25e17b3626c5ed31c5304a9539cff96dd36e7d1&v=4&s=40"
+      "username": "guo-yu",
+      "realname": "Guo Yu",
+      "profile": "https://github.com/guo-yu",
+      "commits": 1338,
+      "avatar": "https://avatars.githubusercontent.com/u/1269537?u=836d8fc1e3e028d3fa3a30c47fb8f24d4b01fbb6&v=4&s=40"
     },
     {
       "rank": 177,
-      "username": "eltociear",
-      "realname": "Ikko Eltociear Ashimine",
-      "profile": "https://github.com/eltociear",
-      "commits": 1297,
-      "avatar": "https://avatars.githubusercontent.com/u/22633385?u=29190f6c8aed91fa9574b064a9995f1e49944acf&v=4&s=40"
+      "username": "egisatoshi",
+      "realname": "Satoshi Egi",
+      "profile": "https://github.com/egisatoshi",
+      "commits": 1337,
+      "avatar": "https://avatars.githubusercontent.com/u/753926?u=550b0351eac4d38dfdf2a6c0e70dbb1a64d39918&v=4&s=40"
     },
     {
       "rank": 178,
+      "username": "foreverfl",
+      "realname": "Myeongkyu",
+      "profile": "https://github.com/foreverfl",
+      "commits": 1337,
+      "avatar": "https://avatars.githubusercontent.com/u/62031849?u=51347fad67ef4b725b5f4c4ed4e4149cb4a2a0cd&v=4&s=40"
+    },
+    {
+      "rank": 179,
+      "username": "dai",
+      "realname": "dai",
+      "profile": "https://github.com/dai",
+      "commits": 1329,
+      "avatar": "https://avatars.githubusercontent.com/u/12391?u=7a70d8770739b05ca636e0d259d657c93df18a30&v=4&s=40"
+    },
+    {
+      "rank": 180,
+      "username": "nobu",
+      "realname": "Nobuyoshi Nakada",
+      "profile": "https://github.com/nobu",
+      "commits": 1325,
+      "avatar": "https://avatars.githubusercontent.com/u/16700?u=6d2ffd91f42472c93d8238f63e36ab75301bbbd0&v=4&s=40"
+    },
+    {
+      "rank": 181,
+      "username": "nuskey8",
+      "realname": "Yusuke Nakada",
+      "profile": "https://github.com/nuskey8",
+      "commits": 1323,
+      "avatar": "https://avatars.githubusercontent.com/u/84110981?u=b6ce9c78ae90a5204ae68906ce08809fab0374b2&v=4&s=40"
+    },
+    {
+      "rank": 182,
+      "username": "xfoxfu",
+      "realname": "Yuze Fu",
+      "profile": "https://github.com/xfoxfu",
+      "commits": 1317,
+      "avatar": "https://avatars.githubusercontent.com/u/3616727?u=7f173467e83011b2121abffa11d2eeee621cd0d7&v=4&s=40"
+    },
+    {
+      "rank": 183,
+      "username": "SachaG",
+      "realname": "Sacha Greif",
+      "profile": "https://github.com/SachaG",
+      "commits": 1308,
+      "avatar": "https://avatars.githubusercontent.com/u/358832?v=4&s=40"
+    },
+    {
+      "rank": 184,
+      "username": "eltociear",
+      "realname": "Ikko Eltociear Ashimine",
+      "profile": "https://github.com/eltociear",
+      "commits": 1290,
+      "avatar": "https://avatars.githubusercontent.com/u/22633385?u=29190f6c8aed91fa9574b064a9995f1e49944acf&v=4&s=40"
+    },
+    {
+      "rank": 185,
       "username": "yude",
       "realname": "Takehiro Ogura",
       "profile": "https://github.com/yude",
@@ -1426,79 +1482,47 @@
       "avatar": "https://avatars.githubusercontent.com/u/14804458?u=a6ef405001fe9cb29db3eedaa0ad4401a15135b9&v=4&s=40"
     },
     {
-      "rank": 179,
-      "username": "piroor",
-      "realname": "YUKI \"Piro\" Hiroshi",
-      "profile": "https://github.com/piroor",
-      "commits": 1281,
-      "avatar": "https://avatars.githubusercontent.com/u/70062?u=70b1cfad1e65a349d6b9a6fae01d2d807a2db22a&v=4&s=40"
-    },
-    {
-      "rank": 180,
-      "username": "foreverfl",
-      "realname": "Myeongkyu",
-      "profile": "https://github.com/foreverfl",
-      "commits": 1274,
-      "avatar": "https://avatars.githubusercontent.com/u/62031849?u=51347fad67ef4b725b5f4c4ed4e4149cb4a2a0cd&v=4&s=40"
-    },
-    {
-      "rank": 181,
-      "username": "trust-delta",
-      "realname": "trust-delta",
-      "profile": "https://github.com/trust-delta",
-      "commits": 1271,
-      "avatar": "https://avatars.githubusercontent.com/u/150538531?u=55558096e20059c33791e625afe2e4e5c2ac1a8c&v=4&s=40"
-    },
-    {
-      "rank": 182,
-      "username": "franciscop",
-      "realname": "Francisco Presencia",
-      "profile": "https://github.com/franciscop",
-      "commits": 1266,
-      "avatar": "https://avatars.githubusercontent.com/u/2801252?u=06a543086ee54676ad5c5eb69f881d0076040b3b&v=4&s=40"
-    },
-    {
-      "rank": 183,
-      "username": "o8vm",
-      "realname": "Hayato Ohhashi",
-      "profile": "https://github.com/o8vm",
-      "commits": 1264,
-      "avatar": "https://avatars.githubusercontent.com/u/17050637?u=ffe9de742f4e82ec07dea2b849daab32b5c394e2&v=4&s=40"
-    },
-    {
-      "rank": 184,
-      "username": "takahirom",
-      "realname": "Takahiro Menju",
-      "profile": "https://github.com/takahirom",
-      "commits": 1254,
-      "avatar": "https://avatars.githubusercontent.com/u/1386930?u=ded0546028d0c2993d504475d0de5f34d8cafc24&v=4&s=40"
-    },
-    {
-      "rank": 185,
-      "username": "guo-yu",
-      "realname": "Guo Yu",
-      "profile": "https://github.com/guo-yu",
-      "commits": 1250,
-      "avatar": "https://avatars.githubusercontent.com/u/1269537?u=836d8fc1e3e028d3fa3a30c47fb8f24d4b01fbb6&v=4&s=40"
-    },
-    {
       "rank": 186,
-      "username": "c-bata",
-      "realname": "c-bata",
-      "profile": "https://github.com/c-bata",
-      "commits": 1231,
-      "avatar": "https://avatars.githubusercontent.com/u/5564044?u=1d17b5c555f94f1e4292cb8503d933bfd4de9d4f&v=4&s=40"
+      "username": "dvcrn",
+      "realname": "David",
+      "profile": "https://github.com/dvcrn",
+      "commits": 1258,
+      "avatar": "https://avatars.githubusercontent.com/u/688326?u=f653e902b0e370f931eced8dc89cc09e7716b5ce&v=4&s=40"
     },
     {
       "rank": 187,
-      "username": "daitomanabe",
-      "realname": "Daito Manabe",
-      "profile": "https://github.com/daitomanabe",
-      "commits": 1228,
-      "avatar": "https://avatars.githubusercontent.com/u/72069?u=35b7bf7edcb892336d4d48e3749cf03f97381cb8&v=4&s=40"
+      "username": "franciscop",
+      "realname": "Francisco Presencia",
+      "profile": "https://github.com/franciscop",
+      "commits": 1244,
+      "avatar": "https://avatars.githubusercontent.com/u/2801252?u=06a543086ee54676ad5c5eb69f881d0076040b3b&v=4&s=40"
     },
     {
       "rank": 188,
+      "username": "takahirom",
+      "realname": "Takahiro Menju",
+      "profile": "https://github.com/takahirom",
+      "commits": 1242,
+      "avatar": "https://avatars.githubusercontent.com/u/1386930?u=ded0546028d0c2993d504475d0de5f34d8cafc24&v=4&s=40"
+    },
+    {
+      "rank": 189,
+      "username": "trust-delta",
+      "realname": "trust-delta",
+      "profile": "https://github.com/trust-delta",
+      "commits": 1239,
+      "avatar": "https://avatars.githubusercontent.com/u/150538531?u=55558096e20059c33791e625afe2e4e5c2ac1a8c&v=4&s=40"
+    },
+    {
+      "rank": 190,
+      "username": "daitomanabe",
+      "realname": "Daito Manabe",
+      "profile": "https://github.com/daitomanabe",
+      "commits": 1238,
+      "avatar": "https://avatars.githubusercontent.com/u/72069?u=35b7bf7edcb892336d4d48e3749cf03f97381cb8&v=4&s=40"
+    },
+    {
+      "rank": 191,
       "username": "GOROman",
       "realname": "GOROman",
       "profile": "https://github.com/GOROman",
@@ -1506,126 +1530,110 @@
       "avatar": "https://avatars.githubusercontent.com/u/159089?v=4&s=40"
     },
     {
-      "rank": 189,
+      "rank": 192,
       "username": "Jxck",
       "realname": "Jxck",
       "profile": "https://github.com/Jxck",
-      "commits": 1224,
+      "commits": 1221,
       "avatar": "https://avatars.githubusercontent.com/u/322289?u=af3586c15440d3f507a06b219d9b71422d09e6c0&v=4&s=40"
     },
     {
-      "rank": 190,
-      "username": "syumai",
-      "realname": "syumai",
-      "profile": "https://github.com/syumai",
-      "commits": 1218,
-      "avatar": "https://avatars.githubusercontent.com/u/6882878?u=2d5e172e88d5a615743abfb5d92034273ab753dd&v=4&s=40"
-    },
-    {
-      "rank": 191,
-      "username": "nuskey8",
-      "realname": "Yusuke Nakada",
-      "profile": "https://github.com/nuskey8",
-      "commits": 1215,
-      "avatar": "https://avatars.githubusercontent.com/u/84110981?u=b6ce9c78ae90a5204ae68906ce08809fab0374b2&v=4&s=40"
-    },
-    {
-      "rank": 192,
-      "username": "pseudoyu",
-      "realname": "pseudoyu",
-      "profile": "https://github.com/pseudoyu",
-      "commits": 1210,
-      "avatar": "https://avatars.githubusercontent.com/u/69753389?u=12dae69e33cb57fbc9adc27b0bdc9df4be9585fe&v=4&s=40"
-    },
-    {
       "rank": 193,
-      "username": "waylandzhang",
-      "realname": "WAYLAND ZHANG",
-      "profile": "https://github.com/waylandzhang",
-      "commits": 1206,
-      "avatar": "https://avatars.githubusercontent.com/u/1622648?u=f312afa4137f70abab351b2f7bb486762519ee16&v=4&s=40"
+      "username": "fujita",
+      "realname": "FUJITA Tomonori",
+      "profile": "https://github.com/fujita",
+      "commits": 1219,
+      "avatar": "https://avatars.githubusercontent.com/u/726426?v=4&s=40"
     },
     {
       "rank": 194,
-      "username": "Makio64",
-      "realname": "Makio64",
-      "profile": "https://github.com/Makio64",
-      "commits": 1203,
-      "avatar": "https://avatars.githubusercontent.com/u/213351?v=4&s=40"
+      "username": "c-bata",
+      "realname": "c-bata",
+      "profile": "https://github.com/c-bata",
+      "commits": 1212,
+      "avatar": "https://avatars.githubusercontent.com/u/5564044?u=1d17b5c555f94f1e4292cb8503d933bfd4de9d4f&v=4&s=40"
     },
     {
       "rank": 195,
-      "username": "ShisatoYano",
-      "realname": "Shisato Yano",
-      "profile": "https://github.com/ShisatoYano",
-      "commits": 1200,
-      "avatar": "https://avatars.githubusercontent.com/u/40762735?u=59d002c710ce19249a6a0df327a815d5b4a01fa3&v=4&s=40"
+      "username": "syumai",
+      "realname": "syumai",
+      "profile": "https://github.com/syumai",
+      "commits": 1211,
+      "avatar": "https://avatars.githubusercontent.com/u/6882878?u=2d5e172e88d5a615743abfb5d92034273ab753dd&v=4&s=40"
     },
     {
       "rank": 196,
-      "username": "yamahigashi",
-      "realname": "Takayoshi Matsumoto",
-      "profile": "https://github.com/yamahigashi",
-      "commits": 1198,
-      "avatar": "https://avatars.githubusercontent.com/u/523673?u=d1616008b73eb67ac0cb37cff696af48115fdf7d&v=4&s=40"
-    },
-    {
-      "rank": 197,
-      "username": "sakai1250",
-      "realname": "sakai taigo",
-      "profile": "https://github.com/sakai1250",
-      "commits": 1189,
-      "avatar": "https://avatars.githubusercontent.com/u/92532910?u=67d0344ab56e2d5e86776c6addf5091201427f6c&v=4&s=40"
-    },
-    {
-      "rank": 198,
       "username": "p-x9",
       "profile": "https://github.com/p-x9",
-      "commits": 1189,
+      "commits": 1198,
       "avatar": "https://avatars.githubusercontent.com/u/50244599?v=4&s=40"
     },
     {
+      "rank": 197,
+      "username": "Makio64",
+      "realname": "Makio64",
+      "profile": "https://github.com/Makio64",
+      "commits": 1194,
+      "avatar": "https://avatars.githubusercontent.com/u/213351?v=4&s=40"
+    },
+    {
+      "rank": 198,
+      "username": "waylandzhang",
+      "realname": "WAYLAND ZHANG",
+      "profile": "https://github.com/waylandzhang",
+      "commits": 1190,
+      "avatar": "https://avatars.githubusercontent.com/u/1622648?u=f312afa4137f70abab351b2f7bb486762519ee16&v=4&s=40"
+    },
+    {
       "rank": 199,
-      "username": "r7kamura",
-      "realname": "Ryo Nakamura",
-      "profile": "https://github.com/r7kamura",
-      "commits": 1179,
-      "avatar": "https://avatars.githubusercontent.com/u/111689?u=64ab12304da52634277b04537b8c4260affa2b4e&v=4&s=40"
-    },
-    {
-      "rank": 200,
-      "username": "yutannihilation",
-      "realname": "Hiroaki Yutani",
-      "profile": "https://github.com/yutannihilation",
-      "commits": 1153,
-      "avatar": "https://avatars.githubusercontent.com/u/1978793?v=4&s=40"
-    },
-    {
-      "rank": 201,
       "username": "itchyny",
       "realname": "itchyny",
       "profile": "https://github.com/itchyny",
-      "commits": 1151,
+      "commits": 1159,
       "avatar": "https://avatars.githubusercontent.com/u/375258?u=a8226606854e9c6effbb3a867396a93390eaa218&v=4&s=40"
     },
     {
+      "rank": 200,
+      "username": "r7kamura",
+      "realname": "Ryo Nakamura",
+      "profile": "https://github.com/r7kamura",
+      "commits": 1156,
+      "avatar": "https://avatars.githubusercontent.com/u/111689?u=64ab12304da52634277b04537b8c4260affa2b4e&v=4&s=40"
+    },
+    {
+      "rank": 201,
+      "username": "sakai1250",
+      "realname": "sakai taigo",
+      "profile": "https://github.com/sakai1250",
+      "commits": 1153,
+      "avatar": "https://avatars.githubusercontent.com/u/92532910?u=67d0344ab56e2d5e86776c6addf5091201427f6c&v=4&s=40"
+    },
+    {
       "rank": 202,
-      "username": "kaityo256",
-      "realname": "Hiroshi Watanabe",
-      "profile": "https://github.com/kaityo256",
-      "commits": 1142,
-      "avatar": "https://avatars.githubusercontent.com/u/1335564?u=858d24a7a5b9de076144f33b504e9b10faaa48a7&v=4&s=40"
+      "username": "yutannihilation",
+      "realname": "Hiroaki Yutani",
+      "profile": "https://github.com/yutannihilation",
+      "commits": 1150,
+      "avatar": "https://avatars.githubusercontent.com/u/1978793?v=4&s=40"
     },
     {
       "rank": 203,
-      "username": "syohex",
-      "realname": "Shohei YOSHIDA",
-      "profile": "https://github.com/syohex",
-      "commits": 1135,
-      "avatar": "https://avatars.githubusercontent.com/u/554281?u=334c345f4df78e69ffa301e8588105e87f1f4241&v=4&s=40"
+      "username": "k-okada",
+      "realname": "Kei Okada",
+      "profile": "https://github.com/k-okada",
+      "commits": 1149,
+      "avatar": "https://avatars.githubusercontent.com/u/493276?v=4&s=40"
     },
     {
       "rank": 204,
+      "username": "kaityo256",
+      "realname": "Hiroshi Watanabe",
+      "profile": "https://github.com/kaityo256",
+      "commits": 1138,
+      "avatar": "https://avatars.githubusercontent.com/u/1335564?u=858d24a7a5b9de076144f33b504e9b10faaa48a7&v=4&s=40"
+    },
+    {
+      "rank": 205,
       "username": "lacolaco",
       "realname": "Suguru Inatomi",
       "profile": "https://github.com/lacolaco",
@@ -1633,75 +1641,67 @@
       "avatar": "https://avatars.githubusercontent.com/u/1529180?u=dfa087fa30271d08a6320ea49590f08a58ff4f1b&v=4&s=40"
     },
     {
-      "rank": 205,
-      "username": "yshrsmz",
-      "realname": "Yasuhiro SHIMIZU",
-      "profile": "https://github.com/yshrsmz",
-      "commits": 1124,
-      "avatar": "https://avatars.githubusercontent.com/u/654889?u=4777b8bdf3c54218d8cffdf5667473f9b9650050&v=4&s=40"
-    },
-    {
       "rank": 206,
-      "username": "XiaomingX",
-      "realname": "Y11",
-      "profile": "https://github.com/XiaomingX",
-      "commits": 1120,
-      "avatar": "https://avatars.githubusercontent.com/u/5387930?u=1cd0cfa4ab9c6e30da495e621b850e4f61a203aa&v=4&s=40"
-    },
-    {
-      "rank": 207,
-      "username": "fujita",
-      "realname": "FUJITA Tomonori",
-      "profile": "https://github.com/fujita",
-      "commits": 1117,
-      "avatar": "https://avatars.githubusercontent.com/u/726426?v=4&s=40"
-    },
-    {
-      "rank": 208,
-      "username": "iAJue",
-      "realname": "阿珏",
-      "profile": "https://github.com/iAJue",
-      "commits": 1107,
-      "avatar": "https://avatars.githubusercontent.com/u/32321958?u=92c7e485ae43955696a5690ab5343be50cace5bc&v=4&s=40"
-    },
-    {
-      "rank": 209,
-      "username": "peppy",
-      "realname": "Dean Herbert",
-      "profile": "https://github.com/peppy",
-      "commits": 1105,
-      "avatar": "https://avatars.githubusercontent.com/u/191335?u=f05638a32068429ed4ca4e75e5a8c3d08c77d1f1&v=4&s=40"
-    },
-    {
-      "rank": 210,
-      "username": "nakasyou",
-      "realname": "Shotaro Nakamura",
-      "profile": "https://github.com/nakasyou",
-      "commits": 1103,
-      "avatar": "https://avatars.githubusercontent.com/u/79000684?u=f644df3f29f0e8677a90967115774564f1d9d6ab&v=4&s=40"
-    },
-    {
-      "rank": 211,
-      "username": "tricknotes",
-      "realname": "Ryunosuke Sato",
-      "profile": "https://github.com/tricknotes",
-      "commits": 1103,
-      "avatar": "https://avatars.githubusercontent.com/u/290782?u=457c89a040827a608bb8609d03d39a17adb6d04a&v=4&s=40"
-    },
-    {
-      "rank": 212,
-      "username": "grace2riku",
-      "profile": "https://github.com/grace2riku",
-      "commits": 1098,
-      "avatar": "https://avatars.githubusercontent.com/u/34134188?v=4&s=40"
-    },
-    {
-      "rank": 213,
       "username": "miurahr",
       "realname": "Hiroshi Miura",
       "profile": "https://github.com/miurahr",
-      "commits": 1097,
+      "commits": 1128,
       "avatar": "https://avatars.githubusercontent.com/u/123720?u=4c2da6b69c31ca727d919f1776f8933c6560e99a&v=4&s=40"
+    },
+    {
+      "rank": 207,
+      "username": "pseudoyu",
+      "realname": "pseudoyu",
+      "profile": "https://github.com/pseudoyu",
+      "commits": 1126,
+      "avatar": "https://avatars.githubusercontent.com/u/69753389?u=12dae69e33cb57fbc9adc27b0bdc9df4be9585fe&v=4&s=40"
+    },
+    {
+      "rank": 208,
+      "username": "tricknotes",
+      "realname": "Ryunosuke Sato",
+      "profile": "https://github.com/tricknotes",
+      "commits": 1125,
+      "avatar": "https://avatars.githubusercontent.com/u/290782?u=457c89a040827a608bb8609d03d39a17adb6d04a&v=4&s=40"
+    },
+    {
+      "rank": 209,
+      "username": "XiaomingX",
+      "realname": "Y11",
+      "profile": "https://github.com/XiaomingX",
+      "commits": 1113,
+      "avatar": "https://avatars.githubusercontent.com/u/5387930?u=1cd0cfa4ab9c6e30da495e621b850e4f61a203aa&v=4&s=40"
+    },
+    {
+      "rank": 210,
+      "username": "miyakogi",
+      "realname": "miyaco",
+      "profile": "https://github.com/miyakogi",
+      "commits": 1113,
+      "avatar": "https://avatars.githubusercontent.com/u/3213998?u=dede01bf63c211cbba7e3d2b46669f0443ddad82&v=4&s=40"
+    },
+    {
+      "rank": 211,
+      "username": "grace2riku",
+      "profile": "https://github.com/grace2riku",
+      "commits": 1106,
+      "avatar": "https://avatars.githubusercontent.com/u/34134188?v=4&s=40"
+    },
+    {
+      "rank": 212,
+      "username": "nakasyou",
+      "realname": "Shotaro Nakamura",
+      "profile": "https://github.com/nakasyou",
+      "commits": 1105,
+      "avatar": "https://avatars.githubusercontent.com/u/79000684?u=f644df3f29f0e8677a90967115774564f1d9d6ab&v=4&s=40"
+    },
+    {
+      "rank": 213,
+      "username": "peppy",
+      "realname": "Dean Herbert",
+      "profile": "https://github.com/peppy",
+      "commits": 1100,
+      "avatar": "https://avatars.githubusercontent.com/u/191335?u=f05638a32068429ed4ca4e75e5a8c3d08c77d1f1&v=4&s=40"
     },
     {
       "rank": 214,
@@ -1713,86 +1713,110 @@
     },
     {
       "rank": 215,
-      "username": "miyakogi",
-      "realname": "miyaco",
-      "profile": "https://github.com/miyakogi",
-      "commits": 1089,
-      "avatar": "https://avatars.githubusercontent.com/u/3213998?u=dede01bf63c211cbba7e3d2b46669f0443ddad82&v=4&s=40"
+      "username": "syohex",
+      "realname": "Shohei YOSHIDA",
+      "profile": "https://github.com/syohex",
+      "commits": 1092,
+      "avatar": "https://avatars.githubusercontent.com/u/554281?u=334c345f4df78e69ffa301e8588105e87f1f4241&v=4&s=40"
     },
     {
       "rank": 216,
-      "username": "k-okada",
-      "realname": "Kei Okada",
-      "profile": "https://github.com/k-okada",
+      "username": "wusyong",
+      "realname": "Wu Yuwei",
+      "profile": "https://github.com/wusyong",
       "commits": 1084,
-      "avatar": "https://avatars.githubusercontent.com/u/493276?v=4&s=40"
+      "avatar": "https://avatars.githubusercontent.com/u/8409985?u=d19fcaeca7d38a58ebf075e73763ba23f92e30d4&v=4&s=40"
     },
     {
       "rank": 217,
-      "username": "masarakki",
-      "realname": "masarakki",
-      "profile": "https://github.com/masarakki",
-      "commits": 1054,
-      "avatar": "https://avatars.githubusercontent.com/u/26023?u=936bd9d1150b9cedc792f61977da6eab493c2bf3&v=4&s=40"
+      "username": "iAJue",
+      "realname": "阿珏",
+      "profile": "https://github.com/iAJue",
+      "commits": 1074,
+      "avatar": "https://avatars.githubusercontent.com/u/32321958?u=92c7e485ae43955696a5690ab5343be50cace5bc&v=4&s=40"
     },
     {
       "rank": 218,
-      "username": "jfbastien",
-      "realname": "JF Bastien",
-      "profile": "https://github.com/jfbastien",
-      "commits": 1047,
-      "avatar": "https://avatars.githubusercontent.com/u/298127?u=cea7d1f04218d0129069092c16ea63c19a7c4a27&v=4&s=40"
-    },
-    {
-      "rank": 219,
-      "username": "noborus",
-      "realname": "Noboru Saito",
-      "profile": "https://github.com/noborus",
-      "commits": 1045,
-      "avatar": "https://avatars.githubusercontent.com/u/2296563?u=aba171f20bd52948f1259fb5f676c98647bdeb91&v=4&s=40"
-    },
-    {
-      "rank": 220,
       "username": "matsumotory",
       "realname": "Ryosuke Matsumoto / @matsumotory",
       "profile": "https://github.com/matsumotory",
-      "commits": 1027,
+      "commits": 1073,
       "avatar": "https://avatars.githubusercontent.com/u/648437?u=f3ed5afc482e2e8d86ccc4cdafaa82d3ac188407&v=4&s=40"
     },
     {
-      "rank": 221,
+      "rank": 219,
       "username": "gera2ld",
       "realname": "Gerald",
       "profile": "https://github.com/gera2ld",
-      "commits": 1003,
+      "commits": 1053,
       "avatar": "https://avatars.githubusercontent.com/u/3139113?v=4&s=40"
+    },
+    {
+      "rank": 220,
+      "username": "masarakki",
+      "realname": "masarakki",
+      "profile": "https://github.com/masarakki",
+      "commits": 1050,
+      "avatar": "https://avatars.githubusercontent.com/u/26023?u=936bd9d1150b9cedc792f61977da6eab493c2bf3&v=4&s=40"
+    },
+    {
+      "rank": 221,
+      "username": "jfbastien",
+      "realname": "JF Bastien",
+      "profile": "https://github.com/jfbastien",
+      "commits": 1049,
+      "avatar": "https://avatars.githubusercontent.com/u/298127?u=cea7d1f04218d0129069092c16ea63c19a7c4a27&v=4&s=40"
     },
     {
       "rank": 222,
       "username": "supermomonga",
       "realname": "supermomonga",
       "profile": "https://github.com/supermomonga",
-      "commits": 982,
+      "commits": 1038,
       "avatar": "https://avatars.githubusercontent.com/u/377137?u=ef5fd613400b8c1f0f68f0b83a5aee830da17e01&v=4&s=40"
     },
     {
       "rank": 223,
-      "username": "shi3z",
-      "realname": "shi3z",
-      "profile": "https://github.com/shi3z",
-      "commits": 977,
-      "avatar": "https://avatars.githubusercontent.com/u/332821?u=c914874d8f46979d005a63cba4a6c08c37d2380c&v=4&s=40"
+      "username": "yshrsmz",
+      "realname": "Yasuhiro SHIMIZU",
+      "profile": "https://github.com/yshrsmz",
+      "commits": 1034,
+      "avatar": "https://avatars.githubusercontent.com/u/654889?u=4777b8bdf3c54218d8cffdf5667473f9b9650050&v=4&s=40"
     },
     {
       "rank": 224,
-      "username": "davetang",
-      "realname": "Dave Tang",
-      "profile": "https://github.com/davetang",
-      "commits": 963,
-      "avatar": "https://avatars.githubusercontent.com/u/2980289?v=4&s=40"
+      "username": "noborus",
+      "realname": "Noboru Saito",
+      "profile": "https://github.com/noborus",
+      "commits": 1023,
+      "avatar": "https://avatars.githubusercontent.com/u/2296563?u=aba171f20bd52948f1259fb5f676c98647bdeb91&v=4&s=40"
     },
     {
       "rank": 225,
+      "username": "shi3z",
+      "realname": "shi3z",
+      "profile": "https://github.com/shi3z",
+      "commits": 990,
+      "avatar": "https://avatars.githubusercontent.com/u/332821?u=c914874d8f46979d005a63cba4a6c08c37d2380c&v=4&s=40"
+    },
+    {
+      "rank": 226,
+      "username": "magurotuna",
+      "realname": "YT",
+      "profile": "https://github.com/magurotuna",
+      "commits": 978,
+      "avatar": "https://avatars.githubusercontent.com/u/23649474?u=4a2778ba06de1dc6bab57f8ae2678d52e0b2bb07&v=4&s=40"
+    },
+    {
+      "rank": 227,
+      "username": "fumiyasac",
+      "realname": "Fumiya Sakai",
+      "profile": "https://github.com/fumiyasac",
+      "commits": 970,
+      "avatar": "https://avatars.githubusercontent.com/u/949561?u=3c4c72d2f5e7d46497f8dbbf082e63e17f9859af&v=4&s=40"
+    },
+    {
+      "rank": 228,
       "username": "iwiwi",
       "realname": "Takuya Akiba",
       "profile": "https://github.com/iwiwi",
@@ -1800,63 +1824,55 @@
       "avatar": "https://avatars.githubusercontent.com/u/469803?v=4&s=40"
     },
     {
-      "rank": 226,
-      "username": "Kamesuta",
-      "realname": "Kamesuta",
-      "profile": "https://github.com/Kamesuta",
-      "commits": 961,
-      "avatar": "https://avatars.githubusercontent.com/u/16362824?u=1e1323fe9b0b07a17d4e789fad55aa601d3e8d46&v=4&s=40"
-    },
-    {
-      "rank": 227,
-      "username": "magurotuna",
-      "realname": "YT",
-      "profile": "https://github.com/magurotuna",
-      "commits": 945,
-      "avatar": "https://avatars.githubusercontent.com/u/23649474?u=4a2778ba06de1dc6bab57f8ae2678d52e0b2bb07&v=4&s=40"
-    },
-    {
-      "rank": 228,
-      "username": "fumiyasac",
-      "realname": "Fumiya Sakai",
-      "profile": "https://github.com/fumiyasac",
-      "commits": 942,
-      "avatar": "https://avatars.githubusercontent.com/u/949561?u=3c4c72d2f5e7d46497f8dbbf082e63e17f9859af&v=4&s=40"
-    },
-    {
       "rank": 229,
-      "username": "wasabeef",
-      "realname": "Daichi Furiya",
-      "profile": "https://github.com/wasabeef",
-      "commits": 932,
-      "avatar": "https://avatars.githubusercontent.com/u/1833474?v=4&s=40"
-    },
-    {
-      "rank": 230,
       "username": "nuta",
       "realname": "Seiya Nuta",
       "profile": "https://github.com/nuta",
-      "commits": 929,
+      "commits": 958,
       "avatar": "https://avatars.githubusercontent.com/u/5053714?u=c855dbf916188578cecedf8b81497af1d64bf6b1&v=4&s=40"
     },
     {
+      "rank": 230,
+      "username": "Kamesuta",
+      "realname": "Kamesuta",
+      "profile": "https://github.com/Kamesuta",
+      "commits": 947,
+      "avatar": "https://avatars.githubusercontent.com/u/16362824?u=1e1323fe9b0b07a17d4e789fad55aa601d3e8d46&v=4&s=40"
+    },
+    {
       "rank": 231,
-      "username": "rinsuki",
-      "realname": "rinsuki",
-      "profile": "https://github.com/rinsuki",
-      "commits": 921,
-      "avatar": "https://avatars.githubusercontent.com/u/6533808?u=f179c4c07bd599d928a3169ba38c37f9a6402372&v=4&s=40"
+      "username": "davetang",
+      "realname": "Dave Tang",
+      "profile": "https://github.com/davetang",
+      "commits": 943,
+      "avatar": "https://avatars.githubusercontent.com/u/2980289?v=4&s=40"
     },
     {
       "rank": 232,
-      "username": "dai-shi",
-      "realname": "Daishi Kato",
-      "profile": "https://github.com/dai-shi",
-      "commits": 917,
-      "avatar": "https://avatars.githubusercontent.com/u/490574?u=be1b1d1e0a5a630f824436d58cfbf960432fe724&v=4&s=40"
+      "username": "p1ass",
+      "realname": "Naoki Kishi",
+      "profile": "https://github.com/p1ass",
+      "commits": 942,
+      "avatar": "https://avatars.githubusercontent.com/u/30015728?u=fcd73bf9c7e84e6af5365c2685b7a0a20533b388&v=4&s=40"
     },
     {
       "rank": 233,
+      "username": "wasabeef",
+      "realname": "Daichi Furiya",
+      "profile": "https://github.com/wasabeef",
+      "commits": 934,
+      "avatar": "https://avatars.githubusercontent.com/u/1833474?v=4&s=40"
+    },
+    {
+      "rank": 234,
+      "username": "rinsuki",
+      "realname": "rinsuki",
+      "profile": "https://github.com/rinsuki",
+      "commits": 920,
+      "avatar": "https://avatars.githubusercontent.com/u/6533808?u=f179c4c07bd599d928a3169ba38c37f9a6402372&v=4&s=40"
+    },
+    {
+      "rank": 235,
       "username": "pafuhana1213",
       "realname": "pafuhana1213",
       "profile": "https://github.com/pafuhana1213",
@@ -1864,119 +1880,135 @@
       "avatar": "https://avatars.githubusercontent.com/u/8957600?u=211205a35c4706fecde7f2e6be1defb410aa5789&v=4&s=40"
     },
     {
-      "rank": 234,
-      "username": "soutaro",
-      "realname": "Soutaro Matsumoto",
-      "profile": "https://github.com/soutaro",
-      "commits": 909,
-      "avatar": "https://avatars.githubusercontent.com/u/139089?u=5a4b1b73ae7f8d1dc2991bea6b2cbf43c3111a56&v=4&s=40"
-    },
-    {
-      "rank": 235,
-      "username": "repeatedly",
-      "realname": "Masahiro Nakagawa",
-      "profile": "https://github.com/repeatedly",
-      "commits": 903,
-      "avatar": "https://avatars.githubusercontent.com/u/16928?v=4&s=40"
-    },
-    {
       "rank": 236,
-      "username": "aoi1026",
-      "realname": "AOI",
-      "profile": "https://github.com/aoi1026",
-      "commits": 899,
-      "avatar": "https://avatars.githubusercontent.com/u/56523111?v=4&s=40"
-    },
-    {
-      "rank": 237,
       "username": "domenic",
       "realname": "Domenic Denicola",
       "profile": "https://github.com/domenic",
-      "commits": 898,
+      "commits": 907,
       "avatar": "https://avatars.githubusercontent.com/u/617481?v=4&s=40"
     },
     {
-      "rank": 238,
+      "rank": 237,
       "username": "jmettraux",
       "realname": "John Mettraux",
       "profile": "https://github.com/jmettraux",
-      "commits": 896,
+      "commits": 904,
       "avatar": "https://avatars.githubusercontent.com/u/3624?u=5e8066248746182bf71e5c54e57fea9a2a56393f&v=4&s=40"
     },
     {
+      "rank": 238,
+      "username": "soutaro",
+      "realname": "Soutaro Matsumoto",
+      "profile": "https://github.com/soutaro",
+      "commits": 900,
+      "avatar": "https://avatars.githubusercontent.com/u/139089?u=5a4b1b73ae7f8d1dc2991bea6b2cbf43c3111a56&v=4&s=40"
+    },
+    {
       "rank": 239,
-      "username": "taichi-ishitani",
-      "realname": "Taichi Ishitani",
-      "profile": "https://github.com/taichi-ishitani",
-      "commits": 876,
-      "avatar": "https://avatars.githubusercontent.com/u/2922232?u=648ee3e34653db857c3a854da78977131370ab7c&v=4&s=40"
+      "username": "dai-shi",
+      "realname": "Daishi Kato",
+      "profile": "https://github.com/dai-shi",
+      "commits": 898,
+      "avatar": "https://avatars.githubusercontent.com/u/490574?u=be1b1d1e0a5a630f824436d58cfbf960432fe724&v=4&s=40"
     },
     {
       "rank": 240,
-      "username": "kadamwhite",
-      "realname": "K Adam White",
-      "profile": "https://github.com/kadamwhite",
-      "commits": 851,
-      "avatar": "https://avatars.githubusercontent.com/u/442115?u=8051c429255b691167eb4b2f9c1ab32b1d628ea6&v=4&s=40"
+      "username": "repeatedly",
+      "realname": "Masahiro Nakagawa",
+      "profile": "https://github.com/repeatedly",
+      "commits": 895,
+      "avatar": "https://avatars.githubusercontent.com/u/16928?v=4&s=40"
     },
     {
       "rank": 241,
-      "username": "willnet",
-      "realname": "Shinichi Maeshima",
-      "profile": "https://github.com/willnet",
-      "commits": 846,
-      "avatar": "https://avatars.githubusercontent.com/u/82371?v=4&s=40"
+      "username": "taichi-ishitani",
+      "realname": "Taichi Ishitani",
+      "profile": "https://github.com/taichi-ishitani",
+      "commits": 894,
+      "avatar": "https://avatars.githubusercontent.com/u/2922232?u=648ee3e34653db857c3a854da78977131370ab7c&v=4&s=40"
     },
     {
       "rank": 242,
-      "username": "shogo4405",
-      "realname": "shogo4405",
-      "profile": "https://github.com/shogo4405",
-      "commits": 844,
-      "avatar": "https://avatars.githubusercontent.com/u/810189?u=949e87f101b83954d0e6a4a1c80814a5a5b636b7&v=4&s=40"
+      "username": "kadamwhite",
+      "realname": "K Adam White",
+      "profile": "https://github.com/kadamwhite",
+      "commits": 873,
+      "avatar": "https://avatars.githubusercontent.com/u/442115?u=8051c429255b691167eb4b2f9c1ab32b1d628ea6&v=4&s=40"
     },
     {
       "rank": 243,
-      "username": "aliceinwire",
-      "realname": "Arisu Tachibana",
-      "profile": "https://github.com/aliceinwire",
-      "commits": 842,
-      "avatar": "https://avatars.githubusercontent.com/u/107572?u=39dddc1a2173070bfb95564e533d75e97486d72a&v=4&s=40"
+      "username": "shogo4405",
+      "realname": "shogo4405",
+      "profile": "https://github.com/shogo4405",
+      "commits": 855,
+      "avatar": "https://avatars.githubusercontent.com/u/810189?u=949e87f101b83954d0e6a4a1c80814a5a5b636b7&v=4&s=40"
     },
     {
       "rank": 244,
-      "username": "wusyong",
-      "realname": "Wu Yuwei",
-      "profile": "https://github.com/wusyong",
-      "commits": 838,
-      "avatar": "https://avatars.githubusercontent.com/u/8409985?u=d19fcaeca7d38a58ebf075e73763ba23f92e30d4&v=4&s=40"
+      "username": "kumagi",
+      "realname": "Hiroki KUMAZAKI",
+      "profile": "https://github.com/kumagi",
+      "commits": 855,
+      "avatar": "https://avatars.githubusercontent.com/u/153341?v=4&s=40"
     },
     {
       "rank": 245,
-      "username": "lovyan03",
-      "realname": "lovyan03",
-      "profile": "https://github.com/lovyan03",
-      "commits": 832,
-      "avatar": "https://avatars.githubusercontent.com/u/42724151?u=01a30838a72fe0ee29e8206c5be866de41cdff4f&v=4&s=40"
+      "username": "aoi1026",
+      "realname": "AOI",
+      "profile": "https://github.com/aoi1026",
+      "commits": 849,
+      "avatar": "https://avatars.githubusercontent.com/u/56523111?v=4&s=40"
     },
     {
       "rank": 246,
-      "username": "motemen",
-      "realname": "Hironao OTSUBO",
-      "profile": "https://github.com/motemen",
-      "commits": 823,
-      "avatar": "https://avatars.githubusercontent.com/u/8465?v=4&s=40"
+      "username": "willnet",
+      "realname": "Shinichi Maeshima",
+      "profile": "https://github.com/willnet",
+      "commits": 837,
+      "avatar": "https://avatars.githubusercontent.com/u/82371?v=4&s=40"
     },
     {
       "rank": 247,
-      "username": "uzulla",
-      "realname": "uzulla / Junichi Ishida",
-      "profile": "https://github.com/uzulla",
-      "commits": 818,
-      "avatar": "https://avatars.githubusercontent.com/u/870716?u=8166e55e521fe6d8d418a387151442eb993d6b17&v=4&s=40"
+      "username": "lovyan03",
+      "realname": "lovyan03",
+      "profile": "https://github.com/lovyan03",
+      "commits": 825,
+      "avatar": "https://avatars.githubusercontent.com/u/42724151?u=01a30838a72fe0ee29e8206c5be866de41cdff4f&v=4&s=40"
     },
     {
       "rank": 248,
+      "username": "dreamhunter2333",
+      "realname": "Dream Hunter",
+      "profile": "https://github.com/dreamhunter2333",
+      "commits": 825,
+      "avatar": "https://avatars.githubusercontent.com/u/32295532?u=826e7cda860335b939445106f62e2d65425c8bed&v=4&s=40"
+    },
+    {
+      "rank": 249,
+      "username": "mame",
+      "realname": "Yusuke Endoh",
+      "profile": "https://github.com/mame",
+      "commits": 822,
+      "avatar": "https://avatars.githubusercontent.com/u/21557?v=4&s=40"
+    },
+    {
+      "rank": 250,
+      "username": "yoshiori",
+      "realname": "Yoshiori Shoji",
+      "profile": "https://github.com/yoshiori",
+      "commits": 822,
+      "avatar": "https://avatars.githubusercontent.com/u/78609?u=64d26cce2898dd6833a1300ba8b6c9016afff53d&v=4&s=40"
+    },
+    {
+      "rank": 251,
+      "username": "uzulla",
+      "realname": "uzulla / Junichi Ishida",
+      "profile": "https://github.com/uzulla",
+      "commits": 820,
+      "avatar": "https://avatars.githubusercontent.com/u/870716?u=8166e55e521fe6d8d418a387151442eb993d6b17&v=4&s=40"
+    },
+    {
+      "rank": 252,
       "username": "yuto-kazuma",
       "realname": "Yuto Kazuma",
       "profile": "https://github.com/yuto-kazuma",
@@ -1984,67 +2016,36 @@
       "avatar": "https://avatars.githubusercontent.com/u/250971963?u=efb02903fa0618e95e3f363ed9b9a13a4d5a63ef&v=4&s=40"
     },
     {
-      "rank": 249,
+      "rank": 253,
       "username": "hiroppy",
       "realname": "Yuta Hiroto",
       "profile": "https://github.com/hiroppy",
-      "commits": 812,
+      "commits": 811,
       "avatar": "https://avatars.githubusercontent.com/u/3367801?u=2438e6958bf11971042dc2a1cacae9dd3290beb4&v=4&s=40"
     },
     {
-      "rank": 250,
-      "username": "dreamhunter2333",
-      "realname": "Dream Hunter",
-      "profile": "https://github.com/dreamhunter2333",
-      "commits": 811,
-      "avatar": "https://avatars.githubusercontent.com/u/32295532?u=826e7cda860335b939445106f62e2d65425c8bed&v=4&s=40"
-    },
-    {
-      "rank": 251,
-      "username": "mame",
-      "realname": "Yusuke Endoh",
-      "profile": "https://github.com/mame",
-      "commits": 802,
-      "avatar": "https://avatars.githubusercontent.com/u/21557?v=4&s=40"
-    },
-    {
-      "rank": 252,
-      "username": "miya0001",
-      "realname": "Takayuki Miyauchi",
-      "profile": "https://github.com/miya0001",
-      "commits": 799,
-      "avatar": "https://avatars.githubusercontent.com/u/309946?u=73defd667d20e79dd2abf32c4cc0cd22a03af476&v=4&s=40"
-    },
-    {
-      "rank": 253,
+      "rank": 254,
       "username": "luadebug",
       "realname": "Saikari",
       "profile": "https://github.com/luadebug",
-      "commits": 799,
+      "commits": 811,
       "avatar": "https://avatars.githubusercontent.com/u/109693307?u=848d649408c77640dff7b259e274cc1706e9cb12&v=4&s=40"
     },
     {
-      "rank": 254,
-      "username": "nagadomi",
-      "profile": "https://github.com/nagadomi",
-      "commits": 797,
-      "avatar": "https://avatars.githubusercontent.com/u/287255?u=47ac15eb80d5c1ccd3f7c7e3a5d2460b65f54639&v=4&s=40"
-    },
-    {
       "rank": 255,
-      "username": "kumagi",
-      "realname": "Hiroki KUMAZAKI",
-      "profile": "https://github.com/kumagi",
-      "commits": 785,
-      "avatar": "https://avatars.githubusercontent.com/u/153341?v=4&s=40"
+      "username": "motemen",
+      "realname": "Hironao OTSUBO",
+      "profile": "https://github.com/motemen",
+      "commits": 810,
+      "avatar": "https://avatars.githubusercontent.com/u/8465?v=4&s=40"
     },
     {
       "rank": 256,
-      "username": "hannoeru",
-      "realname": "ハン / Han",
-      "profile": "https://github.com/hannoeru",
-      "commits": 781,
-      "avatar": "https://avatars.githubusercontent.com/u/16288797?u=c44c06cac93187aa1501dd964339f7b1c23f6bb6&v=4&s=40"
+      "username": "yoichiro",
+      "realname": "Yoichiro Tanaka",
+      "profile": "https://github.com/yoichiro",
+      "commits": 808,
+      "avatar": "https://avatars.githubusercontent.com/u/261787?u=a930ef8cfc0797bd699ed44210e506edaaae089f&v=4&s=40"
     }
   ]
 }
