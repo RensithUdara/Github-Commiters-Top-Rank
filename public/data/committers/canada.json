@@ -3,71 +3,71 @@
     "slug": "canada",
     "name": "Canada"
   },
-  "generatedAt": "2026-12-23T05:30:45.185Z",
+  "generatedAt": "2026-12-26T11:12:00.309Z",
   "users": [
     {
       "rank": 1,
-      "username": "stgraber",
-      "realname": "Stéphane Graber",
-      "profile": "https://github.com/stgraber",
-      "commits": 7372,
-      "avatar": "https://avatars.githubusercontent.com/u/2230599?u=abdde5daa22966908b40348decd496d8324f95af&v=4&s=40"
-    },
-    {
-      "rank": 2,
-      "username": "jamescherti",
-      "realname": "James Cherti",
-      "profile": "https://github.com/jamescherti",
-      "commits": 7304,
-      "avatar": "https://avatars.githubusercontent.com/u/60946298?u=8e377d1800250ca707f39a34ff25e12664694208&v=4&s=40"
-    },
-    {
-      "rank": 3,
       "username": "maruel",
       "realname": "M-A",
       "profile": "https://github.com/maruel",
-      "commits": 7292,
+      "commits": 7500,
       "avatar": "https://avatars.githubusercontent.com/u/75011?u=7ba0dfadb070cc614a69d5d12b7d0b8b19de5215&v=4&s=40"
     },
     {
-      "rank": 4,
-      "username": "airyland",
-      "realname": "Airyland",
-      "profile": "https://github.com/airyland",
-      "commits": 6903,
-      "avatar": "https://avatars.githubusercontent.com/u/559179?u=476048642dbc5e4c8d0e60d7bb20a03b41340a69&v=4&s=40"
-    },
-    {
-      "rank": 5,
-      "username": "vito",
-      "realname": "Alex Suraci",
-      "profile": "https://github.com/vito",
-      "commits": 6878,
-      "avatar": "https://avatars.githubusercontent.com/u/1880?u=a10924f634114c4950a1c6895d1f8f5ab8a8ab8d&v=4&s=40"
-    },
-    {
-      "rank": 6,
-      "username": "Qard",
-      "realname": "Stephen Belanger",
-      "profile": "https://github.com/Qard",
-      "commits": 6412,
-      "avatar": "https://avatars.githubusercontent.com/u/205482?u=de3265fd6a286e3e51965136cbe7a04bb9ec051a&v=4&s=40"
-    },
-    {
-      "rank": 7,
+      "rank": 2,
       "username": "bhouston",
       "realname": "Ben Houston",
       "profile": "https://github.com/bhouston",
-      "commits": 6137,
+      "commits": 7448,
       "avatar": "https://avatars.githubusercontent.com/u/588541?u=112db5ddf8ee6c5c19f56b035b9dbeddaae1897a&v=4&s=40"
     },
     {
-      "rank": 8,
+      "rank": 3,
+      "username": "stgraber",
+      "realname": "Stéphane Graber",
+      "profile": "https://github.com/stgraber",
+      "commits": 7404,
+      "avatar": "https://avatars.githubusercontent.com/u/2230599?u=abdde5daa22966908b40348decd496d8324f95af&v=4&s=40"
+    },
+    {
+      "rank": 4,
+      "username": "jamescherti",
+      "realname": "James Cherti",
+      "profile": "https://github.com/jamescherti",
+      "commits": 7342,
+      "avatar": "https://avatars.githubusercontent.com/u/60946298?u=8e377d1800250ca707f39a34ff25e12664694208&v=4&s=40"
+    },
+    {
+      "rank": 5,
+      "username": "airyland",
+      "realname": "Airyland",
+      "profile": "https://github.com/airyland",
+      "commits": 7280,
+      "avatar": "https://avatars.githubusercontent.com/u/559179?u=476048642dbc5e4c8d0e60d7bb20a03b41340a69&v=4&s=40"
+    },
+    {
+      "rank": 6,
+      "username": "vito",
+      "realname": "Alex Suraci",
+      "profile": "https://github.com/vito",
+      "commits": 7160,
+      "avatar": "https://avatars.githubusercontent.com/u/1880?u=a10924f634114c4950a1c6895d1f8f5ab8a8ab8d&v=4&s=40"
+    },
+    {
+      "rank": 7,
       "username": "cheezy",
       "realname": "Jeff Morgan",
       "profile": "https://github.com/cheezy",
-      "commits": 6122,
+      "commits": 6347,
       "avatar": "https://avatars.githubusercontent.com/u/34346?u=b056bcd45980379a59b3b123742d76ee875eaf00&v=4&s=40"
+    },
+    {
+      "rank": 8,
+      "username": "dkubb",
+      "realname": "Dan Kubb",
+      "profile": "https://github.com/dkubb",
+      "commits": 5968,
+      "avatar": "https://avatars.githubusercontent.com/u/133?u=e223b7160b75702669dbcad5e2a143de40ca55a9&v=4&s=40"
     },
     {
       "rank": 9,
@@ -82,7 +82,7 @@
       "username": "joelhooks",
       "realname": "Joel Hooks",
       "profile": "https://github.com/joelhooks",
-      "commits": 5494,
+      "commits": 5526,
       "avatar": "https://avatars.githubusercontent.com/u/86834?u=3d185667aa41d06dee4b859c3e43423024aa62ad&v=4&s=40"
     },
     {
@@ -90,7 +90,7 @@
       "username": "nicobailon",
       "realname": "Nico Bailon",
       "profile": "https://github.com/nicobailon",
-      "commits": 5335,
+      "commits": 5364,
       "avatar": "https://avatars.githubusercontent.com/u/2958133?u=a60c0e6e52c37fca59e218eb0c2e407da597e164&v=4&s=40"
     },
     {
@@ -98,7 +98,7 @@
       "username": "michaelklishin",
       "realname": "Michael Klishin",
       "profile": "https://github.com/michaelklishin",
-      "commits": 5176,
+      "commits": 5229,
       "avatar": "https://avatars.githubusercontent.com/u/1090?u=5a39ce34a2163cf39d7524da94554db91cbcda50&v=4&s=40"
     },
     {
@@ -106,7 +106,7 @@
       "username": "EntraptaJ",
       "realname": "Entrapta Jones",
       "profile": "https://github.com/EntraptaJ",
-      "commits": 5171,
+      "commits": 5221,
       "avatar": "https://avatars.githubusercontent.com/u/7550495?u=ada02acdbc2f080b779f574effb98cf67e9f8fe5&v=4&s=40"
     },
     {
@@ -114,7 +114,7 @@
       "username": "brunoborges",
       "realname": "Bruno Borges",
       "profile": "https://github.com/brunoborges",
-      "commits": 5068,
+      "commits": 5076,
       "avatar": "https://avatars.githubusercontent.com/u/129743?u=23ff2efb947273e7f6116e5718cb3643cd816db3&v=4&s=40"
     },
     {
@@ -122,11 +122,19 @@
       "username": "Glavin001",
       "realname": "Glavin Wiechert",
       "profile": "https://github.com/Glavin001",
-      "commits": 4928,
+      "commits": 4930,
       "avatar": "https://avatars.githubusercontent.com/u/1885333?u=5d24c3fbd85761a2fbf839595222b43fb92dd253&v=4&s=40"
     },
     {
       "rank": 16,
+      "username": "janicduplessis",
+      "realname": "Janic Duplessis",
+      "profile": "https://github.com/janicduplessis",
+      "commits": 4744,
+      "avatar": "https://avatars.githubusercontent.com/u/2677334?u=eb651decd754c866f1984bd9021ef39c6968bfc9&v=4&s=40"
+    },
+    {
+      "rank": 17,
       "username": "jpmckinney",
       "realname": "James McKinney",
       "profile": "https://github.com/jpmckinney",
@@ -134,23 +142,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/26463?u=cab6fe7ae027bb08110b700677306d13e4d04613&v=4&s=40"
     },
     {
-      "rank": 17,
-      "username": "janicduplessis",
-      "realname": "Janic Duplessis",
-      "profile": "https://github.com/janicduplessis",
-      "commits": 4675,
-      "avatar": "https://avatars.githubusercontent.com/u/2677334?u=eb651decd754c866f1984bd9021ef39c6968bfc9&v=4&s=40"
-    },
-    {
       "rank": 18,
       "username": "tobi",
       "realname": "Tobias Lütke",
       "profile": "https://github.com/tobi",
-      "commits": 4550,
+      "commits": 4638,
       "avatar": "https://avatars.githubusercontent.com/u/347?u=7960534ac523f60d241bb7c7ef986d263ea96170&v=4&s=40"
     },
     {
       "rank": 19,
+      "username": "patcon",
+      "realname": "Patrick Connolly",
+      "profile": "https://github.com/patcon",
+      "commits": 4514,
+      "avatar": "https://avatars.githubusercontent.com/u/305339?u=d2d7c817e2e9056d23d8a67246ba287dbd65ab35&v=4&s=40"
+    },
+    {
+      "rank": 20,
+      "username": "okikio",
+      "realname": "Okiki Ojo",
+      "profile": "https://github.com/okikio",
+      "commits": 4511,
+      "avatar": "https://avatars.githubusercontent.com/u/17222836?u=5ceec0f4e5c599a3797baa92ce06e2a76ade6463&v=4&s=40"
+    },
+    {
+      "rank": 21,
       "username": "baywet",
       "realname": "Vincent Biret",
       "profile": "https://github.com/baywet",
@@ -158,27 +174,11 @@
       "avatar": "https://avatars.githubusercontent.com/u/7905502?u=0019d9e9b489fa6c533f450c0bbe1b8c07360eda&v=4&s=40"
     },
     {
-      "rank": 20,
-      "username": "okikio",
-      "realname": "Okiki Ojo",
-      "profile": "https://github.com/okikio",
-      "commits": 4478,
-      "avatar": "https://avatars.githubusercontent.com/u/17222836?u=5ceec0f4e5c599a3797baa92ce06e2a76ade6463&v=4&s=40"
-    },
-    {
-      "rank": 21,
-      "username": "patcon",
-      "realname": "Patrick Connolly",
-      "profile": "https://github.com/patcon",
-      "commits": 4466,
-      "avatar": "https://avatars.githubusercontent.com/u/305339?u=d2d7c817e2e9056d23d8a67246ba287dbd65ab35&v=4&s=40"
-    },
-    {
       "rank": 22,
       "username": "ingydotnet",
       "realname": "Ingy döt Net",
       "profile": "https://github.com/ingydotnet",
-      "commits": 4421,
+      "commits": 4447,
       "avatar": "https://avatars.githubusercontent.com/u/21826?u=83ac47818168eaf9d61e5a62ef2e04a582fdb46f&v=4&s=40"
     },
     {
@@ -186,51 +186,75 @@
       "username": "backmeupplz",
       "realname": "Nikita Kolmogorov",
       "profile": "https://github.com/backmeupplz",
-      "commits": 4394,
+      "commits": 4414,
       "avatar": "https://avatars.githubusercontent.com/u/3192028?u=10d8f560ff1145b06ca9401462623c45688b96f1&v=4&s=40"
     },
     {
       "rank": 24,
-      "username": "nhooyr",
-      "realname": "Adam Quinn Snow",
-      "profile": "https://github.com/nhooyr",
-      "commits": 4352,
-      "avatar": "https://avatars.githubusercontent.com/u/10180857?u=6351a4f73d59dde11177ae92a8eecdda0e0c3e05&v=4&s=40"
+      "username": "kyoshino",
+      "realname": "Kohei Yoshino",
+      "profile": "https://github.com/kyoshino",
+      "commits": 4412,
+      "avatar": "https://avatars.githubusercontent.com/u/2929505?u=583f58edd4bcba5afb16e803c098f4502d6020fa&v=4&s=40"
     },
     {
       "rank": 25,
-      "username": "tanho63",
-      "realname": "Tan Ho",
-      "profile": "https://github.com/tanho63",
-      "commits": 4199,
-      "avatar": "https://avatars.githubusercontent.com/u/38083823?v=4&s=40"
+      "username": "nhooyr",
+      "realname": "Adam Quinn Snow",
+      "profile": "https://github.com/nhooyr",
+      "commits": 4362,
+      "avatar": "https://avatars.githubusercontent.com/u/10180857?u=6351a4f73d59dde11177ae92a8eecdda0e0c3e05&v=4&s=40"
     },
     {
       "rank": 26,
-      "username": "hpssjellis",
-      "realname": "Jeremy Ellis",
-      "profile": "https://github.com/hpssjellis",
-      "commits": 4062,
-      "avatar": "https://avatars.githubusercontent.com/u/5605614?u=b31d070471c7913cb040b9765bcb7c8577e9804a&v=4&s=40"
-    },
-    {
-      "rank": 27,
       "username": "lextm",
       "realname": "Lex Li",
       "profile": "https://github.com/lextm",
-      "commits": 3982,
+      "commits": 4286,
       "avatar": "https://avatars.githubusercontent.com/u/425130?u=4aa852a5ec27cc92fa83131233f22fcfdd71685e&v=4&s=40"
     },
     {
+      "rank": 27,
+      "username": "tanho63",
+      "realname": "Tan Ho",
+      "profile": "https://github.com/tanho63",
+      "commits": 4204,
+      "avatar": "https://avatars.githubusercontent.com/u/38083823?v=4&s=40"
+    },
+    {
       "rank": 28,
-      "username": "eneskemalergin",
-      "realname": "Enes Ergin",
-      "profile": "https://github.com/eneskemalergin",
-      "commits": 3944,
-      "avatar": "https://avatars.githubusercontent.com/u/7672473?u=f8126d1cd924ebe6521d89ec1e7e5bf5ae799a39&v=4&s=40"
+      "username": "hpssjellis",
+      "realname": "Jeremy Ellis",
+      "profile": "https://github.com/hpssjellis",
+      "commits": 4109,
+      "avatar": "https://avatars.githubusercontent.com/u/5605614?u=b31d070471c7913cb040b9765bcb7c8577e9804a&v=4&s=40"
     },
     {
       "rank": 29,
+      "username": "eneskemalergin",
+      "realname": "Enes Ergin",
+      "profile": "https://github.com/eneskemalergin",
+      "commits": 4084,
+      "avatar": "https://avatars.githubusercontent.com/u/7672473?u=f8126d1cd924ebe6521d89ec1e7e5bf5ae799a39&v=4&s=40"
+    },
+    {
+      "rank": 30,
+      "username": "jeromegn",
+      "realname": "Jerome Gravel-Niquet",
+      "profile": "https://github.com/jeromegn",
+      "commits": 4001,
+      "avatar": "https://avatars.githubusercontent.com/u/43325?v=4&s=40"
+    },
+    {
+      "rank": 31,
+      "username": "jackharrhy",
+      "realname": "Jack Harrhy",
+      "profile": "https://github.com/jackharrhy",
+      "commits": 3958,
+      "avatar": "https://avatars.githubusercontent.com/u/6486417?u=434c96974153e9091bc126dffb299818874cdc6c&v=4&s=40"
+    },
+    {
+      "rank": 32,
       "username": "Redth",
       "realname": "Jonathan Dick",
       "profile": "https://github.com/Redth",
@@ -238,35 +262,11 @@
       "avatar": "https://avatars.githubusercontent.com/u/271950?u=1056e06f0ac039feabb458ed233ee62dcb3d67c7&v=4&s=40"
     },
     {
-      "rank": 30,
-      "username": "jackharrhy",
-      "realname": "Jack Harrhy",
-      "profile": "https://github.com/jackharrhy",
-      "commits": 3790,
-      "avatar": "https://avatars.githubusercontent.com/u/6486417?u=434c96974153e9091bc126dffb299818874cdc6c&v=4&s=40"
-    },
-    {
-      "rank": 31,
-      "username": "graydon",
-      "realname": "Graydon Hoare",
-      "profile": "https://github.com/graydon",
-      "commits": 3678,
-      "avatar": "https://avatars.githubusercontent.com/u/14097?v=4&s=40"
-    },
-    {
-      "rank": 32,
-      "username": "aarnphm",
-      "realname": "Aaron Pham",
-      "profile": "https://github.com/aarnphm",
-      "commits": 3672,
-      "avatar": "https://avatars.githubusercontent.com/u/29749331?u=8aeccd2950c66d5313f3e571c3c5517f117dfcad&v=4&s=40"
-    },
-    {
       "rank": 33,
       "username": "rgrinberg",
       "realname": "Rudi Grinberg",
       "profile": "https://github.com/rgrinberg",
-      "commits": 3603,
+      "commits": 3864,
       "avatar": "https://avatars.githubusercontent.com/u/139003?u=586c2c3601619c34d7a6e683d6b6e92d130feb51&v=4&s=40"
     },
     {
@@ -274,83 +274,107 @@
       "username": "ehsanmok",
       "realname": "Ehsan M. Kermani",
       "profile": "https://github.com/ehsanmok",
-      "commits": 3563,
+      "commits": 3791,
       "avatar": "https://avatars.githubusercontent.com/u/6980212?u=89202482380b379837fd7318dde75a00e83d2459&v=4&s=40"
     },
     {
       "rank": 35,
-      "username": "iamnbutler",
-      "realname": "Nate Butler",
-      "profile": "https://github.com/iamnbutler",
-      "commits": 3477,
-      "avatar": "https://avatars.githubusercontent.com/u/1714999?u=366af59bd06fb8453fe89e3885c8a60c31891a35&v=4&s=40"
+      "username": "graydon",
+      "realname": "Graydon Hoare",
+      "profile": "https://github.com/graydon",
+      "commits": 3719,
+      "avatar": "https://avatars.githubusercontent.com/u/14097?v=4&s=40"
     },
     {
       "rank": 36,
-      "username": "wyattjoh",
-      "realname": "Wyatt Johnson",
-      "profile": "https://github.com/wyattjoh",
-      "commits": 3399,
-      "avatar": "https://avatars.githubusercontent.com/u/633002?u=2f0b4bfab07922384c734352f8f71205de4437b1&v=4&s=40"
+      "username": "iamnbutler",
+      "realname": "Nate Butler",
+      "profile": "https://github.com/iamnbutler",
+      "commits": 3716,
+      "avatar": "https://avatars.githubusercontent.com/u/1714999?u=366af59bd06fb8453fe89e3885c8a60c31891a35&v=4&s=40"
     },
     {
       "rank": 37,
-      "username": "jb55",
-      "realname": "William Casarin",
-      "profile": "https://github.com/jb55",
-      "commits": 3376,
-      "avatar": "https://avatars.githubusercontent.com/u/45598?u=2ba2cccaa0fd357b363507ce5694ce3cf5e56220&v=4&s=40"
+      "username": "aarnphm",
+      "realname": "Aaron Pham",
+      "profile": "https://github.com/aarnphm",
+      "commits": 3673,
+      "avatar": "https://avatars.githubusercontent.com/u/29749331?u=8aeccd2950c66d5313f3e571c3c5517f117dfcad&v=4&s=40"
     },
     {
       "rank": 38,
-      "username": "elbruno",
-      "realname": "El Bruno",
-      "profile": "https://github.com/elbruno",
-      "commits": 3352,
-      "avatar": "https://avatars.githubusercontent.com/u/3533489?u=211291e7896f2c6aa74afae3b12d5e9bafc2b879&v=4&s=40"
-    },
-    {
-      "rank": 39,
       "username": "lemire",
       "realname": "Daniel Lemire",
       "profile": "https://github.com/lemire",
-      "commits": 3331,
+      "commits": 3604,
       "avatar": "https://avatars.githubusercontent.com/u/391987?u=f60781febe0d6f030343acceffd30e08405a6699&v=4&s=40"
     },
     {
-      "rank": 40,
-      "username": "cv",
-      "realname": "Carlos Villela",
-      "profile": "https://github.com/cv",
-      "commits": 3329,
-      "avatar": "https://avatars.githubusercontent.com/u/5445?u=5df1f547b95b4ee53cb90e97145b1b57932704c5&v=4&s=40"
+      "rank": 39,
+      "username": "wyattjoh",
+      "realname": "Wyatt Johnson",
+      "profile": "https://github.com/wyattjoh",
+      "commits": 3459,
+      "avatar": "https://avatars.githubusercontent.com/u/633002?u=2f0b4bfab07922384c734352f8f71205de4437b1&v=4&s=40"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "username": "nashif",
       "realname": "Anas Nashif",
       "profile": "https://github.com/nashif",
-      "commits": 3294,
+      "commits": 3438,
       "avatar": "https://avatars.githubusercontent.com/u/180017?u=5ff97075d41b30bcc3d0fcfc35020fe9238cf5d9&v=4&s=40"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "username": "jlesage",
       "realname": "Jocelyn Le Sage",
       "profile": "https://github.com/jlesage",
-      "commits": 3282,
+      "commits": 3422,
       "avatar": "https://avatars.githubusercontent.com/u/1791123?v=4&s=40"
     },
     {
+      "rank": 42,
+      "username": "jb55",
+      "realname": "William Casarin",
+      "profile": "https://github.com/jb55",
+      "commits": 3377,
+      "avatar": "https://avatars.githubusercontent.com/u/45598?u=2ba2cccaa0fd357b363507ce5694ce3cf5e56220&v=4&s=40"
+    },
+    {
       "rank": 43,
-      "username": "DenisCarriere",
-      "realname": "Denis",
-      "profile": "https://github.com/DenisCarriere",
-      "commits": 3246,
-      "avatar": "https://avatars.githubusercontent.com/u/550895?u=c8d3b1ef2709d29da00e1fbcf966b0fd02cbf095&v=4&s=40"
+      "username": "elbruno",
+      "realname": "El Bruno",
+      "profile": "https://github.com/elbruno",
+      "commits": 3375,
+      "avatar": "https://avatars.githubusercontent.com/u/3533489?u=211291e7896f2c6aa74afae3b12d5e9bafc2b879&v=4&s=40"
     },
     {
       "rank": 44,
+      "username": "leandrocp",
+      "realname": "Leandro Pereira",
+      "profile": "https://github.com/leandrocp",
+      "commits": 3351,
+      "avatar": "https://avatars.githubusercontent.com/u/36407?u=1deb1601d85068a30af723d5f1f58fd1b2b22cca&v=4&s=40"
+    },
+    {
+      "rank": 45,
+      "username": "cv",
+      "realname": "Carlos Villela",
+      "profile": "https://github.com/cv",
+      "commits": 3336,
+      "avatar": "https://avatars.githubusercontent.com/u/5445?u=5df1f547b95b4ee53cb90e97145b1b57932704c5&v=4&s=40"
+    },
+    {
+      "rank": 46,
+      "username": "DenisCarriere",
+      "realname": "Denis",
+      "profile": "https://github.com/DenisCarriere",
+      "commits": 3329,
+      "avatar": "https://avatars.githubusercontent.com/u/550895?u=c8d3b1ef2709d29da00e1fbcf966b0fd02cbf095&v=4&s=40"
+    },
+    {
+      "rank": 47,
       "username": "orchetect",
       "realname": "Steffan Andrews",
       "profile": "https://github.com/orchetect",
@@ -358,95 +382,79 @@
       "avatar": "https://avatars.githubusercontent.com/u/11605557?u=a76f51a64d31fae6d25ab9fafd91cae47cdcb567&v=4&s=40"
     },
     {
-      "rank": 45,
+      "rank": 48,
       "username": "dansup",
       "realname": "dansup",
       "profile": "https://github.com/dansup",
-      "commits": 3157,
+      "commits": 3203,
       "avatar": "https://avatars.githubusercontent.com/u/877217?u=a6143229409b030a8c91a4c59da0f3333062e82e&v=4&s=40"
     },
     {
-      "rank": 46,
+      "rank": 49,
       "username": "evanp",
       "realname": "Evan Prodromou",
       "profile": "https://github.com/evanp",
-      "commits": 3065,
+      "commits": 3075,
       "avatar": "https://avatars.githubusercontent.com/u/6770?u=85e683e6edf44982a2d847e6bb28c63a53fbc43e&v=4&s=40"
-    },
-    {
-      "rank": 47,
-      "username": "leandrocp",
-      "realname": "Leandro Pereira",
-      "profile": "https://github.com/leandrocp",
-      "commits": 3028,
-      "avatar": "https://avatars.githubusercontent.com/u/36407?u=1deb1601d85068a30af723d5f1f58fd1b2b22cca&v=4&s=40"
-    },
-    {
-      "rank": 48,
-      "username": "dkubb",
-      "realname": "Dan Kubb",
-      "profile": "https://github.com/dkubb",
-      "commits": 3015,
-      "avatar": "https://avatars.githubusercontent.com/u/133?u=e223b7160b75702669dbcad5e2a143de40ca55a9&v=4&s=40"
-    },
-    {
-      "rank": 49,
-      "username": "aaronjmars",
-      "realname": "Aaron Elijah Mars",
-      "profile": "https://github.com/aaronjmars",
-      "commits": 2998,
-      "avatar": "https://avatars.githubusercontent.com/u/61592645?u=610e626106084bf0232cfc2b29a90fdefa81feef&v=4&s=40"
     },
     {
       "rank": 50,
       "username": "dsherret",
       "realname": "David Sherret",
       "profile": "https://github.com/dsherret",
-      "commits": 2961,
+      "commits": 3039,
       "avatar": "https://avatars.githubusercontent.com/u/1609021?u=fc6a1ec363bb6ae9665efbb6138f8beb615be38b&v=4&s=40"
     },
     {
       "rank": 51,
-      "username": "hawkeye64",
-      "realname": "Jeff Galbraith",
-      "profile": "https://github.com/hawkeye64",
-      "commits": 2911,
-      "avatar": "https://avatars.githubusercontent.com/u/10262924?u=799237e8c1e96cac7b746cb52cc7d92c27eb5bcf&v=4&s=40"
-    },
-    {
-      "rank": 52,
-      "username": "oalders",
-      "realname": "Olaf Alders",
-      "profile": "https://github.com/oalders",
-      "commits": 2884,
-      "avatar": "https://avatars.githubusercontent.com/u/96205?v=4&s=40"
-    },
-    {
-      "rank": 53,
-      "username": "yfedoseev",
-      "realname": "Yury F.",
-      "profile": "https://github.com/yfedoseev",
-      "commits": 2837,
-      "avatar": "https://avatars.githubusercontent.com/u/1532172?v=4&s=40"
-    },
-    {
-      "rank": 54,
       "username": "Laisky",
       "realname": "Laisky.Cai",
       "profile": "https://github.com/Laisky",
-      "commits": 2828,
+      "commits": 3039,
       "avatar": "https://avatars.githubusercontent.com/u/4532436?u=80edd8b9560485e0e362a949da200f3f21ff85e6&v=4&s=40"
     },
     {
-      "rank": 55,
+      "rank": 52,
+      "username": "aaronjmars",
+      "realname": "Aaron Elijah Mars",
+      "profile": "https://github.com/aaronjmars",
+      "commits": 3025,
+      "avatar": "https://avatars.githubusercontent.com/u/61592645?u=610e626106084bf0232cfc2b29a90fdefa81feef&v=4&s=40"
+    },
+    {
+      "rank": 53,
+      "username": "hawkeye64",
+      "realname": "Jeff Galbraith",
+      "profile": "https://github.com/hawkeye64",
+      "commits": 2912,
+      "avatar": "https://avatars.githubusercontent.com/u/10262924?u=799237e8c1e96cac7b746cb52cc7d92c27eb5bcf&v=4&s=40"
+    },
+    {
+      "rank": 54,
       "username": "benvinegar",
       "realname": "Ben Vinegar",
       "profile": "https://github.com/benvinegar",
-      "commits": 2782,
+      "commits": 2907,
       "avatar": "https://avatars.githubusercontent.com/u/2153?u=055766d8fd5f1e85b633a67b7c4b760326a974c9&v=4&s=40"
     },
     {
+      "rank": 55,
+      "username": "oalders",
+      "realname": "Olaf Alders",
+      "profile": "https://github.com/oalders",
+      "commits": 2906,
+      "avatar": "https://avatars.githubusercontent.com/u/96205?v=4&s=40"
+    },
+    {
       "rank": 56,
+      "username": "yfedoseev",
+      "realname": "Yury F.",
+      "profile": "https://github.com/yfedoseev",
+      "commits": 2844,
+      "avatar": "https://avatars.githubusercontent.com/u/1532172?v=4&s=40"
+    },
+    {
+      "rank": 57,
       "username": "willfarrell",
       "realname": "will Farrell",
       "profile": "https://github.com/willfarrell",
@@ -454,15 +462,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/1097020?v=4&s=40"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "username": "jjolano",
       "realname": "jjolano",
       "profile": "https://github.com/jjolano",
-      "commits": 2697,
+      "commits": 2709,
       "avatar": "https://avatars.githubusercontent.com/u/552925?u=6b4ac8675917ee2fc18cc18466156d7ca64f1f0d&v=4&s=40"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "username": "ethernet8023",
       "realname": "ethernet",
       "profile": "https://github.com/ethernet8023",
@@ -470,135 +478,151 @@
       "avatar": "https://avatars.githubusercontent.com/u/666465?u=db829b7c81f19184b60a0a0db3b72df97399d655&v=4&s=40"
     },
     {
-      "rank": 59,
-      "username": "jsoref",
-      "realname": "Josh Soref",
-      "profile": "https://github.com/jsoref",
-      "commits": 2665,
-      "avatar": "https://avatars.githubusercontent.com/u/2119212?u=104dafbbcf9a6b26da789e6513f15d5ca5ba41c9&v=4&s=40"
-    },
-    {
       "rank": 60,
       "username": "codereport",
       "realname": "Conor Shakory",
       "profile": "https://github.com/codereport",
-      "commits": 2647,
+      "commits": 2679,
       "avatar": "https://avatars.githubusercontent.com/u/36027403?u=48f3e26913def7ba7ac50ddee31b62fca0fcd07d&v=4&s=40"
     },
     {
       "rank": 61,
-      "username": "gvwilson",
-      "realname": "Greg Wilson",
-      "profile": "https://github.com/gvwilson",
-      "commits": 2545,
-      "avatar": "https://avatars.githubusercontent.com/u/911566?u=56ca7fe198fa10a91d4c0c754ddcc835ee752081&v=4&s=40"
+      "username": "jsoref",
+      "realname": "Josh Soref",
+      "profile": "https://github.com/jsoref",
+      "commits": 2666,
+      "avatar": "https://avatars.githubusercontent.com/u/2119212?u=104dafbbcf9a6b26da789e6513f15d5ca5ba41c9&v=4&s=40"
     },
     {
       "rank": 62,
-      "username": "DaleSeo",
-      "realname": "Dale Seo",
-      "profile": "https://github.com/DaleSeo",
-      "commits": 2489,
-      "avatar": "https://avatars.githubusercontent.com/u/5466341?u=47101f5c5dbae216a099c9afdc2dde6bc84ee405&v=4&s=40"
-    },
-    {
-      "rank": 63,
       "username": "friendly",
       "realname": "Michael Friendly",
       "profile": "https://github.com/friendly",
-      "commits": 2443,
+      "commits": 2646,
       "avatar": "https://avatars.githubusercontent.com/u/456353?u=7baa9c219ca4af1fb085eb5c612879486f70caef&v=4&s=40"
     },
     {
+      "rank": 63,
+      "username": "gvwilson",
+      "realname": "Greg Wilson",
+      "profile": "https://github.com/gvwilson",
+      "commits": 2572,
+      "avatar": "https://avatars.githubusercontent.com/u/911566?u=56ca7fe198fa10a91d4c0c754ddcc835ee752081&v=4&s=40"
+    },
+    {
       "rank": 64,
-      "username": "jacob-bd",
-      "realname": "Jacob BD",
-      "profile": "https://github.com/jacob-bd",
-      "commits": 2391,
-      "avatar": "https://avatars.githubusercontent.com/u/47641890?u=c05a7ac27ce2dd69c4a1245d6fbc6c43180fea3a&v=4&s=40"
+      "username": "DaleSeo",
+      "realname": "Dale Seo",
+      "profile": "https://github.com/DaleSeo",
+      "commits": 2499,
+      "avatar": "https://avatars.githubusercontent.com/u/5466341?u=47101f5c5dbae216a099c9afdc2dde6bc84ee405&v=4&s=40"
     },
     {
       "rank": 65,
-      "username": "pgaskin",
-      "realname": "Patrick Gaskin",
-      "profile": "https://github.com/pgaskin",
-      "commits": 2381,
-      "avatar": "https://avatars.githubusercontent.com/u/13909717?v=4&s=40"
+      "username": "jacob-bd",
+      "realname": "Jacob BD",
+      "profile": "https://github.com/jacob-bd",
+      "commits": 2423,
+      "avatar": "https://avatars.githubusercontent.com/u/47641890?u=c05a7ac27ce2dd69c4a1245d6fbc6c43180fea3a&v=4&s=40"
     },
     {
       "rank": 66,
-      "username": "jasonkuhrt",
-      "realname": "Jason Kuhrt",
-      "profile": "https://github.com/jasonkuhrt",
-      "commits": 2304,
-      "avatar": "https://avatars.githubusercontent.com/u/284476?u=1b5758a2e8cd0c4120ae40794d7c10cf90821c4b&v=4&s=40"
-    },
-    {
-      "rank": 67,
       "username": "tiredofit",
       "realname": "Dave Conroy",
       "profile": "https://github.com/tiredofit",
-      "commits": 2242,
+      "commits": 2405,
       "avatar": "https://avatars.githubusercontent.com/u/23528985?v=4&s=40"
     },
     {
+      "rank": 67,
+      "username": "pgaskin",
+      "realname": "Patrick Gaskin",
+      "profile": "https://github.com/pgaskin",
+      "commits": 2392,
+      "avatar": "https://avatars.githubusercontent.com/u/13909717?v=4&s=40"
+    },
+    {
       "rank": 68,
-      "username": "shazow",
-      "realname": "Andrey Petrov",
-      "profile": "https://github.com/shazow",
-      "commits": 2238,
-      "avatar": "https://avatars.githubusercontent.com/u/6292?v=4&s=40"
+      "username": "jasonkuhrt",
+      "realname": "Jason Kuhrt",
+      "profile": "https://github.com/jasonkuhrt",
+      "commits": 2326,
+      "avatar": "https://avatars.githubusercontent.com/u/284476?u=1b5758a2e8cd0c4120ae40794d7c10cf90821c4b&v=4&s=40"
     },
     {
       "rank": 69,
-      "username": "tanish2k09",
-      "realname": "Tanish Manku",
-      "profile": "https://github.com/tanish2k09",
-      "commits": 2238,
-      "avatar": "https://avatars.githubusercontent.com/u/13985398?u=af41a912392bb5ffc8fae0e44a164d6a530e70f6&v=4&s=40"
+      "username": "taras",
+      "realname": "Taras Mankovski",
+      "profile": "https://github.com/taras",
+      "commits": 2293,
+      "avatar": "https://avatars.githubusercontent.com/u/74687?u=cb126b5b112036b77fcc0927f72248cedd7b98e5&v=4&s=40"
     },
     {
       "rank": 70,
       "username": "Xe",
       "realname": "Xe Iaso",
       "profile": "https://github.com/Xe",
-      "commits": 2223,
+      "commits": 2264,
       "avatar": "https://avatars.githubusercontent.com/u/529003?u=e266a0af1b09295c811e404df82aa310ef968c2e&v=4&s=40"
     },
     {
       "rank": 71,
-      "username": "taras",
-      "realname": "Taras Mankovski",
-      "profile": "https://github.com/taras",
-      "commits": 2177,
-      "avatar": "https://avatars.githubusercontent.com/u/74687?u=cb126b5b112036b77fcc0927f72248cedd7b98e5&v=4&s=40"
+      "username": "shazow",
+      "realname": "Andrey Petrov",
+      "profile": "https://github.com/shazow",
+      "commits": 2252,
+      "avatar": "https://avatars.githubusercontent.com/u/6292?v=4&s=40"
     },
     {
       "rank": 72,
-      "username": "lukasc-ubc",
-      "realname": "Lukas Chrostowski",
-      "profile": "https://github.com/lukasc-ubc",
-      "commits": 2144,
-      "avatar": "https://avatars.githubusercontent.com/u/15843200?u=b4731ac7b0f5d2dffcbf2792c7a39360a6f5cffa&v=4&s=40"
+      "username": "tanish2k09",
+      "realname": "Tanish Manku",
+      "profile": "https://github.com/tanish2k09",
+      "commits": 2242,
+      "avatar": "https://avatars.githubusercontent.com/u/13985398?u=af41a912392bb5ffc8fae0e44a164d6a530e70f6&v=4&s=40"
     },
     {
       "rank": 73,
-      "username": "shyndman",
-      "realname": "Scott Hyndman",
-      "profile": "https://github.com/shyndman",
-      "commits": 2099,
-      "avatar": "https://avatars.githubusercontent.com/u/42326?u=7fa732a1cc3c3924add833407364aecd9dcdff78&v=4&s=40"
+      "username": "nickytonline",
+      "realname": "Nick Taylor",
+      "profile": "https://github.com/nickytonline",
+      "commits": 2228,
+      "avatar": "https://avatars.githubusercontent.com/u/833231?u=2a8dd6c95bcb542c6b3c78733513ea9b5009a898&v=4&s=40"
     },
     {
       "rank": 74,
-      "username": "tomkralidis",
-      "realname": "Tom Kralidis",
-      "profile": "https://github.com/tomkralidis",
-      "commits": 2098,
-      "avatar": "https://avatars.githubusercontent.com/u/910430?u=2b8e9acdb4343e64b5a4bbc45cf1681f6d53c394&v=4&s=40"
+      "username": "louisfb01",
+      "realname": "Louis-François Bouchard",
+      "profile": "https://github.com/louisfb01",
+      "commits": 2188,
+      "avatar": "https://avatars.githubusercontent.com/u/70274208?u=de9737a92b948c65c73a30c4cb6af678b1528109&v=4&s=40"
     },
     {
       "rank": 75,
+      "username": "lukasc-ubc",
+      "realname": "Lukas Chrostowski",
+      "profile": "https://github.com/lukasc-ubc",
+      "commits": 2145,
+      "avatar": "https://avatars.githubusercontent.com/u/15843200?u=b4731ac7b0f5d2dffcbf2792c7a39360a6f5cffa&v=4&s=40"
+    },
+    {
+      "rank": 76,
+      "username": "tomkralidis",
+      "realname": "Tom Kralidis",
+      "profile": "https://github.com/tomkralidis",
+      "commits": 2112,
+      "avatar": "https://avatars.githubusercontent.com/u/910430?u=2b8e9acdb4343e64b5a4bbc45cf1681f6d53c394&v=4&s=40"
+    },
+    {
+      "rank": 77,
+      "username": "shyndman",
+      "realname": "Scott Hyndman",
+      "profile": "https://github.com/shyndman",
+      "commits": 2101,
+      "avatar": "https://avatars.githubusercontent.com/u/42326?u=7fa732a1cc3c3924add833407364aecd9dcdff78&v=4&s=40"
+    },
+    {
+      "rank": 78,
       "username": "zhimin-z",
       "realname": "Zhmin Zhao",
       "profile": "https://github.com/zhimin-z",
@@ -606,7 +630,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/8592144?u=7b0f87d3597cfbb45092d9c04d0f3572372790ac&v=4&s=40"
     },
     {
-      "rank": 76,
+      "rank": 79,
       "username": "code-shoily",
       "realname": "Code Shoily",
       "profile": "https://github.com/code-shoily",
@@ -614,23 +638,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/5702155?u=842c1cf02858ef5279374e207821d389c08049a5&v=4&s=40"
     },
     {
-      "rank": 77,
+      "rank": 80,
+      "username": "evert",
+      "realname": "Evert Pot",
+      "profile": "https://github.com/evert",
+      "commits": 2040,
+      "avatar": "https://avatars.githubusercontent.com/u/178960?v=4&s=40"
+    },
+    {
+      "rank": 81,
       "username": "jagerman",
       "realname": "Jason Rhinelander",
       "profile": "https://github.com/jagerman",
-      "commits": 2002,
+      "commits": 2005,
       "avatar": "https://avatars.githubusercontent.com/u/4459524?v=4&s=40"
     },
     {
-      "rank": 78,
+      "rank": 82,
       "username": "markstory",
       "realname": "Mark Story",
       "profile": "https://github.com/markstory",
-      "commits": 1971,
+      "commits": 1985,
       "avatar": "https://avatars.githubusercontent.com/u/24086?v=4&s=40"
     },
     {
-      "rank": 79,
+      "rank": 83,
       "username": "alicoding",
       "realname": "Ali Al Dallal",
       "profile": "https://github.com/alicoding",
@@ -638,31 +670,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/4368149?u=986de2d017c5f3cdc38046c64649c42bf1a5afb0&v=4&s=40"
     },
     {
-      "rank": 80,
-      "username": "louisfb01",
-      "realname": "Louis-François Bouchard",
-      "profile": "https://github.com/louisfb01",
-      "commits": 1956,
-      "avatar": "https://avatars.githubusercontent.com/u/70274208?u=de9737a92b948c65c73a30c4cb6af678b1528109&v=4&s=40"
+      "rank": 84,
+      "username": "automateyournetwork",
+      "realname": "John Capobianco",
+      "profile": "https://github.com/automateyournetwork",
+      "commits": 1961,
+      "avatar": "https://avatars.githubusercontent.com/u/44117002?u=47cc12572e97e5a83026c4682591555eb854f540&v=4&s=40"
     },
     {
-      "rank": 81,
-      "username": "nickytonline",
-      "realname": "Nick Taylor",
-      "profile": "https://github.com/nickytonline",
-      "commits": 1921,
-      "avatar": "https://avatars.githubusercontent.com/u/833231?u=2a8dd6c95bcb542c6b3c78733513ea9b5009a898&v=4&s=40"
+      "rank": 85,
+      "username": "hanlulong",
+      "realname": "Lu Han",
+      "profile": "https://github.com/hanlulong",
+      "commits": 1953,
+      "avatar": "https://avatars.githubusercontent.com/u/17961986?u=a795a2e719d9b8a2d51b029acef2a5bc1c167e11&v=4&s=40"
     },
     {
-      "rank": 82,
+      "rank": 86,
       "username": "cboden",
       "realname": "Chris Boden",
       "profile": "https://github.com/cboden",
-      "commits": 1908,
+      "commits": 1924,
       "avatar": "https://avatars.githubusercontent.com/u/617694?u=f525c848c5ba122e2e69feda76e844bb7bfbde4f&v=4&s=40"
     },
     {
-      "rank": 83,
+      "rank": 87,
       "username": "nicholasmacaskill",
       "realname": "Nicholas Alexander MacAskill",
       "profile": "https://github.com/nicholasmacaskill",
@@ -670,7 +702,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/228622647?u=351b0a8507c91dd106f61d39c817679e2b7d3895&v=4&s=40"
     },
     {
-      "rank": 84,
+      "rank": 88,
       "username": "turbolent",
       "realname": "Bastian Müller",
       "profile": "https://github.com/turbolent",
@@ -678,7 +710,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/51661?u=8625491e7c7978888cbfef174454648241d2cc08&v=4&s=40"
     },
     {
-      "rank": 85,
+      "rank": 89,
+      "username": "jennybc",
+      "realname": "Jennifer (Jenny",
+      "profile": "https://github.com/jennybc",
+      "commits": 1881,
+      "avatar": "https://avatars.githubusercontent.com/u/599454?u=e6582e446f17b4282fa6ebe5e55070f2c5c52c44&v=4&s=40"
+    },
+    {
+      "rank": 90,
       "username": "christocracy",
       "realname": "Chris Scott",
       "profile": "https://github.com/christocracy",
@@ -686,23 +726,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/14999?u=a1d486f68cf1871211d11a2f2e253b628a5b5e32&v=4&s=40"
     },
     {
-      "rank": 86,
-      "username": "jennybc",
-      "realname": "Jennifer (Jenny",
-      "profile": "https://github.com/jennybc",
-      "commits": 1866,
-      "avatar": "https://avatars.githubusercontent.com/u/599454?u=e6582e446f17b4282fa6ebe5e55070f2c5c52c44&v=4&s=40"
-    },
-    {
-      "rank": 87,
+      "rank": 91,
       "username": "brentvatne",
       "realname": "Brent Vatne",
       "profile": "https://github.com/brentvatne",
-      "commits": 1845,
+      "commits": 1850,
       "avatar": "https://avatars.githubusercontent.com/u/90494?u=a7ad2e06021c9547dcf8638a6a38ccc93a76b6fe&v=4&s=40"
     },
     {
-      "rank": 88,
+      "rank": 92,
       "username": "Roger-luo",
       "realname": "Xiu-zhe (Roger",
       "profile": "https://github.com/Roger-luo",
@@ -710,39 +742,71 @@
       "avatar": "https://avatars.githubusercontent.com/u/8445510?u=59aa58bdf893d84581043835fd3fddd669fd14a8&v=4&s=40"
     },
     {
-      "rank": 89,
-      "username": "wiseodd",
-      "realname": "Agustinus Kristiadi",
-      "profile": "https://github.com/wiseodd",
-      "commits": 1808,
-      "avatar": "https://avatars.githubusercontent.com/u/2296722?u=99ec76645b19cdec6f9a0b0a43706ee49fb6e4db&v=4&s=40"
-    },
-    {
-      "rank": 90,
+      "rank": 93,
       "username": "jtydhr88",
       "realname": "Terry Jia",
       "profile": "https://github.com/jtydhr88",
-      "commits": 1808,
+      "commits": 1813,
       "avatar": "https://avatars.githubusercontent.com/u/860985?u=b193241f964d2af6690d4eb719bc135c318be256&v=4&s=40"
     },
     {
-      "rank": 91,
-      "username": "automateyournetwork",
-      "realname": "John Capobianco",
-      "profile": "https://github.com/automateyournetwork",
-      "commits": 1796,
-      "avatar": "https://avatars.githubusercontent.com/u/44117002?u=47cc12572e97e5a83026c4682591555eb854f540&v=4&s=40"
+      "rank": 94,
+      "username": "wiseodd",
+      "realname": "Agustinus Kristiadi",
+      "profile": "https://github.com/wiseodd",
+      "commits": 1810,
+      "avatar": "https://avatars.githubusercontent.com/u/2296722?u=99ec76645b19cdec6f9a0b0a43706ee49fb6e4db&v=4&s=40"
     },
     {
-      "rank": 92,
+      "rank": 95,
       "username": "spencermountain",
       "realname": "spencer kelly",
       "profile": "https://github.com/spencermountain",
-      "commits": 1789,
+      "commits": 1796,
       "avatar": "https://avatars.githubusercontent.com/u/399657?u=afb7798f372f34b144511ebfd0895ccfef8c9536&v=4&s=40"
     },
     {
-      "rank": 93,
+      "rank": 96,
+      "username": "bomberfish",
+      "realname": "bomberfish",
+      "profile": "https://github.com/bomberfish",
+      "commits": 1783,
+      "avatar": "https://avatars.githubusercontent.com/u/87151697?u=97e1f73c6a0cb3277fc474e7e40bbcd5b2f21386&v=4&s=40"
+    },
+    {
+      "rank": 97,
+      "username": "winkerVSbecks",
+      "realname": "Varun Vachhar",
+      "profile": "https://github.com/winkerVSbecks",
+      "commits": 1763,
+      "avatar": "https://avatars.githubusercontent.com/u/42671?u=9ed2354f4ca4200ae30f79966adefcc6f2319325&v=4&s=40"
+    },
+    {
+      "rank": 98,
+      "username": "fboucher",
+      "realname": "Frank Boucher",
+      "profile": "https://github.com/fboucher",
+      "commits": 1744,
+      "avatar": "https://avatars.githubusercontent.com/u/2404846?u=d2b5770a9558f1c293c6a300ae3fa8e32474e2a8&v=4&s=40"
+    },
+    {
+      "rank": 99,
+      "username": "pojntfx",
+      "realname": "Felicitas Pojtinger",
+      "profile": "https://github.com/pojntfx",
+      "commits": 1741,
+      "avatar": "https://avatars.githubusercontent.com/u/28832235?u=f9d2b13fa3a3b957091e6232b0ec2f34a96ab053&v=4&s=40"
+    },
+    {
+      "rank": 100,
+      "username": "NGPixel",
+      "realname": "Nicolas Giard",
+      "profile": "https://github.com/NGPixel",
+      "commits": 1740,
+      "avatar": "https://avatars.githubusercontent.com/u/15522395?u=b90cfebb4a2da2b94aa363c29703055951c6af7c&v=4&s=40"
+    },
+    {
+      "rank": 101,
       "username": "carsonfarmer",
       "realname": "carsonfarmer",
       "profile": "https://github.com/carsonfarmer",
@@ -750,71 +814,87 @@
       "avatar": "https://avatars.githubusercontent.com/u/1220613?u=87758148d656b363936cfd4534927bb68c367dc3&v=4&s=40"
     },
     {
-      "rank": 94,
-      "username": "pojntfx",
-      "realname": "Felicitas Pojtinger",
-      "profile": "https://github.com/pojntfx",
-      "commits": 1696,
-      "avatar": "https://avatars.githubusercontent.com/u/28832235?u=f9d2b13fa3a3b957091e6232b0ec2f34a96ab053&v=4&s=40"
+      "rank": 102,
+      "username": "connorferster",
+      "realname": "Connor Ferster",
+      "profile": "https://github.com/connorferster",
+      "commits": 1711,
+      "avatar": "https://avatars.githubusercontent.com/u/38441489?u=6e327a5e5ff4a3f28a89ff4bcabdaf7e4d0eedfc&v=4&s=40"
     },
     {
-      "rank": 95,
-      "username": "fboucher",
-      "realname": "Frank Boucher",
-      "profile": "https://github.com/fboucher",
-      "commits": 1696,
-      "avatar": "https://avatars.githubusercontent.com/u/2404846?u=d2b5770a9558f1c293c6a300ae3fa8e32474e2a8&v=4&s=40"
-    },
-    {
-      "rank": 96,
-      "username": "winkerVSbecks",
-      "realname": "Varun Vachhar",
-      "profile": "https://github.com/winkerVSbecks",
-      "commits": 1692,
-      "avatar": "https://avatars.githubusercontent.com/u/42671?u=9ed2354f4ca4200ae30f79966adefcc6f2319325&v=4&s=40"
-    },
-    {
-      "rank": 97,
-      "username": "NGPixel",
-      "realname": "Nicolas Giard",
-      "profile": "https://github.com/NGPixel",
-      "commits": 1681,
-      "avatar": "https://avatars.githubusercontent.com/u/15522395?u=b90cfebb4a2da2b94aa363c29703055951c6af7c&v=4&s=40"
-    },
-    {
-      "rank": 98,
-      "username": "therajanmaurya",
-      "realname": "Rajan Maurya",
-      "profile": "https://github.com/therajanmaurya",
-      "commits": 1647,
-      "avatar": "https://avatars.githubusercontent.com/u/5724482?u=0f832ab5a91ce23b945cbb1866e9c1658a116acb&v=4&s=40"
-    },
-    {
-      "rank": 99,
+      "rank": 103,
       "username": "kingthorin",
       "realname": "Rick M",
       "profile": "https://github.com/kingthorin",
-      "commits": 1641,
+      "commits": 1680,
       "avatar": "https://avatars.githubusercontent.com/u/7570458?u=99aab88b4dbb4e090e347810ccdb8b6c11e4d65a&v=4&s=40"
     },
     {
-      "rank": 100,
+      "rank": 104,
+      "username": "therajanmaurya",
+      "realname": "Rajan Maurya",
+      "profile": "https://github.com/therajanmaurya",
+      "commits": 1665,
+      "avatar": "https://avatars.githubusercontent.com/u/5724482?u=0f832ab5a91ce23b945cbb1866e9c1658a116acb&v=4&s=40"
+    },
+    {
+      "rank": 105,
+      "username": "rsaz",
+      "realname": "Richard Zampieri",
+      "profile": "https://github.com/rsaz",
+      "commits": 1655,
+      "avatar": "https://avatars.githubusercontent.com/u/4088378?u=82c48a0c59c85f02af0d25abd3b9fd763533a1a8&v=4&s=40"
+    },
+    {
+      "rank": 106,
+      "username": "Alex-Unnippillil",
+      "realname": "Alex Unnippillil",
+      "profile": "https://github.com/Alex-Unnippillil",
+      "commits": 1642,
+      "avatar": "https://avatars.githubusercontent.com/u/24538548?v=4&s=40"
+    },
+    {
+      "rank": 107,
+      "username": "st3fan",
+      "realname": "Stefan Arentz",
+      "profile": "https://github.com/st3fan",
+      "commits": 1610,
+      "avatar": "https://avatars.githubusercontent.com/u/28052?u=9179ebbd67123d4b696e961d6cdf787165f80713&v=4&s=40"
+    },
+    {
+      "rank": 108,
       "username": "chris1111",
       "realname": "chris1111",
       "profile": "https://github.com/chris1111",
-      "commits": 1591,
+      "commits": 1607,
       "avatar": "https://avatars.githubusercontent.com/u/6248794?u=930eac0942cca289c00ac0d8c64a326f351ead85&v=4&s=40"
     },
     {
-      "rank": 101,
+      "rank": 109,
       "username": "emgucv",
       "realname": "Emgu",
       "profile": "https://github.com/emgucv",
-      "commits": 1580,
+      "commits": 1607,
       "avatar": "https://avatars.githubusercontent.com/u/2035816?u=17518dab2d70e1d775c308ae4ab1447eec0a96fa&v=4&s=40"
     },
     {
-      "rank": 102,
+      "rank": 110,
+      "username": "stevebauman",
+      "realname": "Steve Bauman",
+      "profile": "https://github.com/stevebauman",
+      "commits": 1603,
+      "avatar": "https://avatars.githubusercontent.com/u/6421846?u=85c3f4a3155272ae5cb07e2f477434af6380f8b0&v=4&s=40"
+    },
+    {
+      "rank": 111,
+      "username": "ahmedkhaleel2004",
+      "realname": "Ahmed Khaleel",
+      "profile": "https://github.com/ahmedkhaleel2004",
+      "commits": 1580,
+      "avatar": "https://avatars.githubusercontent.com/u/111161052?u=ef23c87a3f140b2fec8f1da5a3a5e7ca08b92c9e&v=4&s=40"
+    },
+    {
+      "rank": 112,
       "username": "Leask",
       "realname": "Sixia \"Leask\" Huang",
       "profile": "https://github.com/Leask",
@@ -822,31 +902,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/233022?u=70215fa54406bb4c5e3d15042288b16a06a18129&v=4&s=40"
     },
     {
-      "rank": 103,
-      "username": "connorferster",
-      "realname": "Connor Ferster",
-      "profile": "https://github.com/connorferster",
-      "commits": 1569,
-      "avatar": "https://avatars.githubusercontent.com/u/38441489?u=6e327a5e5ff4a3f28a89ff4bcabdaf7e4d0eedfc&v=4&s=40"
-    },
-    {
-      "rank": 104,
-      "username": "hanlulong",
-      "realname": "Lu Han",
-      "profile": "https://github.com/hanlulong",
-      "commits": 1569,
-      "avatar": "https://avatars.githubusercontent.com/u/17961986?u=a795a2e719d9b8a2d51b029acef2a5bc1c167e11&v=4&s=40"
-    },
-    {
-      "rank": 105,
-      "username": "rsaz",
-      "realname": "Richard Zampieri",
-      "profile": "https://github.com/rsaz",
+      "rank": 113,
+      "username": "hannorein",
+      "realname": "Hanno Rein",
+      "profile": "https://github.com/hannorein",
       "commits": 1563,
-      "avatar": "https://avatars.githubusercontent.com/u/4088378?u=82c48a0c59c85f02af0d25abd3b9fd763533a1a8&v=4&s=40"
+      "avatar": "https://avatars.githubusercontent.com/u/53376?u=55da8c0f916e67d7705874f1aec82327b6f9092c&v=4&s=40"
     },
     {
-      "rank": 106,
+      "rank": 114,
       "username": "hugoabernier",
       "realname": "Hugo Bernier",
       "profile": "https://github.com/hugoabernier",
@@ -854,55 +918,63 @@
       "avatar": "https://avatars.githubusercontent.com/u/13972467?u=c2aa972ef5246fe4998740fb800c20b68d0cd1cd&v=4&s=40"
     },
     {
-      "rank": 107,
-      "username": "evert",
-      "realname": "Evert Pot",
-      "profile": "https://github.com/evert",
-      "commits": 1550,
-      "avatar": "https://avatars.githubusercontent.com/u/178960?v=4&s=40"
+      "rank": 115,
+      "username": "troy-mitchell",
+      "realname": "Troy",
+      "profile": "https://github.com/troy-mitchell",
+      "commits": 1551,
+      "avatar": "https://avatars.githubusercontent.com/u/133468432?u=e33d4cc1ab8e6001231287f14fe41b87fee28ac0&v=4&s=40"
     },
     {
-      "rank": 108,
-      "username": "hannorein",
-      "realname": "Hanno Rein",
-      "profile": "https://github.com/hannorein",
-      "commits": 1542,
-      "avatar": "https://avatars.githubusercontent.com/u/53376?u=55da8c0f916e67d7705874f1aec82327b6f9092c&v=4&s=40"
-    },
-    {
-      "rank": 109,
+      "rank": 116,
       "username": "Mariatta",
       "realname": "Mariatta",
       "profile": "https://github.com/Mariatta",
-      "commits": 1532,
+      "commits": 1548,
       "avatar": "https://avatars.githubusercontent.com/u/5844587?u=158046da71bb47e3a0179db658296a17a6ca05e5&v=4&s=40"
     },
     {
-      "rank": 110,
-      "username": "mwbrooks",
-      "realname": "Michael Brooks",
-      "profile": "https://github.com/mwbrooks",
-      "commits": 1515,
-      "avatar": "https://avatars.githubusercontent.com/u/21328?u=404afb5110eb13798addf4c327f812f91eae80c7&v=4&s=40"
-    },
-    {
-      "rank": 111,
-      "username": "jasonish",
-      "realname": "Jason Ish",
-      "profile": "https://github.com/jasonish",
-      "commits": 1508,
-      "avatar": "https://avatars.githubusercontent.com/u/644115?u=a6abdaa49662ca8d8f472603281d0ad8efb0d08a&v=4&s=40"
-    },
-    {
-      "rank": 112,
+      "rank": 117,
       "username": "gorhill",
       "realname": "Raymond Hill",
       "profile": "https://github.com/gorhill",
-      "commits": 1505,
+      "commits": 1544,
       "avatar": "https://avatars.githubusercontent.com/u/585534?v=4&s=40"
     },
     {
-      "rank": 113,
+      "rank": 118,
+      "username": "d12",
+      "realname": "Nathaniel Woodthorpe",
+      "profile": "https://github.com/d12",
+      "commits": 1535,
+      "avatar": "https://avatars.githubusercontent.com/u/30920216?u=ee8640d7724c780090455ebab28cee1013e8dfb8&v=4&s=40"
+    },
+    {
+      "rank": 119,
+      "username": "jasonish",
+      "realname": "Jason Ish",
+      "profile": "https://github.com/jasonish",
+      "commits": 1524,
+      "avatar": "https://avatars.githubusercontent.com/u/644115?u=a6abdaa49662ca8d8f472603281d0ad8efb0d08a&v=4&s=40"
+    },
+    {
+      "rank": 120,
+      "username": "mwbrooks",
+      "realname": "Michael Brooks",
+      "profile": "https://github.com/mwbrooks",
+      "commits": 1516,
+      "avatar": "https://avatars.githubusercontent.com/u/21328?u=404afb5110eb13798addf4c327f812f91eae80c7&v=4&s=40"
+    },
+    {
+      "rank": 121,
+      "username": "CamDavidsonPilon",
+      "realname": "Cameron Davidson-Pilon",
+      "profile": "https://github.com/CamDavidsonPilon",
+      "commits": 1506,
+      "avatar": "https://avatars.githubusercontent.com/u/884032?u=d30e9ef30d20c25248f5d8acad88748d1c7a314a&v=4&s=40"
+    },
+    {
+      "rank": 122,
       "username": "chrismattmann",
       "realname": "Chris Mattmann",
       "profile": "https://github.com/chrismattmann",
@@ -910,31 +982,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/395887?u=5719fc92f85ba138b91435e4c702c497333fcb03&v=4&s=40"
     },
     {
-      "rank": 114,
-      "username": "CamDavidsonPilon",
-      "realname": "Cameron Davidson-Pilon",
-      "profile": "https://github.com/CamDavidsonPilon",
-      "commits": 1499,
-      "avatar": "https://avatars.githubusercontent.com/u/884032?u=d30e9ef30d20c25248f5d8acad88748d1c7a314a&v=4&s=40"
+      "rank": 123,
+      "username": "AbhiPrasad",
+      "realname": "Abhijeet Prasad",
+      "profile": "https://github.com/AbhiPrasad",
+      "commits": 1486,
+      "avatar": "https://avatars.githubusercontent.com/u/18689448?u=6f977d75393ad97c1bbd396ba9dec8075ae020fd&v=4&s=40"
     },
     {
-      "rank": 115,
-      "username": "stevebauman",
-      "realname": "Steve Bauman",
-      "profile": "https://github.com/stevebauman",
-      "commits": 1493,
-      "avatar": "https://avatars.githubusercontent.com/u/6421846?u=85c3f4a3155272ae5cb07e2f477434af6380f8b0&v=4&s=40"
+      "rank": 124,
+      "username": "defuse",
+      "realname": "Taylor Hornby",
+      "profile": "https://github.com/defuse",
+      "commits": 1456,
+      "avatar": "https://avatars.githubusercontent.com/u/4211072?v=4&s=40"
     },
     {
-      "rank": 116,
-      "username": "d12",
-      "realname": "Nathaniel Woodthorpe",
-      "profile": "https://github.com/d12",
-      "commits": 1487,
-      "avatar": "https://avatars.githubusercontent.com/u/30920216?u=ee8640d7724c780090455ebab28cee1013e8dfb8&v=4&s=40"
-    },
-    {
-      "rank": 117,
+      "rank": 125,
       "username": "seananderson",
       "realname": "Sean Anderson",
       "profile": "https://github.com/seananderson",
@@ -942,39 +1006,39 @@
       "avatar": "https://avatars.githubusercontent.com/u/19349?u=00f610887180ba1f7087cfa60f6a58935ab4d944&v=4&s=40"
     },
     {
-      "rank": 118,
-      "username": "AbhiPrasad",
-      "realname": "Abhijeet Prasad",
-      "profile": "https://github.com/AbhiPrasad",
-      "commits": 1448,
-      "avatar": "https://avatars.githubusercontent.com/u/18689448?u=6f977d75393ad97c1bbd396ba9dec8075ae020fd&v=4&s=40"
-    },
-    {
-      "rank": 119,
-      "username": "defuse",
-      "realname": "Taylor Hornby",
-      "profile": "https://github.com/defuse",
-      "commits": 1446,
-      "avatar": "https://avatars.githubusercontent.com/u/4211072?v=4&s=40"
-    },
-    {
-      "rank": 120,
+      "rank": 126,
       "username": "theoephraim",
       "realname": "Theo Ephraim",
       "profile": "https://github.com/theoephraim",
-      "commits": 1445,
+      "commits": 1455,
       "avatar": "https://avatars.githubusercontent.com/u/1158956?u=0326e68e3ac062787b4d4940784b857caebcb7eb&v=4&s=40"
     },
     {
-      "rank": 121,
+      "rank": 127,
+      "username": "lassoan",
+      "realname": "Andras Lasso",
+      "profile": "https://github.com/lassoan",
+      "commits": 1412,
+      "avatar": "https://avatars.githubusercontent.com/u/307929?u=1270f1e4ee0c114f4b1d8508d69582b486ab8b37&v=4&s=40"
+    },
+    {
+      "rank": 128,
       "username": "tdhock",
       "realname": "Toby Dylan Hocking",
       "profile": "https://github.com/tdhock",
-      "commits": 1405,
+      "commits": 1407,
       "avatar": "https://avatars.githubusercontent.com/u/932850?u=7bc9737cadf2fb8529ff1f0a00102ed26f53537c&v=4&s=40"
     },
     {
-      "rank": 122,
+      "rank": 129,
+      "username": "rafaelfranca",
+      "realname": "Rafael Mendonça França",
+      "profile": "https://github.com/rafaelfranca",
+      "commits": 1400,
+      "avatar": "https://avatars.githubusercontent.com/u/47848?u=41ccf0d1865a17f47d140f73a3293f1f3559fc0f&v=4&s=40"
+    },
+    {
+      "rank": 130,
       "username": "james2doyle",
       "realname": "James Doyle",
       "profile": "https://github.com/james2doyle",
@@ -982,15 +1046,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/1425304?u=6dc460530c76fc3d239440d7e5a2cf06c068e6c5&v=4&s=40"
     },
     {
-      "rank": 123,
-      "username": "louz514",
-      "realname": "Louz",
-      "profile": "https://github.com/louz514",
-      "commits": 1390,
-      "avatar": "https://avatars.githubusercontent.com/u/219031280?u=37db1417f925ef2313b705ced7749ddeb21d5f0a&v=4&s=40"
-    },
-    {
-      "rank": 124,
+      "rank": 131,
       "username": "xhluca",
       "realname": "Xing Han Lu",
       "profile": "https://github.com/xhluca",
@@ -998,23 +1054,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/21180505?u=e4820b2077cf9349c1543d7b642f13cc28572a25&v=4&s=40"
     },
     {
-      "rank": 125,
-      "username": "lassoan",
-      "realname": "Andras Lasso",
-      "profile": "https://github.com/lassoan",
-      "commits": 1369,
-      "avatar": "https://avatars.githubusercontent.com/u/307929?u=1270f1e4ee0c114f4b1d8508d69582b486ab8b37&v=4&s=40"
+      "rank": 132,
+      "username": "piyush97",
+      "realname": "Piyush Mehta",
+      "profile": "https://github.com/piyush97",
+      "commits": 1368,
+      "avatar": "https://avatars.githubusercontent.com/u/18229627?u=726846de649df79aab72f6818daafeb83094dc82&v=4&s=40"
     },
     {
-      "rank": 126,
-      "username": "bomberfish",
-      "realname": "bomberfish",
-      "profile": "https://github.com/bomberfish",
-      "commits": 1366,
-      "avatar": "https://avatars.githubusercontent.com/u/87151697?u=cd6d951f26dd4b6632dab3570aee93dc33dcb0ed&v=4&s=40"
+      "rank": 133,
+      "username": "alecjacobson",
+      "realname": "Alec Jacobson",
+      "profile": "https://github.com/alecjacobson",
+      "commits": 1364,
+      "avatar": "https://avatars.githubusercontent.com/u/2241689?v=4&s=40"
     },
     {
-      "rank": 127,
+      "rank": 134,
+      "username": "n1ckfg",
+      "realname": "Nick Fox-Gieg",
+      "profile": "https://github.com/n1ckfg",
+      "commits": 1364,
+      "avatar": "https://avatars.githubusercontent.com/u/771175?u=d2aaccdc72d0b6175645d7eb05b965c7076de6fa&v=4&s=40"
+    },
+    {
+      "rank": 135,
       "username": "romgrk",
       "realname": "Rom Grk",
       "profile": "https://github.com/romgrk",
@@ -1022,39 +1086,39 @@
       "avatar": "https://avatars.githubusercontent.com/u/1423607?u=a736aab5a9d4a7543079c64450cd4d1c25417a75&v=4&s=40"
     },
     {
-      "rank": 128,
-      "username": "n1ckfg",
-      "realname": "Nick Fox-Gieg",
-      "profile": "https://github.com/n1ckfg",
-      "commits": 1336,
-      "avatar": "https://avatars.githubusercontent.com/u/771175?u=d2aaccdc72d0b6175645d7eb05b965c7076de6fa&v=4&s=40"
-    },
-    {
-      "rank": 129,
-      "username": "piyush97",
-      "realname": "Piyush Mehta",
-      "profile": "https://github.com/piyush97",
-      "commits": 1310,
-      "avatar": "https://avatars.githubusercontent.com/u/18229627?u=726846de649df79aab72f6818daafeb83094dc82&v=4&s=40"
-    },
-    {
-      "rank": 130,
+      "rank": 136,
       "username": "deluan",
       "realname": "Deluan Quintão",
       "profile": "https://github.com/deluan",
-      "commits": 1309,
+      "commits": 1341,
       "avatar": "https://avatars.githubusercontent.com/u/331353?u=5814d70611530dd3587df9eab45389ebb9bc41db&v=4&s=40"
     },
     {
-      "rank": 131,
-      "username": "st3fan",
-      "realname": "Stefan Arentz",
-      "profile": "https://github.com/st3fan",
-      "commits": 1304,
-      "avatar": "https://avatars.githubusercontent.com/u/28052?u=9179ebbd67123d4b696e961d6cdf787165f80713&v=4&s=40"
+      "rank": 137,
+      "username": "francislavoie",
+      "realname": "Francis Lavoie",
+      "profile": "https://github.com/francislavoie",
+      "commits": 1338,
+      "avatar": "https://avatars.githubusercontent.com/u/2111701?u=c81a19fee32a28ddd82b404636e10049fa317dfe&v=4&s=40"
     },
     {
-      "rank": 132,
+      "rank": 138,
+      "username": "milon",
+      "realname": "Nuruzzaman Milon",
+      "profile": "https://github.com/milon",
+      "commits": 1305,
+      "avatar": "https://avatars.githubusercontent.com/u/1138769?u=130f45cac9cb21c6bb69738db217fb5de8b3a272&v=4&s=40"
+    },
+    {
+      "rank": 139,
+      "username": "saghen",
+      "realname": "Liam Dyer",
+      "profile": "https://github.com/saghen",
+      "commits": 1302,
+      "avatar": "https://avatars.githubusercontent.com/u/10467983?u=4a4ae3fab529171b67cbc9f3c009445020cd9516&v=4&s=40"
+    },
+    {
+      "rank": 140,
       "username": "websanova",
       "realname": "Rob Nova",
       "profile": "https://github.com/websanova",
@@ -1062,15 +1126,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/1645771?u=191975fc1efa32b0e79212edec483c56b238a6b2&v=4&s=40"
     },
     {
-      "rank": 133,
-      "username": "saghen",
-      "realname": "Liam Dyer",
-      "profile": "https://github.com/saghen",
-      "commits": 1292,
-      "avatar": "https://avatars.githubusercontent.com/u/10467983?u=4a4ae3fab529171b67cbc9f3c009445020cd9516&v=4&s=40"
+      "rank": 141,
+      "username": "luanpotter",
+      "realname": "Luan Nico",
+      "profile": "https://github.com/luanpotter",
+      "commits": 1294,
+      "avatar": "https://avatars.githubusercontent.com/u/882703?u=5f17d150ad96b1d68809eec5ac459fc5a1206d0c&v=4&s=40"
     },
     {
-      "rank": 134,
+      "rank": 142,
+      "username": "Pathoschild",
+      "realname": "Jesse Plamondon-Willard",
+      "profile": "https://github.com/Pathoschild",
+      "commits": 1292,
+      "avatar": "https://avatars.githubusercontent.com/u/230581?u=e668de27b9e0cd2d92b0ea16c4729bc73ce5ad6f&v=4&s=40"
+    },
+    {
+      "rank": 143,
       "username": "isrugeek",
       "realname": "Israel Goytom",
       "profile": "https://github.com/isrugeek",
@@ -1078,55 +1150,47 @@
       "avatar": "https://avatars.githubusercontent.com/u/25211725?v=4&s=40"
     },
     {
-      "rank": 135,
-      "username": "alecjacobson",
-      "realname": "Alec Jacobson",
-      "profile": "https://github.com/alecjacobson",
-      "commits": 1286,
-      "avatar": "https://avatars.githubusercontent.com/u/2241689?v=4&s=40"
-    },
-    {
-      "rank": 136,
-      "username": "milon",
-      "realname": "Nuruzzaman Milon",
-      "profile": "https://github.com/milon",
-      "commits": 1281,
-      "avatar": "https://avatars.githubusercontent.com/u/1138769?u=130f45cac9cb21c6bb69738db217fb5de8b3a272&v=4&s=40"
-    },
-    {
-      "rank": 137,
+      "rank": 144,
       "username": "carlsverre",
       "realname": "Carl Sverre",
       "profile": "https://github.com/carlsverre",
-      "commits": 1279,
+      "commits": 1286,
       "avatar": "https://avatars.githubusercontent.com/u/82591?u=00b2b33bd91517bedb53877731b312d06459e9be&v=4&s=40"
     },
     {
-      "rank": 138,
-      "username": "Pathoschild",
-      "realname": "Jesse Plamondon-Willard",
-      "profile": "https://github.com/Pathoschild",
-      "commits": 1275,
-      "avatar": "https://avatars.githubusercontent.com/u/230581?u=e668de27b9e0cd2d92b0ea16c4729bc73ce5ad6f&v=4&s=40"
-    },
-    {
-      "rank": 139,
+      "rank": 145,
       "username": "iurimatias",
       "realname": "Iuri Matias",
       "profile": "https://github.com/iurimatias",
-      "commits": 1275,
+      "commits": 1276,
       "avatar": "https://avatars.githubusercontent.com/u/176720?u=26ad1edc2825019ba91539db1932dd6a2003eb73&v=4&s=40"
     },
     {
-      "rank": 140,
-      "username": "francislavoie",
-      "realname": "Francis Lavoie",
-      "profile": "https://github.com/francislavoie",
-      "commits": 1266,
-      "avatar": "https://avatars.githubusercontent.com/u/2111701?u=c81a19fee32a28ddd82b404636e10049fa317dfe&v=4&s=40"
+      "rank": 146,
+      "username": "michaelshimeles",
+      "realname": "Michael Shimeles",
+      "profile": "https://github.com/michaelshimeles",
+      "commits": 1272,
+      "avatar": "https://avatars.githubusercontent.com/u/69605071?u=b03212daf0e750da5957eceee73f848acb700785&v=4&s=40"
     },
     {
-      "rank": 141,
+      "rank": 147,
+      "username": "RMerl",
+      "realname": "RMerlin",
+      "profile": "https://github.com/RMerl",
+      "commits": 1264,
+      "avatar": "https://avatars.githubusercontent.com/u/1661562?u=77c69b45f0ebff4841cd9032e618facadf32dc5a&v=4&s=40"
+    },
+    {
+      "rank": 148,
+      "username": "pykello",
+      "realname": "Hadi Moshayedi",
+      "profile": "https://github.com/pykello",
+      "commits": 1257,
+      "avatar": "https://avatars.githubusercontent.com/u/628106?u=4324318c1a9eb19c8c53454d4d1041bae9cb8d3e&v=4&s=40"
+    },
+    {
+      "rank": 149,
       "username": "patmaddox",
       "realname": "Pat Maddox",
       "profile": "https://github.com/patmaddox",
@@ -1134,31 +1198,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/1111?v=4&s=40"
     },
     {
-      "rank": 142,
-      "username": "pykello",
-      "realname": "Hadi Moshayedi",
-      "profile": "https://github.com/pykello",
-      "commits": 1256,
-      "avatar": "https://avatars.githubusercontent.com/u/628106?u=4324318c1a9eb19c8c53454d4d1041bae9cb8d3e&v=4&s=40"
-    },
-    {
-      "rank": 143,
-      "username": "rafaelfranca",
-      "realname": "Rafael Mendonça França",
-      "profile": "https://github.com/rafaelfranca",
-      "commits": 1250,
-      "avatar": "https://avatars.githubusercontent.com/u/47848?u=41ccf0d1865a17f47d140f73a3293f1f3559fc0f&v=4&s=40"
-    },
-    {
-      "rank": 144,
-      "username": "RMerl",
-      "realname": "RMerlin",
-      "profile": "https://github.com/RMerl",
-      "commits": 1248,
-      "avatar": "https://avatars.githubusercontent.com/u/1661562?u=77c69b45f0ebff4841cd9032e618facadf32dc5a&v=4&s=40"
-    },
-    {
-      "rank": 145,
+      "rank": 150,
       "username": "alinz",
       "realname": "Ali Najafizadeh",
       "profile": "https://github.com/alinz",
@@ -1166,7 +1206,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/967050?u=1f5f305ec901e55d5955adc870b926f55479fc0c&v=4&s=40"
     },
     {
-      "rank": 146,
+      "rank": 151,
       "username": "starcraft66",
       "realname": "Tristan",
       "profile": "https://github.com/starcraft66",
@@ -1174,15 +1214,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/1858154?u=13b58c9e33e23f99b673fae46fb74b7deddd8dee&v=4&s=40"
     },
     {
-      "rank": 147,
+      "rank": 152,
+      "username": "bobsummerwill",
+      "realname": "Bob Summerwill",
+      "profile": "https://github.com/bobsummerwill",
+      "commits": 1230,
+      "avatar": "https://avatars.githubusercontent.com/u/3788156?u=9f82df6303f27f87689bbd0238f0b3c7a531313a&v=4&s=40"
+    },
+    {
+      "rank": 153,
       "username": "lstein",
       "realname": "Lincoln Stein",
       "profile": "https://github.com/lstein",
-      "commits": 1228,
+      "commits": 1229,
       "avatar": "https://avatars.githubusercontent.com/u/111189?u=c384559d50bd97b11eb5640dc35b994fe6931d60&v=4&s=40"
     },
     {
-      "rank": 148,
+      "rank": 154,
+      "username": "TylerBarnes",
+      "realname": "Tyler Barnes",
+      "profile": "https://github.com/TylerBarnes",
+      "commits": 1229,
+      "avatar": "https://avatars.githubusercontent.com/u/14190743?v=4&s=40"
+    },
+    {
+      "rank": 155,
       "username": "maximecb",
       "realname": "Maxime Chevalier-Boisvert",
       "profile": "https://github.com/maximecb",
@@ -1190,15 +1246,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/713766?u=4bf827df3161aad86728015e4f12f355227aad52&v=4&s=40"
     },
     {
-      "rank": 149,
-      "username": "michaelshimeles",
-      "realname": "Michael Shimeles",
-      "profile": "https://github.com/michaelshimeles",
-      "commits": 1215,
-      "avatar": "https://avatars.githubusercontent.com/u/69605071?u=b03212daf0e750da5957eceee73f848acb700785&v=4&s=40"
+      "rank": 156,
+      "username": "cblecker",
+      "realname": "Christoph Blecker",
+      "profile": "https://github.com/cblecker",
+      "commits": 1217,
+      "avatar": "https://avatars.githubusercontent.com/u/1431969?u=be901ff179e1ff8c0a7f466e5075cff15b2d7b30&v=4&s=40"
     },
     {
-      "rank": 150,
+      "rank": 157,
       "username": "theriaubenoit-ops",
       "realname": "Theriault Benoit",
       "profile": "https://github.com/theriaubenoit-ops",
@@ -1206,31 +1262,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/257194341?u=64ca0881f446c70f0efeeaf83314cb1f44265e9b&v=4&s=40"
     },
     {
-      "rank": 151,
-      "username": "bobsummerwill",
-      "realname": "Bob Summerwill",
-      "profile": "https://github.com/bobsummerwill",
-      "commits": 1205,
-      "avatar": "https://avatars.githubusercontent.com/u/3788156?u=9f82df6303f27f87689bbd0238f0b3c7a531313a&v=4&s=40"
-    },
-    {
-      "rank": 152,
-      "username": "cblecker",
-      "realname": "Christoph Blecker",
-      "profile": "https://github.com/cblecker",
-      "commits": 1196,
-      "avatar": "https://avatars.githubusercontent.com/u/1431969?u=be901ff179e1ff8c0a7f466e5075cff15b2d7b30&v=4&s=40"
-    },
-    {
-      "rank": 153,
+      "rank": 158,
       "username": "thedaviddias",
       "realname": "David Dias",
       "profile": "https://github.com/thedaviddias",
-      "commits": 1194,
+      "commits": 1195,
       "avatar": "https://avatars.githubusercontent.com/u/237229?u=3bfe1150fdb88d3b6c678f49a3e9e46ba0324d4a&v=4&s=40"
     },
     {
-      "rank": 154,
+      "rank": 159,
+      "username": "lmcinnes",
+      "realname": "Leland McInnes",
+      "profile": "https://github.com/lmcinnes",
+      "commits": 1195,
+      "avatar": "https://avatars.githubusercontent.com/u/11962885?u=83fe23f43f9f2c4984feac7beb506b8fcc5beab2&v=4&s=40"
+    },
+    {
+      "rank": 160,
       "username": "SamWilsn",
       "realname": "Sam Wilson",
       "profile": "https://github.com/SamWilsn",
@@ -1238,15 +1286,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/57262657?u=ab575d62574c1106821f4c3b9f183793cde5100d&v=4&s=40"
     },
     {
-      "rank": 155,
-      "username": "lmcinnes",
-      "realname": "Leland McInnes",
-      "profile": "https://github.com/lmcinnes",
-      "commits": 1184,
-      "avatar": "https://avatars.githubusercontent.com/u/11962885?u=83fe23f43f9f2c4984feac7beb506b8fcc5beab2&v=4&s=40"
-    },
-    {
-      "rank": 156,
+      "rank": 161,
       "username": "ryanwelcher",
       "realname": "Ryan Welcher",
       "profile": "https://github.com/ryanwelcher",
@@ -1254,23 +1294,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/1259027?v=4&s=40"
     },
     {
-      "rank": 157,
-      "username": "luanpotter",
-      "realname": "Luan Nico",
-      "profile": "https://github.com/luanpotter",
-      "commits": 1161,
-      "avatar": "https://avatars.githubusercontent.com/u/882703?u=5f17d150ad96b1d68809eec5ac459fc5a1206d0c&v=4&s=40"
-    },
-    {
-      "rank": 158,
-      "username": "Alex-Unnippillil",
-      "realname": "Alex Unnippillil",
-      "profile": "https://github.com/Alex-Unnippillil",
-      "commits": 1156,
-      "avatar": "https://avatars.githubusercontent.com/u/24538548?v=4&s=40"
-    },
-    {
-      "rank": 159,
+      "rank": 162,
       "username": "wellcaffeinated",
       "realname": "Jasper",
       "profile": "https://github.com/wellcaffeinated",
@@ -1278,7 +1302,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/1128935?u=76d3734af75fd4f2a73db6969c0e0eda0bdfad38&v=4&s=40"
     },
     {
-      "rank": 160,
+      "rank": 163,
+      "username": "k4yt3x",
+      "realname": "K4YT3X",
+      "profile": "https://github.com/k4yt3x",
+      "commits": 1152,
+      "avatar": "https://avatars.githubusercontent.com/u/21986859?u=38e154b2ef964b06f97d5a66652a7587e392aaeb&v=4&s=40"
+    },
+    {
+      "rank": 164,
       "username": "dstebila",
       "realname": "Douglas Stebila",
       "profile": "https://github.com/dstebila",
@@ -1286,23 +1318,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/8843219?u=b2b75fbe24b3d42bb0186fb74eec7c0ce90a0b7c&v=4&s=40"
     },
     {
-      "rank": 161,
-      "username": "TylerBarnes",
-      "realname": "Tyler Barnes",
-      "profile": "https://github.com/TylerBarnes",
-      "commits": 1147,
-      "avatar": "https://avatars.githubusercontent.com/u/14190743?v=4&s=40"
-    },
-    {
-      "rank": 162,
+      "rank": 165,
       "username": "darrelmiller",
       "realname": "Darrel",
       "profile": "https://github.com/darrelmiller",
-      "commits": 1145,
+      "commits": 1146,
       "avatar": "https://avatars.githubusercontent.com/u/447694?v=4&s=40"
     },
     {
-      "rank": 163,
+      "rank": 166,
+      "username": "Christopher2K",
+      "realname": "Christopher N. KATOYI",
+      "profile": "https://github.com/Christopher2K",
+      "commits": 1141,
+      "avatar": "https://avatars.githubusercontent.com/u/16650656?v=4&s=40"
+    },
+    {
+      "rank": 167,
       "username": "colinoflynn",
       "realname": "Colin O'Flynn",
       "profile": "https://github.com/colinoflynn",
@@ -1310,47 +1342,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/6100154?u=4ffb481cec89d5edea9d2f975a1db3e97d062802&v=4&s=40"
     },
     {
-      "rank": 164,
-      "username": "k4yt3x",
-      "realname": "K4YT3X",
-      "profile": "https://github.com/k4yt3x",
-      "commits": 1126,
-      "avatar": "https://avatars.githubusercontent.com/u/21986859?u=38e154b2ef964b06f97d5a66652a7587e392aaeb&v=4&s=40"
-    },
-    {
-      "rank": 165,
-      "username": "Christopher2K",
-      "realname": "Christopher N. KATOYI",
-      "profile": "https://github.com/Christopher2K",
-      "commits": 1122,
-      "avatar": "https://avatars.githubusercontent.com/u/16650656?v=4&s=40"
-    },
-    {
-      "rank": 166,
+      "rank": 168,
       "username": "Moustachauve",
       "realname": "Christophe Gagnier",
       "profile": "https://github.com/Moustachauve",
-      "commits": 1118,
+      "commits": 1123,
       "avatar": "https://avatars.githubusercontent.com/u/2206577?u=704bd3ecb27bb0df5aed7c7e91f047a5c1fd5cfa&v=4&s=40"
     },
     {
-      "rank": 167,
-      "username": "ahmedkhaleel2004",
-      "realname": "Ahmed Khaleel",
-      "profile": "https://github.com/ahmedkhaleel2004",
-      "commits": 1104,
-      "avatar": "https://avatars.githubusercontent.com/u/111161052?u=ef23c87a3f140b2fec8f1da5a3a5e7ca08b92c9e&v=4&s=40"
-    },
-    {
-      "rank": 168,
-      "username": "troy-mitchell",
-      "realname": "Troy",
-      "profile": "https://github.com/troy-mitchell",
-      "commits": 1101,
-      "avatar": "https://avatars.githubusercontent.com/u/133468432?u=e33d4cc1ab8e6001231287f14fe41b87fee28ac0&v=4&s=40"
-    },
-    {
       "rank": 169,
+      "username": "shovon",
+      "realname": "Sal Rahman",
+      "profile": "https://github.com/shovon",
+      "commits": 1113,
+      "avatar": "https://avatars.githubusercontent.com/u/284576?u=3d5759cfb3c2804ec205cb33afd8a405e628516c&v=4&s=40"
+    },
+    {
+      "rank": 170,
       "username": "mountainMath",
       "realname": "Jens von Bergmann",
       "profile": "https://github.com/mountainMath",
@@ -1358,79 +1366,103 @@
       "avatar": "https://avatars.githubusercontent.com/u/1395960?u=98742a72d1bd488ad76a0b2bbe64dce773f4118b&v=4&s=40"
     },
     {
-      "rank": 170,
-      "username": "zazencodes",
-      "realname": "Alexander Galea",
-      "profile": "https://github.com/zazencodes",
-      "commits": 1084,
-      "avatar": "https://avatars.githubusercontent.com/u/13775567?u=bef119ed62dd5947b020345742c266e480693351&v=4&s=40"
-    },
-    {
       "rank": 171,
-      "username": "fand",
-      "realname": "AMAGI / Jun Yuri",
-      "profile": "https://github.com/fand",
-      "commits": 1081,
-      "avatar": "https://avatars.githubusercontent.com/u/1403842?u=6389c815beef4b14f52dfd81abd76342d73b1bc7&v=4&s=40"
-    },
-    {
-      "rank": 172,
-      "username": "CluvexStudio",
-      "realname": "Cluvex",
-      "profile": "https://github.com/CluvexStudio",
-      "commits": 1057,
-      "avatar": "https://avatars.githubusercontent.com/u/125141320?u=c4749bbffb1a9612d2995c36b5437f9bb0c52f4c&v=4&s=40"
-    },
-    {
-      "rank": 173,
       "username": "rickycodes",
       "realname": "ricky",
       "profile": "https://github.com/rickycodes",
-      "commits": 1047,
+      "commits": 1086,
       "avatar": "https://avatars.githubusercontent.com/u/675259?u=2287fff3e92a0a19ee881606ec6711bde9fd0402&v=4&s=40"
     },
     {
+      "rank": 172,
+      "username": "fand",
+      "realname": "AMAGI / Jun Yuri",
+      "profile": "https://github.com/fand",
+      "commits": 1082,
+      "avatar": "https://avatars.githubusercontent.com/u/1403842?u=6389c815beef4b14f52dfd81abd76342d73b1bc7&v=4&s=40"
+    },
+    {
+      "rank": 173,
+      "username": "CluvexStudio",
+      "realname": "Cluvex",
+      "profile": "https://github.com/CluvexStudio",
+      "commits": 1059,
+      "avatar": "https://avatars.githubusercontent.com/u/125141320?u=c4749bbffb1a9612d2995c36b5437f9bb0c52f4c&v=4&s=40"
+    },
+    {
       "rank": 174,
-      "username": "shovon",
-      "realname": "Sal Rahman",
-      "profile": "https://github.com/shovon",
-      "commits": 1029,
-      "avatar": "https://avatars.githubusercontent.com/u/284576?u=3d5759cfb3c2804ec205cb33afd8a405e628516c&v=4&s=40"
+      "username": "zazencodes",
+      "realname": "Alexander Galea",
+      "profile": "https://github.com/zazencodes",
+      "commits": 1059,
+      "avatar": "https://avatars.githubusercontent.com/u/13775567?u=bef119ed62dd5947b020345742c266e480693351&v=4&s=40"
     },
     {
       "rank": 175,
-      "username": "bigsnarfdude",
-      "realname": "BigsnarfDude",
-      "profile": "https://github.com/bigsnarfdude",
-      "commits": 1014,
-      "avatar": "https://avatars.githubusercontent.com/u/2282364?u=36d8cba7f032bf682169b9e7bfa09096a630e625&v=4&s=40"
-    },
-    {
-      "rank": 176,
       "username": "nerdai",
       "realname": "Val Andrei Fajardo",
       "profile": "https://github.com/nerdai",
-      "commits": 993,
+      "commits": 1034,
       "avatar": "https://avatars.githubusercontent.com/u/92402603?u=bc922f1bb728a0ec20b3a886ee43068e8090ec38&v=4&s=40"
     },
     {
+      "rank": 176,
+      "username": "louz514",
+      "realname": "Louz",
+      "profile": "https://github.com/louz514",
+      "commits": 1027,
+      "avatar": "https://avatars.githubusercontent.com/u/219031280?u=37db1417f925ef2313b705ced7749ddeb21d5f0a&v=4&s=40"
+    },
+    {
       "rank": 177,
-      "username": "FrozenPandaz",
-      "realname": "Jason Jean",
-      "profile": "https://github.com/FrozenPandaz",
-      "commits": 987,
-      "avatar": "https://avatars.githubusercontent.com/u/8104246?u=d120ae84c7b0781194c287b498e6b1e31b2b8fea&v=4&s=40"
+      "username": "bigsnarfdude",
+      "realname": "BigsnarfDude",
+      "profile": "https://github.com/bigsnarfdude",
+      "commits": 1027,
+      "avatar": "https://avatars.githubusercontent.com/u/2282364?u=36d8cba7f032bf682169b9e7bfa09096a630e625&v=4&s=40"
     },
     {
       "rank": 178,
-      "username": "swankjesse",
-      "realname": "Jesse Wilson",
-      "profile": "https://github.com/swankjesse",
-      "commits": 975,
-      "avatar": "https://avatars.githubusercontent.com/u/133019?u=e74de21cd4a2948b635fcc48cf7b2f4957263915&v=4&s=40"
+      "username": "Apostolique",
+      "realname": "Jean-David Moisan",
+      "profile": "https://github.com/Apostolique",
+      "commits": 1026,
+      "avatar": "https://avatars.githubusercontent.com/u/2766423?u=a2352d6296b4afb4b30e2392a6d80c7d947a2daa&v=4&s=40"
     },
     {
       "rank": 179,
+      "username": "ehoneahobed",
+      "realname": "Ehoneah Obed",
+      "profile": "https://github.com/ehoneahobed",
+      "commits": 1025,
+      "avatar": "https://avatars.githubusercontent.com/u/27689532?u=beeb0f171ce9c32a320ad85f0c6a64724ab9ba46&v=4&s=40"
+    },
+    {
+      "rank": 180,
+      "username": "FrozenPandaz",
+      "realname": "Jason Jean",
+      "profile": "https://github.com/FrozenPandaz",
+      "commits": 1014,
+      "avatar": "https://avatars.githubusercontent.com/u/8104246?u=d120ae84c7b0781194c287b498e6b1e31b2b8fea&v=4&s=40"
+    },
+    {
+      "rank": 181,
+      "username": "swankjesse",
+      "realname": "Jesse Wilson",
+      "profile": "https://github.com/swankjesse",
+      "commits": 993,
+      "avatar": "https://avatars.githubusercontent.com/u/133019?u=e74de21cd4a2948b635fcc48cf7b2f4957263915&v=4&s=40"
+    },
+    {
+      "rank": 182,
+      "username": "travisjeffery",
+      "realname": "Travis Jeffery",
+      "profile": "https://github.com/travisjeffery",
+      "commits": 979,
+      "avatar": "https://avatars.githubusercontent.com/u/15225?u=a89dcc80f7771d8c65a8cf35855518f6f96971e5&v=4&s=40"
+    },
+    {
+      "rank": 183,
       "username": "karenetheridge",
       "realname": "Karen Etheridge",
       "profile": "https://github.com/karenetheridge",
@@ -1438,31 +1470,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/303051?v=4&s=40"
     },
     {
-      "rank": 180,
-      "username": "ehoneahobed",
-      "realname": "Ehoneah Obed",
-      "profile": "https://github.com/ehoneahobed",
-      "commits": 954,
-      "avatar": "https://avatars.githubusercontent.com/u/27689532?u=beeb0f171ce9c32a320ad85f0c6a64724ab9ba46&v=4&s=40"
-    },
-    {
-      "rank": 181,
-      "username": "airhorns",
-      "realname": "Harry Brundage",
-      "profile": "https://github.com/airhorns",
-      "commits": 953,
-      "avatar": "https://avatars.githubusercontent.com/u/158950?u=12fb74018ebd552915881487964511467c747c2a&v=4&s=40"
-    },
-    {
-      "rank": 182,
+      "rank": 184,
       "username": "ajpinedam",
       "realname": "Andres Pineda",
       "profile": "https://github.com/ajpinedam",
-      "commits": 950,
+      "commits": 968,
       "avatar": "https://avatars.githubusercontent.com/u/1900897?u=132e1e9378afff0d2dc14f742bb727cebc545836&v=4&s=40"
     },
     {
-      "rank": 183,
+      "rank": 185,
+      "username": "airhorns",
+      "realname": "Harry Brundage",
+      "profile": "https://github.com/airhorns",
+      "commits": 954,
+      "avatar": "https://avatars.githubusercontent.com/u/158950?u=12fb74018ebd552915881487964511467c747c2a&v=4&s=40"
+    },
+    {
+      "rank": 186,
       "username": "rileyjshaw",
       "realname": "Riley Shaw",
       "profile": "https://github.com/rileyjshaw",
@@ -1470,39 +1494,47 @@
       "avatar": "https://avatars.githubusercontent.com/u/1840854?u=e5685bde2866210f0b363f91661f18e8c8543842&v=4&s=40"
     },
     {
-      "rank": 184,
-      "username": "cmyr",
-      "realname": "Colin Rofls",
-      "profile": "https://github.com/cmyr",
-      "commits": 926,
-      "avatar": "https://avatars.githubusercontent.com/u/3330916?u=a6b6e431ffe56dc82ab524a3576dd9648d5543ce&v=4&s=40"
-    },
-    {
-      "rank": 185,
+      "rank": 187,
       "username": "jhawthorn",
       "realname": "John Hawthorn",
       "profile": "https://github.com/jhawthorn",
-      "commits": 924,
+      "commits": 944,
       "avatar": "https://avatars.githubusercontent.com/u/131752?u=32ddf1119b1d189c9bd241a721b36ea01c29f61e&v=4&s=40"
     },
     {
-      "rank": 186,
-      "username": "dstndstn",
-      "realname": "Dustin Lang",
-      "profile": "https://github.com/dstndstn",
-      "commits": 917,
-      "avatar": "https://avatars.githubusercontent.com/u/1065981?u=084c3446f60cdb95201d9347c66f19b813ae0f6b&v=4&s=40"
-    },
-    {
-      "rank": 187,
+      "rank": 188,
       "username": "jaysoo",
       "realname": "Jack Hsu",
       "profile": "https://github.com/jaysoo",
-      "commits": 913,
+      "commits": 942,
       "avatar": "https://avatars.githubusercontent.com/u/53559?v=4&s=40"
     },
     {
-      "rank": 188,
+      "rank": 189,
+      "username": "cmyr",
+      "realname": "Colin Rofls",
+      "profile": "https://github.com/cmyr",
+      "commits": 930,
+      "avatar": "https://avatars.githubusercontent.com/u/3330916?u=a6b6e431ffe56dc82ab524a3576dd9648d5543ce&v=4&s=40"
+    },
+    {
+      "rank": 190,
+      "username": "dstndstn",
+      "realname": "Dustin Lang",
+      "profile": "https://github.com/dstndstn",
+      "commits": 919,
+      "avatar": "https://avatars.githubusercontent.com/u/1065981?u=084c3446f60cdb95201d9347c66f19b813ae0f6b&v=4&s=40"
+    },
+    {
+      "rank": 191,
+      "username": "caronc",
+      "realname": "Chris Caron",
+      "profile": "https://github.com/caronc",
+      "commits": 913,
+      "avatar": "https://avatars.githubusercontent.com/u/850374?u=34fb1e493c2b27b73566f89c0db67ed7d3a5cf42&v=4&s=40"
+    },
+    {
+      "rank": 192,
       "username": "jblindsay",
       "realname": "John Lindsay",
       "profile": "https://github.com/jblindsay",
@@ -1510,15 +1542,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/8441542?u=25af549b87b15530a12ca4ac093f477790e3a742&v=4&s=40"
     },
     {
-      "rank": 189,
+      "rank": 193,
+      "username": "lizthegrey",
+      "realname": "Liz Fong-Jones",
+      "profile": "https://github.com/lizthegrey",
+      "commits": 902,
+      "avatar": "https://avatars.githubusercontent.com/u/614704?u=117e6cb09e32bb898f5082e8491b1e56b1e2eb9d&v=4&s=40"
+    },
+    {
+      "rank": 194,
       "username": "ben-z",
       "realname": "Ben Zhang",
       "profile": "https://github.com/ben-z",
-      "commits": 888,
+      "commits": 891,
       "avatar": "https://avatars.githubusercontent.com/u/5977478?u=ff3adaca640304ebb6f7ce01f24a4a6a84b925a3&v=4&s=40"
     },
     {
-      "rank": 190,
+      "rank": 195,
       "username": "andrewn6",
       "realname": "Andrew Nijmeh",
       "profile": "https://github.com/andrewn6",
@@ -1526,71 +1566,55 @@
       "avatar": "https://avatars.githubusercontent.com/u/59238070?u=c221691f635568da49a1dccabb48ad898eb6f4f9&v=4&s=40"
     },
     {
-      "rank": 191,
-      "username": "caronc",
-      "realname": "Chris Caron",
-      "profile": "https://github.com/caronc",
-      "commits": 879,
-      "avatar": "https://avatars.githubusercontent.com/u/850374?u=34fb1e493c2b27b73566f89c0db67ed7d3a5cf42&v=4&s=40"
-    },
-    {
-      "rank": 192,
+      "rank": 196,
       "username": "prrao87",
       "realname": "Prashanth Rao",
       "profile": "https://github.com/prrao87",
-      "commits": 874,
+      "commits": 882,
       "avatar": "https://avatars.githubusercontent.com/u/35005448?u=4b6efd3d2dcdc2acde843cff4183b59087f35a9b&v=4&s=40"
     },
     {
-      "rank": 193,
-      "username": "Apostolique",
-      "realname": "Jean-David Moisan",
-      "profile": "https://github.com/Apostolique",
-      "commits": 872,
-      "avatar": "https://avatars.githubusercontent.com/u/2766423?u=a2352d6296b4afb4b30e2392a6d80c7d947a2daa&v=4&s=40"
-    },
-    {
-      "rank": 194,
-      "username": "mosabua",
-      "realname": "Manfred Moser",
-      "profile": "https://github.com/mosabua",
-      "commits": 861,
-      "avatar": "https://avatars.githubusercontent.com/u/145658?u=20ab2d25ddc3c88c3f2b58de04cb9436694cb470&v=4&s=40"
-    },
-    {
-      "rank": 195,
-      "username": "IanDarwin",
-      "realname": "Ian Darwin",
-      "profile": "https://github.com/IanDarwin",
-      "commits": 858,
-      "avatar": "https://avatars.githubusercontent.com/u/4762842?v=4&s=40"
-    },
-    {
-      "rank": 196,
-      "username": "ryanwinchester",
-      "realname": "Ryan Winchester",
-      "profile": "https://github.com/ryanwinchester",
-      "commits": 852,
-      "avatar": "https://avatars.githubusercontent.com/u/2897340?u=438de06e32045bd97a592ac6bb53606cb5a6ce2b&v=4&s=40"
-    },
-    {
       "rank": 197,
-      "username": "cgruber",
-      "realname": "Christian Edward Jackson-Gruber",
-      "profile": "https://github.com/cgruber",
-      "commits": 851,
-      "avatar": "https://avatars.githubusercontent.com/u/331234?u=af423962e429176d352048a6bdf0de7dbfcd981b&v=4&s=40"
-    },
-    {
-      "rank": 198,
       "username": "davepagurek",
       "realname": "Dave Pagurek",
       "profile": "https://github.com/davepagurek",
-      "commits": 850,
+      "commits": 875,
       "avatar": "https://avatars.githubusercontent.com/u/5315059?u=59dd1097bdb387414b0c5e08afade98e67223ff3&v=4&s=40"
     },
     {
+      "rank": 198,
+      "username": "mosabua",
+      "realname": "Manfred Moser",
+      "profile": "https://github.com/mosabua",
+      "commits": 862,
+      "avatar": "https://avatars.githubusercontent.com/u/145658?u=20ab2d25ddc3c88c3f2b58de04cb9436694cb470&v=4&s=40"
+    },
+    {
       "rank": 199,
+      "username": "IanDarwin",
+      "realname": "Ian Darwin",
+      "profile": "https://github.com/IanDarwin",
+      "commits": 862,
+      "avatar": "https://avatars.githubusercontent.com/u/4762842?v=4&s=40"
+    },
+    {
+      "rank": 200,
+      "username": "ryanwinchester",
+      "realname": "Ryan Winchester",
+      "profile": "https://github.com/ryanwinchester",
+      "commits": 855,
+      "avatar": "https://avatars.githubusercontent.com/u/2897340?u=438de06e32045bd97a592ac6bb53606cb5a6ce2b&v=4&s=40"
+    },
+    {
+      "rank": 201,
+      "username": "cgruber",
+      "realname": "Christian Edward Jackson-Gruber",
+      "profile": "https://github.com/cgruber",
+      "commits": 853,
+      "avatar": "https://avatars.githubusercontent.com/u/331234?u=af423962e429176d352048a6bdf0de7dbfcd981b&v=4&s=40"
+    },
+    {
+      "rank": 202,
       "username": "fnando",
       "realname": "Nando Vieira",
       "profile": "https://github.com/fnando",
@@ -1598,47 +1622,71 @@
       "avatar": "https://avatars.githubusercontent.com/u/3009?u=951a4f4b949afb51e006f6d80b1a6075f99e48cc&v=4&s=40"
     },
     {
-      "rank": 200,
-      "username": "expede",
-      "realname": "Brooklyn Zelenka",
-      "profile": "https://github.com/expede",
-      "commits": 841,
-      "avatar": "https://avatars.githubusercontent.com/u/1052016?u=78b1b0bdbc6c531c5201337714f4d7f828bcb342&v=4&s=40"
-    },
-    {
-      "rank": 201,
+      "rank": 203,
       "username": "deminy",
       "realname": "Demin Yin",
       "profile": "https://github.com/deminy",
-      "commits": 837,
+      "commits": 846,
       "avatar": "https://avatars.githubusercontent.com/u/865547?v=4&s=40"
     },
     {
-      "rank": 202,
-      "username": "travisjeffery",
-      "realname": "Travis Jeffery",
-      "profile": "https://github.com/travisjeffery",
-      "commits": 827,
-      "avatar": "https://avatars.githubusercontent.com/u/15225?u=a89dcc80f7771d8c65a8cf35855518f6f96971e5&v=4&s=40"
-    },
-    {
-      "rank": 203,
-      "username": "BagToad",
-      "realname": "Kynan Ware",
-      "profile": "https://github.com/BagToad",
-      "commits": 817,
-      "avatar": "https://avatars.githubusercontent.com/u/47394200?u=38155c9aa3b997813620b354b92bae0516cb8b86&v=4&s=40"
-    },
-    {
       "rank": 204,
-      "username": "timarney",
-      "realname": "Tim Arney",
-      "profile": "https://github.com/timarney",
-      "commits": 817,
-      "avatar": "https://avatars.githubusercontent.com/u/62242?u=f64b885a4bed74c92592f39fdcc1a6ef02c8e02f&v=4&s=40"
+      "username": "expede",
+      "realname": "Brooklyn Zelenka",
+      "profile": "https://github.com/expede",
+      "commits": 842,
+      "avatar": "https://avatars.githubusercontent.com/u/1052016?u=78b1b0bdbc6c531c5201337714f4d7f828bcb342&v=4&s=40"
     },
     {
       "rank": 205,
+      "username": "BagToad",
+      "realname": "Kynan Ware",
+      "profile": "https://github.com/BagToad",
+      "commits": 832,
+      "avatar": "https://avatars.githubusercontent.com/u/47394200?u=38155c9aa3b997813620b354b92bae0516cb8b86&v=4&s=40"
+    },
+    {
+      "rank": 206,
+      "username": "kdheepak",
+      "realname": "Dheepak Krishnamurthy",
+      "profile": "https://github.com/kdheepak",
+      "commits": 832,
+      "avatar": "https://avatars.githubusercontent.com/u/1813121?v=4&s=40"
+    },
+    {
+      "rank": 207,
+      "username": "timarney",
+      "realname": "Tim Arney",
+      "profile": "https://github.com/timarney",
+      "commits": 829,
+      "avatar": "https://avatars.githubusercontent.com/u/62242?u=f64b885a4bed74c92592f39fdcc1a6ef02c8e02f&v=4&s=40"
+    },
+    {
+      "rank": 208,
+      "username": "cjcliffe",
+      "realname": "Charles J. Cliffe",
+      "profile": "https://github.com/cjcliffe",
+      "commits": 815,
+      "avatar": "https://avatars.githubusercontent.com/u/247927?v=4&s=40"
+    },
+    {
+      "rank": 209,
+      "username": "toksdotdev",
+      "realname": "toks",
+      "profile": "https://github.com/toksdotdev",
+      "commits": 811,
+      "avatar": "https://avatars.githubusercontent.com/u/11903253?u=36f8abfc2aa2931d4c3d59d5ddce71050ee6f412&v=4&s=40"
+    },
+    {
+      "rank": 210,
+      "username": "JLHwung",
+      "realname": "Huáng Jùnliàng",
+      "profile": "https://github.com/JLHwung",
+      "commits": 806,
+      "avatar": "https://avatars.githubusercontent.com/u/3607926?v=4&s=40"
+    },
+    {
+      "rank": 211,
       "username": "logaretm",
       "realname": "Abdelrahman Awad",
       "profile": "https://github.com/logaretm",
@@ -1646,39 +1694,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/6261322?u=f894e2229269b23501df7cea0d4ee4588db29603&v=4&s=40"
     },
     {
-      "rank": 206,
-      "username": "kdheepak",
-      "realname": "Dheepak Krishnamurthy",
-      "profile": "https://github.com/kdheepak",
-      "commits": 792,
-      "avatar": "https://avatars.githubusercontent.com/u/1813121?v=4&s=40"
-    },
-    {
-      "rank": 207,
-      "username": "JLHwung",
-      "realname": "Huáng Jùnliàng",
-      "profile": "https://github.com/JLHwung",
-      "commits": 791,
-      "avatar": "https://avatars.githubusercontent.com/u/3607926?v=4&s=40"
-    },
-    {
-      "rank": 208,
-      "username": "lizthegrey",
-      "realname": "Liz Fong-Jones",
-      "profile": "https://github.com/lizthegrey",
-      "commits": 789,
-      "avatar": "https://avatars.githubusercontent.com/u/614704?u=117e6cb09e32bb898f5082e8491b1e56b1e2eb9d&v=4&s=40"
-    },
-    {
-      "rank": 209,
+      "rank": 212,
       "username": "himself65",
       "realname": "Alex Yang",
       "profile": "https://github.com/himself65",
-      "commits": 784,
+      "commits": 795,
       "avatar": "https://avatars.githubusercontent.com/u/14026360?u=bb1800434d606af42ffc638e662b14ff21b92c99&v=4&s=40"
     },
     {
-      "rank": 210,
+      "rank": 213,
       "username": "craffel",
       "realname": "Colin Raffel",
       "profile": "https://github.com/craffel",
@@ -1686,7 +1710,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/417568?u=36c321b947898237f3fcaa5034827cb2da432e44&v=4&s=40"
     },
     {
-      "rank": 211,
+      "rank": 214,
+      "username": "mizrael",
+      "realname": "David Guida",
+      "profile": "https://github.com/mizrael",
+      "commits": 784,
+      "avatar": "https://avatars.githubusercontent.com/u/1432872?v=4&s=40"
+    },
+    {
+      "rank": 215,
       "username": "colinta",
       "realname": "Colin T.A. Gray",
       "profile": "https://github.com/colinta",
@@ -1694,7 +1726,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/27570?v=4&s=40"
     },
     {
-      "rank": 212,
+      "rank": 216,
       "username": "fwang",
       "realname": "Frank",
       "profile": "https://github.com/fwang",
@@ -1702,15 +1734,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/83515?u=20d8817b3c1f666f5207b2e955f0b2771fb87ad0&v=4&s=40"
     },
     {
-      "rank": 213,
-      "username": "toksdotdev",
-      "realname": "toks",
-      "profile": "https://github.com/toksdotdev",
-      "commits": 777,
-      "avatar": "https://avatars.githubusercontent.com/u/11903253?u=36f8abfc2aa2931d4c3d59d5ddce71050ee6f412&v=4&s=40"
+      "rank": 217,
+      "username": "ClementTsang",
+      "realname": "Clement Tsang",
+      "profile": "https://github.com/ClementTsang",
+      "commits": 775,
+      "avatar": "https://avatars.githubusercontent.com/u/34804052?u=23256268c4db8684c5525f90c6eee60e26020283&v=4&s=40"
     },
     {
-      "rank": 214,
+      "rank": 218,
       "username": "pavelgj",
       "realname": "Pavel Jbanov",
       "profile": "https://github.com/pavelgj",
@@ -1718,15 +1750,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/774654?v=4&s=40"
     },
     {
-      "rank": 215,
-      "username": "mizrael",
-      "realname": "David Guida",
-      "profile": "https://github.com/mizrael",
-      "commits": 769,
-      "avatar": "https://avatars.githubusercontent.com/u/1432872?v=4&s=40"
+      "rank": 219,
+      "username": "isaackogan",
+      "realname": "Isaac Kogan",
+      "profile": "https://github.com/isaackogan",
+      "commits": 771,
+      "avatar": "https://avatars.githubusercontent.com/u/65869106?u=46a19133ae7b65b374df363b8cb3026b8b5caa70&v=4&s=40"
     },
     {
-      "rank": 216,
+      "rank": 220,
       "username": "provencher",
       "realname": "Eric prvncher",
       "profile": "https://github.com/provencher",
@@ -1734,102 +1766,94 @@
       "avatar": "https://avatars.githubusercontent.com/u/7420990?u=74f873866418d5691f8e95c8ec9c1c790af8c5ca&v=4&s=40"
     },
     {
-      "rank": 217,
-      "username": "isaackogan",
-      "realname": "Isaac Kogan",
-      "profile": "https://github.com/isaackogan",
-      "commits": 768,
-      "avatar": "https://avatars.githubusercontent.com/u/65869106?u=46a19133ae7b65b374df363b8cb3026b8b5caa70&v=4&s=40"
-    },
-    {
-      "rank": 218,
+      "rank": 221,
       "username": "SpikeHD",
       "realname": "SpikeHD",
       "profile": "https://github.com/SpikeHD",
-      "commits": 764,
+      "commits": 766,
       "avatar": "https://avatars.githubusercontent.com/u/25207995?u=0701c2725f3eb9c7388ad494aeeff0912795fbf5&v=4&s=40"
     },
     {
-      "rank": 219,
+      "rank": 222,
       "username": "bboym0de",
       "realname": "m0dE",
       "profile": "https://github.com/bboym0de",
-      "commits": 750,
+      "commits": 754,
       "avatar": "https://avatars.githubusercontent.com/u/61428067?u=99519897c866a3def4245d1adb9a7e9696197cab&v=4&s=40"
     },
     {
-      "rank": 220,
-      "username": "carlalexander",
-      "realname": "Carl Alexander",
-      "profile": "https://github.com/carlalexander",
-      "commits": 748,
-      "avatar": "https://avatars.githubusercontent.com/u/654684?u=7d07f02fd7e1e7f5cc24e13010d00d7e8ebc03db&v=4&s=40"
-    },
-    {
-      "rank": 221,
+      "rank": 223,
       "username": "QuLogic",
       "realname": "Elliott Sales de Andrade",
       "profile": "https://github.com/QuLogic",
-      "commits": 746,
+      "commits": 753,
       "avatar": "https://avatars.githubusercontent.com/u/302469?v=4&s=40"
     },
     {
-      "rank": 222,
-      "username": "ClementTsang",
-      "realname": "Clement Tsang",
-      "profile": "https://github.com/ClementTsang",
-      "commits": 740,
-      "avatar": "https://avatars.githubusercontent.com/u/34804052?u=23256268c4db8684c5525f90c6eee60e26020283&v=4&s=40"
-    },
-    {
-      "rank": 223,
-      "username": "rwightman",
-      "realname": "Ross Wightman",
-      "profile": "https://github.com/rwightman",
-      "commits": 736,
-      "avatar": "https://avatars.githubusercontent.com/u/5702664?u=df4f0a66cd454d176039c595bb197c7fcecfd8ba&v=4&s=40"
-    },
-    {
       "rank": 224,
-      "username": "cjcliffe",
-      "realname": "Charles J. Cliffe",
-      "profile": "https://github.com/cjcliffe",
-      "commits": 732,
-      "avatar": "https://avatars.githubusercontent.com/u/247927?v=4&s=40"
+      "username": "carlalexander",
+      "realname": "Carl Alexander",
+      "profile": "https://github.com/carlalexander",
+      "commits": 750,
+      "avatar": "https://avatars.githubusercontent.com/u/654684?u=7d07f02fd7e1e7f5cc24e13010d00d7e8ebc03db&v=4&s=40"
     },
     {
       "rank": 225,
       "username": "adam-p",
       "realname": "Adam Pritchard",
       "profile": "https://github.com/adam-p",
-      "commits": 720,
+      "commits": 746,
       "avatar": "https://avatars.githubusercontent.com/u/425687?v=4&s=40"
     },
     {
       "rank": 226,
+      "username": "rwightman",
+      "realname": "Ross Wightman",
+      "profile": "https://github.com/rwightman",
+      "commits": 740,
+      "avatar": "https://avatars.githubusercontent.com/u/5702664?u=df4f0a66cd454d176039c595bb197c7fcecfd8ba&v=4&s=40"
+    },
+    {
+      "rank": 227,
+      "username": "sachac",
+      "realname": "Sacha Chua",
+      "profile": "https://github.com/sachac",
+      "commits": 735,
+      "avatar": "https://avatars.githubusercontent.com/u/278418?v=4&s=40"
+    },
+    {
+      "rank": 228,
+      "username": "meech-ward",
+      "realname": "Sam Meech-Ward",
+      "profile": "https://github.com/meech-ward",
+      "commits": 721,
+      "avatar": "https://avatars.githubusercontent.com/u/2434008?u=0244136a4c1c219e53cf175cb4a3a76f2c4aad3a&v=4&s=40"
+    },
+    {
+      "rank": 229,
+      "username": "wb14123",
+      "realname": "Bin Wang",
+      "profile": "https://github.com/wb14123",
+      "commits": 721,
+      "avatar": "https://avatars.githubusercontent.com/u/1906051?v=4&s=40"
+    },
+    {
+      "rank": 230,
       "username": "apenwarr",
       "profile": "https://github.com/apenwarr",
       "commits": 719,
       "avatar": "https://avatars.githubusercontent.com/u/20592?u=a1e53a1c69272311909626b1fd6149ccd0807681&v=4&s=40"
     },
     {
-      "rank": 227,
-      "username": "wb14123",
-      "realname": "Bin Wang",
-      "profile": "https://github.com/wb14123",
-      "commits": 716,
-      "avatar": "https://avatars.githubusercontent.com/u/1906051?v=4&s=40"
+      "rank": 231,
+      "username": "ajayyy",
+      "realname": "Ajay Ramachandran",
+      "profile": "https://github.com/ajayyy",
+      "commits": 718,
+      "avatar": "https://avatars.githubusercontent.com/u/12688112?u=be867b7c53e5d2aaec60231e8fb441d623573ae5&v=4&s=40"
     },
     {
-      "rank": 228,
-      "username": "sachac",
-      "realname": "Sacha Chua",
-      "profile": "https://github.com/sachac",
-      "commits": 712,
-      "avatar": "https://avatars.githubusercontent.com/u/278418?v=4&s=40"
-    },
-    {
-      "rank": 229,
+      "rank": 232,
       "username": "gschier",
       "realname": "Gregory Schier",
       "profile": "https://github.com/gschier",
@@ -1837,15 +1861,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/587576?v=4&s=40"
     },
     {
-      "rank": 230,
-      "username": "ajayyy",
-      "realname": "Ajay Ramachandran",
-      "profile": "https://github.com/ajayyy",
-      "commits": 707,
-      "avatar": "https://avatars.githubusercontent.com/u/12688112?u=be867b7c53e5d2aaec60231e8fb441d623573ae5&v=4&s=40"
+      "rank": 233,
+      "username": "eyaltoledano",
+      "realname": "Eyal Toledano",
+      "profile": "https://github.com/eyaltoledano",
+      "commits": 708,
+      "avatar": "https://avatars.githubusercontent.com/u/3160046?u=f1afa30b0f42cc419cb3d715ce32b748c1099cf7&v=4&s=40"
     },
     {
-      "rank": 231,
+      "rank": 234,
       "username": "charpeni",
       "realname": "Nicolas Charpentier",
       "profile": "https://github.com/charpeni",
@@ -1853,7 +1877,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/7189823?u=5ec39e0b8a000cd55337e671d1e4093e1ad7bbb9&v=4&s=40"
     },
     {
-      "rank": 232,
+      "rank": 235,
       "username": "Marindra2001",
       "realname": "Emily",
       "profile": "https://github.com/Marindra2001",
@@ -1861,23 +1885,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/192695651?u=ed655f4ad5812d6073798ded1bdfbf3ae761e34d&v=4&s=40"
     },
     {
-      "rank": 233,
-      "username": "dashed",
-      "realname": "Alberto Leal",
-      "profile": "https://github.com/dashed",
+      "rank": 236,
+      "username": "Stormyisland",
+      "realname": "Jacques Lavoie",
+      "profile": "https://github.com/Stormyisland",
       "commits": 703,
-      "avatar": "https://avatars.githubusercontent.com/u/139499?u=0def2440da065cdd14912555be33761e46be5156&v=4&s=40"
+      "avatar": "https://avatars.githubusercontent.com/u/46101717?u=9c0e2b343fbf91ff33617117e4e75fef250a036a&v=4&s=40"
     },
     {
-      "rank": 234,
+      "rank": 237,
       "username": "Ylarod",
       "realname": "Ylarod",
       "profile": "https://github.com/Ylarod",
-      "commits": 698,
+      "commits": 700,
       "avatar": "https://avatars.githubusercontent.com/u/30978685?u=40a48b63ffa3d4847a278d4d29134d105d04bc4e&v=4&s=40"
     },
     {
-      "rank": 235,
+      "rank": 238,
+      "username": "dashed",
+      "realname": "Alberto Leal",
+      "profile": "https://github.com/dashed",
+      "commits": 699,
+      "avatar": "https://avatars.githubusercontent.com/u/139499?u=0def2440da065cdd14912555be33761e46be5156&v=4&s=40"
+    },
+    {
+      "rank": 239,
       "username": "EricTechPro",
       "realname": "Eric Tech",
       "profile": "https://github.com/EricTechPro",
@@ -1885,7 +1917,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/146783360?u=8fd7023dc45809e884406c776a39fc73e91ed102&v=4&s=40"
     },
     {
-      "rank": 236,
+      "rank": 240,
       "username": "paleolimbot",
       "realname": "Dewey Dunnington",
       "profile": "https://github.com/paleolimbot",
@@ -1893,15 +1925,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/10995762?u=e59fac54d0c9e857e0740e63579a7a10df3acf24&v=4&s=40"
     },
     {
-      "rank": 237,
+      "rank": 241,
       "username": "MichaelMillerman",
       "realname": "Millerman",
       "profile": "https://github.com/MichaelMillerman",
-      "commits": 690,
+      "commits": 692,
       "avatar": "https://avatars.githubusercontent.com/u/99170617?u=090796aa4fae65859c523e437d67c3d7d7d48d8c&v=4&s=40"
     },
     {
-      "rank": 238,
+      "rank": 242,
       "username": "ldionne",
       "realname": "Louis Dionne",
       "profile": "https://github.com/ldionne",
@@ -1909,15 +1941,23 @@
       "avatar": "https://avatars.githubusercontent.com/u/700834?u=3d2dd80d43f96e6fd22219498790622944a25f19&v=4&s=40"
     },
     {
-      "rank": 239,
+      "rank": 243,
+      "username": "tpoisot",
+      "realname": "Timothée Poisot",
+      "profile": "https://github.com/tpoisot",
+      "commits": 686,
+      "avatar": "https://avatars.githubusercontent.com/u/579329?u=388caa1836ba17dcc4f731e8190faadbaae00dd1&v=4&s=40"
+    },
+    {
+      "rank": 244,
       "username": "arokem",
       "realname": "Ariel Rokem",
       "profile": "https://github.com/arokem",
-      "commits": 682,
+      "commits": 683,
       "avatar": "https://avatars.githubusercontent.com/u/118582?u=61c22ec61bdc069b13443e32f7680fabb6ae30d1&v=4&s=40"
     },
     {
-      "rank": 240,
+      "rank": 245,
       "username": "jobovy",
       "realname": "Jo Bovy",
       "profile": "https://github.com/jobovy",
@@ -1925,7 +1965,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/1044876?u=235c13bf97b38e761e226366b0fcbb69f11bd40f&v=4&s=40"
     },
     {
-      "rank": 241,
+      "rank": 246,
       "username": "mystor",
       "realname": "Nika Layzell",
       "profile": "https://github.com/mystor",
@@ -1933,23 +1973,15 @@
       "avatar": "https://avatars.githubusercontent.com/u/1261662?u=7de731d9384a8f1e73b9508b5fc9455c9f2708d7&v=4&s=40"
     },
     {
-      "rank": 242,
-      "username": "eyaltoledano",
-      "realname": "Eyal Toledano",
-      "profile": "https://github.com/eyaltoledano",
-      "commits": 663,
-      "avatar": "https://avatars.githubusercontent.com/u/3160046?u=f1afa30b0f42cc419cb3d715ce32b748c1099cf7&v=4&s=40"
-    },
-    {
-      "rank": 243,
+      "rank": 247,
       "username": "centxyz",
       "realname": "dim",
       "profile": "https://github.com/centxyz",
-      "commits": 660,
+      "commits": 663,
       "avatar": "https://avatars.githubusercontent.com/u/127842873?u=95931da96351b526be56ce05953be2f4b1b83487&v=4&s=40"
     },
     {
-      "rank": 244,
+      "rank": 248,
       "username": "trancethehuman",
       "realname": "Hai The Dude",
       "profile": "https://github.com/trancethehuman",
@@ -1957,7 +1989,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/16231195?u=95f6e6f726663dab416bcf0121bf048d12af236a&v=4&s=40"
     },
     {
-      "rank": 245,
+      "rank": 249,
       "username": "aminya",
       "realname": "Amin Ya",
       "profile": "https://github.com/aminya",
@@ -1965,7 +1997,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/16418197?u=54fc56d7297cf73bcd04b58f70155224e1ed99f8&v=4&s=40"
     },
     {
-      "rank": 246,
+      "rank": 250,
       "username": "00-Evan",
       "realname": "Evan Debenham",
       "profile": "https://github.com/00-Evan",
@@ -1973,31 +2005,31 @@
       "avatar": "https://avatars.githubusercontent.com/u/2347603?u=2cfa1ce28ba089adb8fe07ea85b530b2b3307bab&v=4&s=40"
     },
     {
-      "rank": 247,
-      "username": "jeromelaban",
-      "realname": "Jérôme Laban",
-      "profile": "https://github.com/jeromelaban",
-      "commits": 645,
-      "avatar": "https://avatars.githubusercontent.com/u/5839577?u=ab060f09c0f04e6352cc44ae546d0a4905cd4ffe&v=4&s=40"
-    },
-    {
-      "rank": 248,
+      "rank": 251,
       "username": "bkonyi",
       "realname": "Ben Konyi",
       "profile": "https://github.com/bkonyi",
-      "commits": 644,
+      "commits": 645,
       "avatar": "https://avatars.githubusercontent.com/u/24210656?u=dac857d25654db5e1cc2b15776cfcbde9a4c4fa0&v=4&s=40"
     },
     {
-      "rank": 249,
-      "username": "meech-ward",
-      "realname": "Sam Meech-Ward",
-      "profile": "https://github.com/meech-ward",
-      "commits": 640,
-      "avatar": "https://avatars.githubusercontent.com/u/2434008?u=0244136a4c1c219e53cf175cb4a3a76f2c4aad3a&v=4&s=40"
+      "rank": 252,
+      "username": "Breakthrough",
+      "realname": "Brandon Castellano",
+      "profile": "https://github.com/Breakthrough",
+      "commits": 644,
+      "avatar": "https://avatars.githubusercontent.com/u/125316?u=c0e95d89b4da38582d8e7a52ced1c6e454be39e8&v=4&s=40"
     },
     {
-      "rank": 250,
+      "rank": 253,
+      "username": "rokon12",
+      "realname": "A N M Bazlur Rahman",
+      "profile": "https://github.com/rokon12",
+      "commits": 642,
+      "avatar": "https://avatars.githubusercontent.com/u/429073?u=432512383a7c0b0bb2fe228eb021c00491988de4&v=4&s=40"
+    },
+    {
+      "rank": 254,
       "username": "myusuf3",
       "realname": "Mahdi Yusuf",
       "profile": "https://github.com/myusuf3",
@@ -2005,52 +2037,20 @@
       "avatar": "https://avatars.githubusercontent.com/u/156825?u=fdcc52640ee2685e0cf6dec5a4aea768b50eb249&v=4&s=40"
     },
     {
-      "rank": 251,
-      "username": "rokon12",
-      "realname": "A N M Bazlur Rahman",
-      "profile": "https://github.com/rokon12",
-      "commits": 637,
-      "avatar": "https://avatars.githubusercontent.com/u/429073?u=432512383a7c0b0bb2fe228eb021c00491988de4&v=4&s=40"
-    },
-    {
-      "rank": 252,
-      "username": "ahmedfgad",
-      "realname": "Ahmed Gad",
-      "profile": "https://github.com/ahmedfgad",
-      "commits": 627,
-      "avatar": "https://avatars.githubusercontent.com/u/16560492?u=be4c73eff2edaa52607f4667419ca27fe8e20ced&v=4&s=40"
-    },
-    {
-      "rank": 253,
+      "rank": 255,
       "username": "brettcannon",
       "realname": "Brett Cannon",
       "profile": "https://github.com/brettcannon",
-      "commits": 620,
+      "commits": 630,
       "avatar": "https://avatars.githubusercontent.com/u/54418?u=5fee810e3ef9706c1ef483a91d048cdbf8aa8397&v=4&s=40"
     },
     {
-      "rank": 254,
-      "username": "syl20bnr",
-      "realname": "Sylvain Benner",
-      "profile": "https://github.com/syl20bnr",
-      "commits": 619,
-      "avatar": "https://avatars.githubusercontent.com/u/1243537?u=92b3a9640b6999de2581a34b1525a71ddcb25c6b&v=4&s=40"
-    },
-    {
-      "rank": 255,
-      "username": "anthonychu",
-      "realname": "Anthony Chu",
-      "profile": "https://github.com/anthonychu",
-      "commits": 619,
-      "avatar": "https://avatars.githubusercontent.com/u/3982077?u=8bbebac42cb84a25c629f83f212b2d099ffa3964&v=4&s=40"
-    },
-    {
       "rank": 256,
-      "username": "antoniandre",
-      "realname": "Antoni",
-      "profile": "https://github.com/antoniandre",
-      "commits": 618,
-      "avatar": "https://avatars.githubusercontent.com/u/22971289?u=ebf1ee813c79280bc8bb36e5e6d0d472b00b8581&v=4&s=40"
+      "username": "lgritz",
+      "realname": "Larry Gritz",
+      "profile": "https://github.com/lgritz",
+      "commits": 628,
+      "avatar": "https://avatars.githubusercontent.com/u/504179?u=85812d0ef2e216ee66464665f75bf17e306a85ee&v=4&s=40"
     }
   ]
 }
